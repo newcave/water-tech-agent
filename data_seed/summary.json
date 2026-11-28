@@ -1,5 +1,5 @@
 {
- "generated_at": 1795852515,
+ "generated_at": 1795896657,
  "totals": {
   "alio_collected": 121,
   "alio_parsed_ok": 105,
@@ -8,8 +8,8 @@
   "unique_datasources": 1285,
   "papers": 0,
   "patents": 0,
-  "papers_available": 537,
-  "journal_corpus_available": 116442
+  "papers_available": 538,
+  "journal_corpus_available": 116453
  },
  "inst_docs": {
   "INST-01": 8,
