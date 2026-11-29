@@ -6314,3 +6314,4 @@
 {"id": "W4377143275", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토지 이용 및 토지 피복 (LULC)", "problem": "혼합 픽셀 없이 토지 이용 분류하기"}
 {"id": "W4386696223", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "인도네시아의 새로운 수도 도시와 주변 도시의 도시 열섬 현상", "problem": "도시 열섬 현상 분석"}
 {"id": "W4379985151", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지하 토양 수분 및 식물 수분 함량", "problem": "위성 기반 원격 감지 요구 사항 정의"}
+{"id": "W7240237817", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시의 회복력과 에너지 효율성", "problem": "기후 변화에 대한 적응과 지속 가능한 발전을 위한 도시 계획"}

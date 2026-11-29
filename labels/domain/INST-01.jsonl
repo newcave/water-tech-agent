@@ -3690,3 +3690,9 @@
 {"id": "W4380685535", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "작물 성장", "problem": "작물 성장 예측 개선"}
 {"id": "W4366202095", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리 자산", "problem": "자산 관리의 서비스 수준 향상"}
 {"id": "W7240095260", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 가정의 물 소비", "problem": "물 소비 감소 및 누수 탐지"}
+{"id": "W7240240455", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "사우디아라비아의 강수 패턴", "problem": "강수 추세 분석 및 정확성 평가"}
+{"id": "W7240283370", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 공공 서비스의 운영 성과", "problem": "기술 역량을 조직 문화에 통합하기"}
+{"id": "W7240211558", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Federal Medical Centre, Keffi", "problem": "시설 관리의 비효율성 해결"}
+{"id": "W7240105709", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해안 습지 복원", "problem": "복원 효과성을 추정하기 위한 불확실성 해결"}
+{"id": "W7239985543", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "전력 소비 피크 수요", "problem": "전력 소비 피크 수요를 줄이기 위한 방법 찾기"}
+{"id": "W7112703755", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 관리", "problem": "물 회계 기법의 기능과 유용성 탐색"}

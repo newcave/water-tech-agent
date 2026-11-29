@@ -1181,3 +1181,8 @@
 {"id": "W4387581168", "object": "댐의 안전성", "problem": "웅덩이 변형으로 인한 댐 붕괴 침하 시뮬레이션", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240005561", "object": "댐의 변형 상태", "problem": "댐 변형 모니터링 시스템 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4320897554", "object": "기도 관리 알고리즘", "problem": "기도 관리 오류를 줄이기 위한 개선 방안 제시", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240208540", "object": "계곡형 재활용재 저장 댐", "problem": "안정성 및 지진 반응 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240249212", "object": "둑댐의 구조적 성능", "problem": "재료 회수 및 환경 서비스의 유지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7120745448", "object": "Cajati 지역의 환경 및 사회적 상황", "problem": "광업 화학 활동으로 인한 환경 및 사회적 영향 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239932251", "object": "셀룰로오스 섬유 기반의 측면 흐름 분석법", "problem": "민감도 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7238980211", "object": "tailings dams", "problem": "안전성 향상 및 위험 평가 개발", "relevant": true, "model": "gpt-4o-mini"}

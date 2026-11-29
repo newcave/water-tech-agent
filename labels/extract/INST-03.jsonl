@@ -7008,3 +7008,22 @@
 {"id": "W7239418815", "object": "로즈드예스트베노 농촌 정착지의 음용수", "problem": "고품질 음용수 제공 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4321240709", "object": "음용수에서의 비소와 카드뮴", "problem": "다중 중금속 제거", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4317752000", "object": "뉴욕시 주민의 크립토스포리디움 감염 사례", "problem": "크립토스포리디움 종의 출처 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7234847102", "object": "지하수의 PFAS 오염", "problem": "PFAS 농도의 시공간 변동 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240209320", "object": "중앙 집중식 음용수 공급의 품질", "problem": "규제 요구 사항 비교 및 공공 신뢰 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240223601", "object": "안전한 식수 접근", "problem": "오염 위험을 줄이는 방법 찾기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240254304", "object": "판매되는 생수 브랜드의 미생물학적 품질", "problem": "오염된 생수로 인한 수인성 질병 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7223689123", "object": "염화물 농도", "problem": "정량적 측정 및 분류", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240232450", "object": "Benue 강의 수질", "problem": "수질 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7234488401", "object": "물속의 불화물 및 시안화물", "problem": "초민감하게 검출하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240369597", "object": "우르겐치 및 혼카 지역의 지하수 자원", "problem": "음용수 품질 개선을 위한 위생 평가 및 인프라 요인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4310589411", "object": "뇌졸중 후 연하장애 환자", "problem": "연하 기능 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4294991306", "object": "DSS 유도 대장염", "problem": "WDSUB1의 역할을 이해하고 개선하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4292230146", "object": "대장염", "problem": "코리놀린의 치료 효과 규명", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4288432175", "object": "여성의 심혈관 및 신장 건강", "problem": "혈압 상승 및 신장 손상 유발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4285199738", "object": "플루오르이드 이온", "problem": "민감한 검출을 위한 새로운 센서 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4283587652", "object": "항생제 내성 대장균", "problem": "항생제 내성균의 장내 정착 촉진", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4225578335", "object": "염증성 장 질환", "problem": "보호 효과 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4224629871", "object": "소금 유도 고혈압", "problem": "고혈압 및 신장 기능 변화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4226251510", "object": "HIV/AIDS 환자에서의 장내 기생충 감염", "problem": "장내 기생충 감염의 유병률 평가 및 위험 요인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4210646526", "object": "장내 염증성 질환", "problem": "커큐민의 치료 효과 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4210405642", "object": "브로일러 성능 및 육류 품질", "problem": "브로일러의 생산성 향상 및 유익한 육류 특성 제공", "relevant": true, "model": "gpt-4o-mini"}

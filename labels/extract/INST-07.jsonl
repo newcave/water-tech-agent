@@ -1367,3 +1367,4 @@
 {"id": "W7220788418", "object": "수자원 관리 및 자연재해 대응", "problem": "복잡한 현상 이해 및 모델 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7119380141", "object": "상파울루 고날로 채널의 수위", "problem": "수위 예측 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4399772459", "object": "수자원 관리", "problem": "수자원 관련 재해 탐지 및 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240222356", "object": "덴마크 농업 시스템의 질소 산화물(N2O) 배출량", "problem": "정확한 N2O 배출량 예측", "relevant": true, "model": "gpt-4o-mini"}

@@ -3595,3 +3595,11 @@
 {"id": "W7240093831", "object": "강 유역 가상 발전소", "problem": "재생 가능 에너지 자원의 조정 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7144296924", "object": "과일 이미지 분류", "problem": "자동화된 과일 식별 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7111640648", "object": "라오스의 전력 공급", "problem": "전력 부족 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240214604", "object": "전 세계 전기 생산 믹스", "problem": "전기 탄소 배출 강도와 재생 가능 전기 비율의 관계 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240222715", "object": "±800 kV OCHLs", "problem": "모노폴라 접지 고장 시 과전압 특성 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240239173", "object": "중앙아시아의 CO2 배출량", "problem": "재생 가능 전기가 화석 연료 발전을 대체하는지 분석하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240243230", "object": "양쯔강 유역의 수력 발전 댐", "problem": "댐 최적화 및 자연 흐름 변동성 유지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240256062", "object": "수력 발전소의 터빈-발전기 유닛(TGU)", "problem": "비정상 신호 탐지 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7216734431", "object": "알프스 수계의 물 사용 지속 가능성", "problem": "복잡한 물 관리 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7169933981", "object": "에너지 취약성", "problem": "정당한 에너지 전환을 위한 에너지 빈곤 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7111598624", "object": "수력 발전 프로젝트의 기후 변화 영향", "problem": "기후 변화에 따른 수자원 가용성 및 수력 에너지 생성 잠재성 평가", "relevant": true, "model": "gpt-4o-mini"}

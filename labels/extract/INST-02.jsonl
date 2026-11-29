@@ -2150,3 +2150,10 @@
 {"id": "W7239713624", "object": "수자원", "problem": "기후 변화에 따른 영양소 부하 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240072017", "object": "도시 물 저항력", "problem": "우선 지역을 결정하고 물 저항력을 향상시키기 위한 토지 적합성 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7112729242", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7113728129", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7111982919", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7112747595", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7112974001", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7113227890", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7112018849", "object": "투스카니 지역의 수자원", "problem": "경제 시스템의 수자원 압력 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7135329232", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
