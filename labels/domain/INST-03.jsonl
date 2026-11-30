@@ -6914,3 +6914,18 @@
 {"id": "W4226251510", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "HIV/AIDS 환자에서의 장내 기생충 감염", "problem": "장내 기생충 감염의 유병률 평가 및 위험 요인 분석"}
 {"id": "W4210646526", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "장내 염증성 질환", "problem": "커큐민의 치료 효과 탐색"}
 {"id": "W4210405642", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 성능 및 육류 품질", "problem": "브로일러의 생산성 향상 및 유익한 육류 특성 제공"}
+{"id": "W7240553511", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "비하르 주의 지하수", "problem": "비하르 주의 지하수에서의 비소 오염 문제 해결"}
+{"id": "W7240537597", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "플로리다의 수돗물 불소 첨가 정책", "problem": "불소 첨가 금지로 인한 치아 우식 증가"}
+{"id": "W7240558134", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "서아프리카에서 기르는 풀밭쥐의 위장관 기생충", "problem": "기생충 감염 개선"}
+{"id": "W7240534463", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Kwara 주의 지속 가능한 담수 생산을 위한 대기 중 수분 생성 시스템", "problem": "대기 중 수분 생성의 효율성 개선"}
+{"id": "W7240535703", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수의 유해 물질", "problem": "극성 유기 미세오염물의 위험 우선순위 결정"}
+{"id": "W7240539028", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "아프리카의 만성 신장 질환", "problem": "예방 전략을 개발하고 건강 불평등을 해결하기"}
+{"id": "W7240543505", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아프가니스탄의 지하수", "problem": "수질 오염 문제 해결"}
+{"id": "W7239413888", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 및 표면수의 납(Pb2+) 오염", "problem": "납 오염 제거"}
+{"id": "W7240542941", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 해수 및 조개류에서의 인위적 가돌리늄 오염", "problem": "인위적 가돌리늄 오염의 크기, 분포 및 추세를 정량화하기"}
+{"id": "W7240105772", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "육계의 성장 성능", "problem": "다양한 성분 보충제가 육계 성장에 미치는 영향 평가"}
+{"id": "W7225505802", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해안 지역 가정의 음용수 안전성", "problem": "음용수 불안정성에 대한 가정의 적응 전략 분석"}
+{"id": "W7160029072", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bayang female ducks", "problem": "최적의 단백질 수준으로 생리적 성장 최적화"}
+{"id": "W7240135896", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공공 수돗물 공급 시스템의 수질", "problem": "미세플라스틱의 존재 조사"}
+{"id": "W7131473972", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고혈압 쥐의 신경 손상", "problem": "히포캠퍼스의 페로프토시스 악화"}
+{"id": "W4416790448", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미세플라스틱", "problem": "탐지 및 분류 방법 개발"}

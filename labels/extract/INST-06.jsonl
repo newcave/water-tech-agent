@@ -6371,3 +6371,10 @@
 {"id": "W7240237817", "object": "도시의 회복력과 에너지 효율성", "problem": "기후 변화에 대한 적응과 지속 가능한 발전을 위한 도시 계획", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4391700639", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4391700661", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7240540475", "object": "Solapur District의 토지 이용 및 토지 피복 변화", "problem": "지속 가능한 토지 관리 및 농업 계획을 위한 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240538593", "object": "생태계 변화", "problem": "재해 이후 생태계 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240543041", "object": "Thar Desert의 지하수 자원", "problem": "지하수 고갈 및 물 부족 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240543135", "object": "농작물 생산성", "problem": "가뭄과 열 스트레스 탐지 및 자원 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240245018", "object": "Purna River Basin", "problem": "수자원 관리 및 토지 보존을 위한 우선 지역 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240247747", "object": "토양 수분 모니터링 네트워크", "problem": "다양한 데이터 소스 통합 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240399682", "object": "농업용 토지", "problem": "효율적인 관개 구역 할당", "relevant": true, "model": "gpt-4o-mini"}

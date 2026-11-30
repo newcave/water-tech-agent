@@ -1186,3 +1186,6 @@
 {"id": "W7120745448", "object": "Cajati 지역의 환경 및 사회적 상황", "problem": "광업 화학 활동으로 인한 환경 및 사회적 영향 조사", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7239932251", "object": "셀룰로오스 섬유 기반의 측면 흐름 분석법", "problem": "민감도 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7238980211", "object": "tailings dams", "problem": "안전성 향상 및 위험 평가 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240280467", "object": "아랄-시르다리야 분지의 저수지", "problem": "저수지 구조적 실패 위험 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7135225730", "object": "tailings dam", "problem": "신뢰할 수 있는 평가를 위한 계산 비용 절감", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240481022", "object": "도시 호수 댐의 안전성", "problem": "극한 강우 사건에서의 안전성 평가", "relevant": true, "model": "gpt-4o-mini"}

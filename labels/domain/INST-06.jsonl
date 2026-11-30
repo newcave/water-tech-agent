@@ -6315,3 +6315,10 @@
 {"id": "W4386696223", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "인도네시아의 새로운 수도 도시와 주변 도시의 도시 열섬 현상", "problem": "도시 열섬 현상 분석"}
 {"id": "W4379985151", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지하 토양 수분 및 식물 수분 함량", "problem": "위성 기반 원격 감지 요구 사항 정의"}
 {"id": "W7240237817", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시의 회복력과 에너지 효율성", "problem": "기후 변화에 대한 적응과 지속 가능한 발전을 위한 도시 계획"}
+{"id": "W7240540475", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Solapur District의 토지 이용 및 토지 피복 변화", "problem": "지속 가능한 토지 관리 및 농업 계획을 위한 변화 모니터링"}
+{"id": "W7240538593", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "생태계 변화", "problem": "재해 이후 생태계 변화 모니터링"}
+{"id": "W7240543041", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Thar Desert의 지하수 자원", "problem": "지하수 고갈 및 물 부족 이해"}
+{"id": "W7240543135", "domain_primary": "W1", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "농작물 생산성", "problem": "가뭄과 열 스트레스 탐지 및 자원 관리 개선"}
+{"id": "W7240245018", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Purna River Basin", "problem": "수자원 관리 및 토지 보존을 위한 우선 지역 식별"}
+{"id": "W7240247747", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토양 수분 모니터링 네트워크", "problem": "다양한 데이터 소스 통합 문제 해결"}
+{"id": "W7240399682", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업용 토지", "problem": "효율적인 관개 구역 할당"}

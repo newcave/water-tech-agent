@@ -3603,3 +3603,11 @@
 {"id": "W7216734431", "object": "알프스 수계의 물 사용 지속 가능성", "problem": "복잡한 물 관리 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7169933981", "object": "에너지 취약성", "problem": "정당한 에너지 전환을 위한 에너지 빈곤 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7111598624", "object": "수력 발전 프로젝트의 기후 변화 영향", "problem": "기후 변화에 따른 수자원 가용성 및 수력 에너지 생성 잠재성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240529489", "object": "수력 발전 프로젝트의 잠재력", "problem": "유량 변동이 발전에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240534865", "object": "사바와 사라왁의 농촌 전력 공급", "problem": "신뢰할 수 있는 전력 접근성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240534862", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7240563465", "object": "재생 가능 에너지의 사용 문제", "problem": "재생 가능 에너지의 경제적 문제 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239609357", "object": "브라질 전력 시스템의 유연성", "problem": "태양광 발전의 감소를 줄이기 위한 방법 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7162547513", "object": "재생 가능 에너지의 사회적 건강과 환경 정의", "problem": "사회적 건강과 환경 정의 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7154492446", "object": "도로 터널의 에너지 효율성", "problem": "에너지 수요 및 생애 주기 비용 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240142280", "object": "기존 수력 발전소의 운영 효율성", "problem": "운영 유연성 향상 및 에너지 생산 증가", "relevant": true, "model": "gpt-4o-mini"}

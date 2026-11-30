@@ -3696,3 +3696,12 @@
 {"id": "W7240105709", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해안 습지 복원", "problem": "복원 효과성을 추정하기 위한 불확실성 해결"}
 {"id": "W7239985543", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "전력 소비 피크 수요", "problem": "전력 소비 피크 수요를 줄이기 위한 방법 찾기"}
 {"id": "W7112703755", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 관리", "problem": "물 회계 기법의 기능과 유용성 탐색"}
+{"id": "W7226028645", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "플로리다 키스 국립 해양 보호구역 내 비토착 및 침입종", "problem": "침입종의 생태적 영향 평가"}
+{"id": "W7221345748", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가정용 폐수 관리 시스템", "problem": "효과적인 폐수 처리 모델 개발"}
+{"id": "W7240087951", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도네시아 폐수 처리장의 순환 수자원 시스템", "problem": "운영 리스크 관리 개선"}
+{"id": "W7170650212", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "말레이시아 가정의 물 소비 행동", "problem": "지속 가능한 물 소비 행동을 촉진하기 위한 요인 분석"}
+{"id": "W7239820079", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Pine Hill Preserve의 생물 다양성", "problem": "야생화 위험 완화 및 서식지 개선"}
+{"id": "W7142619594", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "빗물 수확 시스템", "problem": "효율적인 물 관리 및 안전한 물 사용 보장"}
+{"id": "W7135187124", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Gundar River Basin의 수자원 관리", "problem": "수자원 관리 개선을 위한 증발산량 정량화"}
+{"id": "W7129562129", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농촌 지역 사회", "problem": "과학과 기술을 활용한 농촌 개발"}
+{"id": "W7125956435", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "샤토 드 메종의 지하 구조물", "problem": "지하 구조물의 기능적 운영 개선"}

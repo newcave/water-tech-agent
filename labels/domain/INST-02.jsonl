@@ -2063,3 +2063,13 @@
 {"id": "W7239713624", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원", "problem": "기후 변화에 따른 영양소 부하 문제 해결"}
 {"id": "W7240072017", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 물 저항력", "problem": "우선 지역을 결정하고 물 저항력을 향상시키기 위한 토지 적합성 평가"}
 {"id": "W7112018849", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "투스카니 지역의 수자원", "problem": "경제 시스템의 수자원 압력 분석"}
+{"id": "W7240545239", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "꿀벌 군체 역학", "problem": "환경 변화와 꽃 자원 가용성의 관계 조사"}
+{"id": "W7238843818", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지구의 얕은 피부로서의 비판적 구역(Critical Zone)", "problem": "복잡한 상호작용을 이해하고 관찰하기"}
+{"id": "W7239889110", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Teesta 강과 그 유역의 수자원 관리", "problem": "수자원 관리 문제 해결"}
+{"id": "W7167612775", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Gandaki River Basin의 수자원", "problem": "기후 변화에 따른 수자원 변화 평가"}
+{"id": "W7202116449", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "영구 동토층의 상태", "problem": "영구 동토층의 해빙 시기 이해"}
+{"id": "W7239421497", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우크라이나의 강 생태계", "problem": "기후 변화에 따른 위험 평가"}
+{"id": "W7167726970", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유역의 유량 예측", "problem": "공간적으로 불균형한 성능 문제 해결"}
+{"id": "W7152593102", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "영구 동토 지배 하의 강 시스템에서의 퇴적물 운반", "problem": "퇴적물 운반의 시공간 변화 이해"}
+{"id": "W7135388484", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "수자원 관리에서의 모델링 관행", "problem": "모델링 관행에 대한 비판적 성찰"}
+{"id": "W7126101380", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Yetthinahole catchment area", "problem": "토양 침식 문제 해결"}
