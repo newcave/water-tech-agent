@@ -6378,3 +6378,13 @@
 {"id": "W7240245018", "object": "Purna River Basin", "problem": "수자원 관리 및 토지 보존을 위한 우선 지역 식별", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240247747", "object": "토양 수분 모니터링 네트워크", "problem": "다양한 데이터 소스 통합 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240399682", "object": "농업용 토지", "problem": "효율적인 관개 구역 할당", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240928597", "object": "지역의 토지-대기 상호작용", "problem": "표면 에너지 분배 오류 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4416622581", "object": "말라리아 위험", "problem": "말라리아 감수성 평가 및 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7109695289", "object": "말라리아 위험", "problem": "말라리아 감수성 평가 및 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4409532166", "object": "산림 수문학", "problem": "산림과 물의 관계 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240118927", "object": "브라질 중서부의 토지 이용 및 토지 피복", "problem": "변화 패턴 및 경향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240403362", "object": "브라질 세라도 지역의 토지 피복 및 이용 변화", "problem": "토지 피복 변화의 시공간 동역학 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239997489", "object": "Lake Van", "problem": "기후 변화의 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7119264800", "object": "파라이바 주의 이산화탄소(CO₂) 포집량", "problem": "공간적, 계절적, 연간 변동성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392661730", "object": "농업 가뭄 모니터링", "problem": "위성 토양 수분 데이터를 활용한 가뭄 조기 경고 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392582703", "object": "눈물의 수분량", "problem": "눈물의 수분량을 직접 측정하는 기술 개발", "relevant": true, "model": "gpt-4o-mini"}

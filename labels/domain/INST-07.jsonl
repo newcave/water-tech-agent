@@ -1331,3 +1331,5 @@
 {"id": "W7204994334", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "확률적 모델링 및 불확실성 정량화", "problem": "일반적인 목적의 확률적 모델링 프레임워크 필요"}
 {"id": "W7240024379", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "그린란드의 수상 빙하 수계", "problem": "빙하 수계의 체계적인 대규모 매핑을 가능하게 하려는"}
 {"id": "W7240026235", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북극 담수원", "problem": "담수원의 출처를 탐지하고 분석하기"}
+{"id": "W4409406836", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강수 예측", "problem": "다중공선성 문제 해결"}
+{"id": "W7240049586", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "복합 유체 흐름 현상", "problem": "수학적 안정성 및 파동 전파 분석"}

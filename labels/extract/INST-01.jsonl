@@ -3827,3 +3827,11 @@
 {"id": "W7135187124", "object": "Gundar River Basin의 수자원 관리", "problem": "수자원 관리 개선을 위한 증발산량 정량화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7129562129", "object": "농촌 지역 사회", "problem": "과학과 기술을 활용한 농촌 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7125956435", "object": "샤토 드 메종의 지하 구조물", "problem": "지하 구조물의 기능적 운영 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240930792", "object": "주거 개발", "problem": "환경 성능과 사회적 복지를 통합하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240947399", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7240927106", "object": "타슈켄트 지역의 도시 인프라", "problem": "인프라 압박 해결하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240932350", "object": "카자흐스탄 키질로르다 지역의 물 공급 및 폐수 처리 인프라", "problem": "인프라의 신뢰성, 품질 및 생애 주기 비용 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240085223", "object": "신도시 외곽 개발의 자연 기반 대체 수처리 경관", "problem": "이해관계자의 NATL 수용 장벽 및 촉진 요인 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240699320", "object": "Kayalıköy Dam의 수질", "problem": "청산균의 다양성과 독소 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408444207", "object": "이탈리아의 수문학적 데이터", "problem": "접근성을 높이고 인식 제고하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4411375669", "object": "농업의 지속 가능성", "problem": "농업에서의 환경 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

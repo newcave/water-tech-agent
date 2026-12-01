@@ -3611,3 +3611,7 @@
 {"id": "W7162547513", "object": "재생 가능 에너지의 사회적 건강과 환경 정의", "problem": "사회적 건강과 환경 정의 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7154492446", "object": "도로 터널의 에너지 효율성", "problem": "에너지 수요 및 생애 주기 비용 감소", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240142280", "object": "기존 수력 발전소의 운영 효율성", "problem": "운영 유연성 향상 및 에너지 생산 증가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240933176", "object": "중앙아시아의 전력 수요", "problem": "전력 수요 증가에 대응하기 위한 녹색 산업 전환", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240114124", "object": "Furnas 수력 발전소 저수지의 구름 덮임", "problem": "구름 덮임에 대한 호수 바람의 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408778314", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7111919858", "object": "네팔의 경제 개혁", "problem": "경제 성장 회복 지원", "relevant": true, "model": "gpt-4o-mini"}

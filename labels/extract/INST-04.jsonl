@@ -1189,3 +1189,5 @@
 {"id": "W7240280467", "object": "아랄-시르다리야 분지의 저수지", "problem": "저수지 구조적 실패 위험 감소", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7135225730", "object": "tailings dam", "problem": "신뢰할 수 있는 평가를 위한 계산 비용 절감", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240481022", "object": "도시 호수 댐의 안전성", "problem": "극한 강우 사건에서의 안전성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239031674", "object": "콘크리트 댐의 안전성", "problem": "여러 댐의 내부 압력 가정 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4406262518", "object": "댐 안전성", "problem": "전문가 및 지역 사회의 교육 부족 해결", "relevant": true, "model": "gpt-4o-mini"}

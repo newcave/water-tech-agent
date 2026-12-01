@@ -6929,3 +6929,20 @@
 {"id": "W7240135896", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공공 수돗물 공급 시스템의 수질", "problem": "미세플라스틱의 존재 조사"}
 {"id": "W7131473972", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고혈압 쥐의 신경 손상", "problem": "히포캠퍼스의 페로프토시스 악화"}
 {"id": "W4416790448", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미세플라스틱", "problem": "탐지 및 분류 방법 개발"}
+{"id": "W7240928669", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Dnipro 강의 수돗물", "problem": "자연 유기물 제거"}
+{"id": "W7240929230", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Konark 및 Gop 지역의 지하수", "problem": "지하수의 품질 평가 및 음용수로서의 적합성 확인"}
+{"id": "W7240937783", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아쿠레 대도시의 지하수", "problem": "음용수 생산 적합성 조사"}
+{"id": "W7240943300", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아쿠레 대도시의 지하수", "problem": "음용수 생산 적합성 조사"}
+{"id": "W7240943543", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "만성 위축성 위염", "problem": "위염 치료 효과 개선"}
+{"id": "W7240944011", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중성 광산 배수(NMD)", "problem": "음용수 회수"}
+{"id": "W7240946915", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "이란의 물 안전성", "problem": "WASH 서비스 접근성과 환경 압력 간의 관계 분석"}
+{"id": "W7240929291", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "즉석 음료 분말의 관능적 특성", "problem": "몰토덱스트린 농도의 영향을 분석하다"}
+{"id": "W4415508185", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가축의 음용수", "problem": "물의 품질 개선"}
+{"id": "W4414887063", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Potiskum의 지하수", "problem": "지하수 품질 저하 문제 해결"}
+{"id": "W7240128366", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "파라프로바이오틱스", "problem": "파라프로바이오틱스의 생산 조건 최적화 및 혈당 감소 효과 평가"}
+{"id": "W4413258809", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고혈압 관리", "problem": "비약물적 치료법을 통한 고혈압 예방"}
+{"id": "W7240448942", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기본적인 위생 서비스", "problem": "기본적인 위생 서비스의 보편화 도전"}
+{"id": "W4411581825", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식도 이완불능증 환자", "problem": "안전하고 용이한 근절개 수술을 위한 공간 생성"}
+{"id": "W4411610371", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Moran River의 수질", "problem": "수질 특성 평가"}
+{"id": "W4411396587", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물의 품질", "problem": "물의 품질을 분석하고 비교하기"}
+{"id": "W4411531367", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "육계의 성장 성능과 장 건강", "problem": "항생제 대체 효과 평가"}

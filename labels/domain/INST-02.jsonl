@@ -2073,3 +2073,9 @@
 {"id": "W7152593102", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "영구 동토 지배 하의 강 시스템에서의 퇴적물 운반", "problem": "퇴적물 운반의 시공간 변화 이해"}
 {"id": "W7135388484", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "수자원 관리에서의 모델링 관행", "problem": "모델링 관행에 대한 비판적 성찰"}
 {"id": "W7126101380", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Yetthinahole catchment area", "problem": "토양 침식 문제 해결"}
+{"id": "W4412790454", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강수 유출 예측", "problem": "정확한 강수 유출 모델링"}
+{"id": "W4408432165", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지중수 역학", "problem": "장기적인 가지치기가 지중수에 미치는 영향 이해하기"}
+{"id": "W4408440196", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "부다 열수 카르스트 시스템의 지열 자원", "problem": "지열 탐사 위험 평가"}
+{"id": "W4408484107", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Licata 평원의 지하수 자원", "problem": "토지 이용 변화와 기후 변동의 영향 분석"}
+{"id": "W7240113420", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유량 측정의 불확실성", "problem": "모델링을 통한 불확실성 개선"}
+{"id": "W4392759717", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "남부 안데스의 수자원", "problem": "기후 변화가 흐름에 미치는 영향을 완화하거나 지연시키기 위한 요소 검토"}

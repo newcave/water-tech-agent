@@ -3527,3 +3527,6 @@
 {"id": "W7162547513", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "재생 가능 에너지의 사회적 건강과 환경 정의", "problem": "사회적 건강과 환경 정의 개선"}
 {"id": "W7154492446", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도로 터널의 에너지 효율성", "problem": "에너지 수요 및 생애 주기 비용 감소"}
 {"id": "W7240142280", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "기존 수력 발전소의 운영 효율성", "problem": "운영 유연성 향상 및 에너지 생산 증가"}
+{"id": "W7240933176", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "중앙아시아의 전력 수요", "problem": "전력 수요 증가에 대응하기 위한 녹색 산업 전환"}
+{"id": "W7240114124", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Furnas 수력 발전소 저수지의 구름 덮임", "problem": "구름 덮임에 대한 호수 바람의 영향 평가"}
+{"id": "W7111919858", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "네팔의 경제 개혁", "problem": "경제 성장 회복 지원"}
