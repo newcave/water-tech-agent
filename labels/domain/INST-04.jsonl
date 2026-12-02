@@ -1178,3 +1178,6 @@
 {"id": "W7240481022", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 호수 댐의 안전성", "problem": "극한 강우 사건에서의 안전성 평가"}
 {"id": "W7239031674", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "콘크리트 댐의 안전성", "problem": "여러 댐의 내부 압력 가정 평가"}
 {"id": "W4406262518", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "댐 안전성", "problem": "전문가 및 지역 사회의 교육 부족 해결"}
+{"id": "W7241638007", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토목 공학의 안전성과 품질", "problem": "AI 모델의 신뢰성 평가"}
+{"id": "W7241643135", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "barragens", "problem": "모니터링 및 안전성 향상"}
+{"id": "W4405902379", "domain_primary": "W2", "domain_secondary": ["W1"], "confidence": 0.9, "domain_ver": "v0.1", "object": "O-eo 저수지", "problem": "홍수 유입 및 유출 동역학 이해"}

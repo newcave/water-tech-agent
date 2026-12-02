@@ -6332,3 +6332,13 @@
 {"id": "W7119264800", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "파라이바 주의 이산화탄소(CO₂) 포집량", "problem": "공간적, 계절적, 연간 변동성 평가"}
 {"id": "W4392661730", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업 가뭄 모니터링", "problem": "위성 토양 수분 데이터를 활용한 가뭄 조기 경고 개선"}
 {"id": "W4392582703", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "눈물의 수분량", "problem": "눈물의 수분량을 직접 측정하는 기술 개발"}
+{"id": "W7241639495", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브레이드 강의 조류 서식지", "problem": "조류 서식지 복원 관리 개선"}
+{"id": "W7241646616", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "생물 다양성", "problem": "AI를 활용한 생물 다양성 모니터링 및 보호 방법 탐구"}
+{"id": "W7241670343", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "위성 유래 해안선 추출 방법", "problem": "상호 운용성 및 오류 귀속 문제 해결"}
+{"id": "W7241603992", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "담수 호수 생태계", "problem": "환경 모니터링을 위한 데이터 통합 가능성 조사"}
+{"id": "W7241613339", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Al-Washash 유역의 수자원 관리", "problem": "표면 유출량 추정"}
+{"id": "W7241624960", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Talla 및 Megget 저수지의 수자원 회복력", "problem": "저수지의 수변 동태 및 퇴적물 취약성 평가"}
+{"id": "W4395956640", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Achanakmar-Amarkantak Biosphere Reserve의 수면 수역", "problem": "수면 수역의 시공간 변화 패턴 분석"}
+{"id": "W4392916999", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "위성 수질 제품의 검증", "problem": "위성 데이터와 현장 데이터의 일치성 분석"}
+{"id": "W7241827251", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Türkiye'deki su kalitesi", "problem": "dijital teknolojilerle izlemek"}
+{"id": "W7241497253", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하천 주변 생태계", "problem": "복원 필요성 식별"}

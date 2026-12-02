@@ -3615,3 +3615,10 @@
 {"id": "W7240114124", "object": "Furnas 수력 발전소 저수지의 구름 덮임", "problem": "구름 덮임에 대한 호수 바람의 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4408778314", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7111919858", "object": "네팔의 경제 개혁", "problem": "경제 성장 회복 지원", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241592796", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7241597325", "object": "가상 발전소(VPP)", "problem": "탄소 배출 및 운영 비용 최소화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241616081", "object": "대형 심층 저수지의 열적 층화", "problem": "열적 층화의 진화를 이해하고 관리하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241676260", "object": "Gurara River Basin", "problem": "유역 수문학 특성 파악", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4405587868", "object": "Ondava River", "problem": "최소 잔여 방류량 결정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4401198152", "object": "노르웨이의 수력 발전 부문", "problem": "효율적인 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4400589735", "object": "스웨덴의 유럽 뱀장어 자원", "problem": "자원 회복 및 보호 평가", "relevant": true, "model": "gpt-4o-mini"}

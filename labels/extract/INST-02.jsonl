@@ -2174,3 +2174,6 @@
 {"id": "W4408484107", "object": "Licata 평원의 지하수 자원", "problem": "토지 이용 변화와 기후 변동의 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240113420", "object": "유량 측정의 불확실성", "problem": "모델링을 통한 불확실성 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4392759717", "object": "남부 안데스의 수자원", "problem": "기후 변화가 흐름에 미치는 영향을 완화하거나 지연시키기 위한 요소 검토", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241500192", "object": "음용수의 미세 및 나노 플라스틱", "problem": "미세 및 나노 플라스틱 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4403320433", "object": "Seine River Basin의 수자원", "problem": "기후 변화가 수자원에 미치는 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392124650", "object": "지역 수자원 오염", "problem": "경량 강수의 통계적 기준 설정", "relevant": true, "model": "gpt-4o-mini"}

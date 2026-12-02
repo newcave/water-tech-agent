@@ -1374,3 +1374,5 @@
 {"id": "W7240026235", "object": "북극 담수원", "problem": "담수원의 출처를 탐지하고 분석하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4409406836", "object": "강수 예측", "problem": "다중공선성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240049586", "object": "복합 유체 흐름 현상", "problem": "수학적 안정성 및 파동 전파 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241630268", "object": "미국의 하천 클로로필-a 위험", "problem": "미래 하천 클로로필-a 위험 예측 및 관리 우선순위 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241646518", "object": "극한 강우로 유발된 군집 산사태", "problem": "지역 위험 평가", "relevant": true, "model": "gpt-4o-mini"}

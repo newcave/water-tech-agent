@@ -3530,3 +3530,9 @@
 {"id": "W7240933176", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "중앙아시아의 전력 수요", "problem": "전력 수요 증가에 대응하기 위한 녹색 산업 전환"}
 {"id": "W7240114124", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Furnas 수력 발전소 저수지의 구름 덮임", "problem": "구름 덮임에 대한 호수 바람의 영향 평가"}
 {"id": "W7111919858", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "네팔의 경제 개혁", "problem": "경제 성장 회복 지원"}
+{"id": "W7241597325", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가상 발전소(VPP)", "problem": "탄소 배출 및 운영 비용 최소화"}
+{"id": "W7241616081", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대형 심층 저수지의 열적 층화", "problem": "열적 층화의 진화를 이해하고 관리하기"}
+{"id": "W7241676260", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Gurara River Basin", "problem": "유역 수문학 특성 파악"}
+{"id": "W4405587868", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Ondava River", "problem": "최소 잔여 방류량 결정"}
+{"id": "W4401198152", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "노르웨이의 수력 발전 부문", "problem": "효율적인 관리 개선"}
+{"id": "W4400589735", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "스웨덴의 유럽 뱀장어 자원", "problem": "자원 회복 및 보호 평가"}
