@@ -2082,3 +2082,8 @@
 {"id": "W7241500192", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 미세 및 나노 플라스틱", "problem": "미세 및 나노 플라스틱 제거"}
 {"id": "W4403320433", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Seine River Basin의 수자원", "problem": "기후 변화가 수자원에 미치는 영향 평가"}
 {"id": "W4392124650", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지역 수자원 오염", "problem": "경량 강수의 통계적 기준 설정"}
+{"id": "W7241966530", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "말라위의 지리적 경관", "problem": "지리적 및 문화적 관계를 이해하려는"}
+{"id": "W7241982360", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수위-유량 관계", "problem": "수위-유량 관계를 정량화하기"}
+{"id": "W4386748415", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Salipit River Basin의 수자원 관리", "problem": "토지 이용 및 토지 피복 변화의 영향을 정량화하기"}
+{"id": "W4379882595", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 자원", "problem": "기후 변화로 인한 지하수 자원의 감소 및 품질 저하"}
+{"id": "W4324339476", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Upper Awash 유역의 수자원", "problem": "LULC 변화가 수자원에 미치는 영향 분석"}

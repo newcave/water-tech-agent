@@ -3536,3 +3536,12 @@
 {"id": "W4405587868", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Ondava River", "problem": "최소 잔여 방류량 결정"}
 {"id": "W4401198152", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "노르웨이의 수력 발전 부문", "problem": "효율적인 관리 개선"}
 {"id": "W4400589735", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "스웨덴의 유럽 뱀장어 자원", "problem": "자원 회복 및 보호 평가"}
+{"id": "W7241959176", "domain_primary": "W8", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Nenggiri 수력 발전 프로젝트의 생물 다양성 및 문화 유산", "problem": "환경 및 유산 접근 방식을 유지하고 개선할지 결정하기"}
+{"id": "W7241967278", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "저탄소 에너지 콘텐츠", "problem": "소셜 미디어에서의 공공 논의 부족"}
+{"id": "W7241985878", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전 저수지의 최적 운영", "problem": "전력 생산과 수위 안전성 간의 균형을 맞추기"}
+{"id": "W7241993246", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전", "problem": "에너지 전환에서의 역할 개선"}
+{"id": "W7241953967", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "아르키메데스 나사형 터빈의 성능", "problem": "갭 누수를 줄이기"}
+{"id": "W7240064222", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중앙 및 남미의 수상 태양광 발전", "problem": "수상 태양광 발전의 배치 가능성 및 경제성 평가"}
+{"id": "W4390620990", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "고립된 마을의 재생 가능 에너지 시스템", "problem": "경제적 성능 조사"}
+{"id": "W4322211347", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질 국가 통합 시스템의 수력 발전소", "problem": "수력 발전소 운영을 위한 유량 예측 기술 평가 및 비교"}
+{"id": "W4324046770", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "어류 자원 관리", "problem": "자원 보존 및 관리 개선"}

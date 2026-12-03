@@ -3848,3 +3848,18 @@
 {"id": "W4392590792", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4391402428", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4390670325", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7241968117", "object": "프랑스 산업 사고 기록에서 자연재해 유발 기술적 사고(Natech)", "problem": "기록 변화가 Natech 추세에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241985962", "object": "북동부 나이지리아의 대규모 태양광 발전", "problem": "전력 공급 개선 및 화석 연료 의존도 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241990306", "object": "지하 유틸리티 네트워크", "problem": "자동화된 유틸리티 매핑의 신뢰성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242007306", "object": "세덴토 밸리의 수자원 관리", "problem": "수자원 관리 최적화 전략 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242009945", "object": "어린이의 영양 상태", "problem": "영양 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241972007", "object": "사우디 아라비아의 스마트 물 미터 투자", "problem": "투자 평가 및 지역 배치 계획", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241977360", "object": "하라레의 폐수 수송 네트워크", "problem": "폐수 흐름 데이터 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241988691", "object": "물 자원 할당 계획", "problem": "물 수요 예측 패턴 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240822717", "object": "수돗물 손실 관리 구성 요소", "problem": "수돗물 손실 관리에서 효과적인 구성 요소를 결정하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4388657998", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4388140707", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4387844378", "object": "식도 GI 기질종양", "problem": "희귀 사례의 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4387309113", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4384935425", "object": "환자의 소변 내 벤조디아제핀 검출", "problem": "검사 방법의 신뢰성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4384206309", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

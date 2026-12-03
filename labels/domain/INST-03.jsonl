@@ -6961,3 +6961,25 @@
 {"id": "W7119394992", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업용 폐수 처리 시스템", "problem": "폐수 처리 성능 개선"}
 {"id": "W4391361807", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "zebrafish의 신경내분비 시스템", "problem": "아트라진 노출로 인한 내분비 축의 부정적 영향 메커니즘 설명"}
 {"id": "W7241640195", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Achebyat 및 Hasawnah 심층 지하수 대수층", "problem": "심층 대수층의 수자원 잠재력 및 품질 파악"}
+{"id": "W7241942813", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Saveh의 음용수 공급 시스템", "problem": "안전성 평가 및 위험 관리 개선"}
+{"id": "W7241947364", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "비만 관련 심장 및 혈관 구조 변화", "problem": "산화 스트레스와 염증에 따른 손상 이해"}
+{"id": "W7241956777", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상업용 음용수의 물리화학적 품질", "problem": "상업용 음용수 브랜드 간의 비교 및 품질 차이 분석"}
+{"id": "W7241957690", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상업적 식수 및 포장 식품의 미세플라스틱 오염", "problem": "인간 건강 위험 평가"}
+{"id": "W7241972658", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS(퍼플루오르화합물)", "problem": "PFAS 제거의 신뢰성 향상"}
+{"id": "W7241979010", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Tigris River sediments in drinking water stations basins", "problem": "물리적 특성 평가 및 변동성 분석"}
+{"id": "W7241990940", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Al Badaa Canal의 수질", "problem": "수질 개선 및 이해"}
+{"id": "W7242005030", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "미국 카운티 자폐증 클러스터", "problem": "지형적 특징과의 관계 분석"}
+{"id": "W7242008231", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수컷 일본 메추리의 고환 건강", "problem": "고환 발달 개선"}
+{"id": "W7241668050", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미국 내 아동 자폐 스펙트럼 장애(ASD) 유병률 군집", "problem": "지리적 요인과의 관계 분석"}
+{"id": "W7241973751", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공공 건강 모니터링", "problem": "화학적 모니터링 개선"}
+{"id": "W7241998139", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지구력 성능과 점프 성능", "problem": "회복 음료의 효과 비교"}
+{"id": "W7242000680", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 닭의 사육 품질", "problem": "코코넛 물 보충의 효과 평가"}
+{"id": "W7242029012", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Cobb 500 육계의 성장 및 혈액 매개변수", "problem": "성장 및 건강 개선"}
+{"id": "W7242058114", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "자연수의 오염 제거", "problem": "수질 개선을 위한 방법 개발"}
+{"id": "W7239734539", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 성장 성능 및 면역 기능", "problem": "항생제 없이 성장 효율을 향상시키는 방법 찾기"}
+{"id": "W7241987374", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인체 내 알루미늄 축적", "problem": "알루미늄의 식이 경로와 건강 영향 이해하기"}
+{"id": "W4386596599", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "라 린코나다 광산 캠프의 환경", "problem": "고형 폐기물 오염 해결"}
+{"id": "W4386332080", "domain_primary": "W3", "domain_secondary": [], "confidence": 1.0, "domain_ver": "v0.1", "object": "수질 오염", "problem": "수질 오염 문제 해결"}
+{"id": "W4381663909", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Honakere Hobli의 음용수", "problem": "음용수의 품질을 분석하고 개선하기"}
+{"id": "W4379800286", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Karaknath 병아리", "problem": "콜리바실로시스 발생 및 조기 사망 문제 해결"}
+{"id": "W4361263994", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "염수", "problem": "염수 처리 개선"}

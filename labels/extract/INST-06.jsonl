@@ -6398,3 +6398,16 @@
 {"id": "W4392916999", "object": "위성 수질 제품의 검증", "problem": "위성 데이터와 현장 데이터의 일치성 분석", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241827251", "object": "Türkiye'deki su kalitesi", "problem": "dijital teknolojilerle izlemek", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241497253", "object": "하천 주변 생태계", "problem": "복원 필요성 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7135078037", "object": "Ensenada de La Paz의 해안 변화", "problem": "해안 변화 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241948379", "object": "환경 오염 모니터링", "problem": "오염 물질의 공간적 변화 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241969014", "object": "중세 고고학 유적지의 공간 분포 패턴", "problem": "중세 정착 시스템 형성에 영향을 미친 환경 및 지리적 요인 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241991551", "object": "대기 중의 수증기", "problem": "위성 기반 수증기 제품의 정확성 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242000124", "object": "스웨덴 내수 수질", "problem": "수질 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242009284", "object": "브라질 텔레스 피레스 지역의 토지 이용 및 토지 피복", "problem": "위성 이미지 시계열을 통한 매핑 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241628441", "object": "Nfifikh 유역의 토양 자원", "problem": "물 침식 취약성 평가 및 토양 보존 우선 지역 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242024028", "object": "한국 연안 수역의 해양 색상 제품", "problem": "신뢰할 수 있는 검증 방법 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7214621808", "object": "한국 연안의 총 부유물질(TSM)", "problem": "TSM의 정확한 추정 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241970176", "object": "Kamrup Metropolitan district의 토지 이용 및 토지 피복 변화", "problem": "도시 성장의 환경적 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242023128", "object": "토양 수분", "problem": "정확한 토양 수분 정보 제공", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4390741627", "object": "농작물의 유전 질병", "problem": "질병 예측 및 진단 비용 절감", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241675929", "object": "Nasarawa LGA의 식생 및 토지 이용 유형", "problem": "식생 및 토지 이용 유형 매핑", "relevant": true, "model": "gpt-4o-mini"}

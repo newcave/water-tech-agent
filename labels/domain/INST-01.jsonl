@@ -3720,3 +3720,14 @@
 {"id": "W7241658716", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "PT XYZ의 유동성", "problem": "채권 관리 효율성 개선"}
 {"id": "W7240231963", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 유틸리티", "problem": "이상 탐지 및 위치 파악"}
 {"id": "W4403871854", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지속 가능한 건축 관행", "problem": "건축 환경이 인간 건강과 자연 환경에 미치는 영향을 줄이기"}
+{"id": "W7241968117", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "프랑스 산업 사고 기록에서 자연재해 유발 기술적 사고(Natech)", "problem": "기록 변화가 Natech 추세에 미치는 영향 분석"}
+{"id": "W7241985962", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북동부 나이지리아의 대규모 태양광 발전", "problem": "전력 공급 개선 및 화석 연료 의존도 감소"}
+{"id": "W7241990306", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지하 유틸리티 네트워크", "problem": "자동화된 유틸리티 매핑의 신뢰성 향상"}
+{"id": "W7242007306", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "세덴토 밸리의 수자원 관리", "problem": "수자원 관리 최적화 전략 평가"}
+{"id": "W7242009945", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "어린이의 영양 상태", "problem": "영양 문제 해결"}
+{"id": "W7241972007", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사우디 아라비아의 스마트 물 미터 투자", "problem": "투자 평가 및 지역 배치 계획"}
+{"id": "W7241977360", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하라레의 폐수 수송 네트워크", "problem": "폐수 흐름 데이터 부족 해결"}
+{"id": "W7241988691", "domain_primary": "W5", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 자원 할당 계획", "problem": "물 수요 예측 패턴 이해"}
+{"id": "W7240822717", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 손실 관리 구성 요소", "problem": "수돗물 손실 관리에서 효과적인 구성 요소를 결정하기"}
+{"id": "W4387844378", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식도 GI 기질종양", "problem": "희귀 사례의 관리"}
+{"id": "W4384935425", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "환자의 소변 내 벤조디아제핀 검출", "problem": "검사 방법의 신뢰성 평가"}
