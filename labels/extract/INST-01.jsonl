@@ -3863,3 +3863,11 @@
 {"id": "W4387309113", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4384935425", "object": "환자의 소변 내 벤조디아제핀 검출", "problem": "검사 방법의 신뢰성 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4384206309", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7242280531", "object": "유틸리티 부문 보안 운영 아키텍처", "problem": "보안 운영의 효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242078926", "object": "콜롬비아의 혼합 자본 공공 유틸리티 기업", "problem": "정치적 영향력 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242146038", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7242183524", "object": "곤다르 시의 수돗물 공급 시스템", "problem": "수압, 유속 및 물 손실 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242322297", "object": "Tirta Anai 지역 음용수 공공 서비스", "problem": "디지털 인재 역량 개발 전략", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7143353165", "object": "사우디아라비아의 국내 물 수요", "problem": "물 수요 예측 및 지속 가능성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4307827215", "object": "히마찰 프라데시의 자연 재해", "problem": "홍수 및 눈사태 위험 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241474239", "object": "Porsuk Basin의 수질 모델", "problem": "GEMStat 데이터를 활용한 수질 모델의 유용성 조사", "relevant": true, "model": "gpt-4o-mini"}

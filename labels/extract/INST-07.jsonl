@@ -1376,3 +1376,5 @@
 {"id": "W7240049586", "object": "복합 유체 흐름 현상", "problem": "수학적 안정성 및 파동 전파 분석", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241630268", "object": "미국의 하천 클로로필-a 위험", "problem": "미래 하천 클로로필-a 위험 예측 및 관리 우선순위 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241646518", "object": "극한 강우로 유발된 군집 산사태", "problem": "지역 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242082764", "object": "물과 건강 시스템의 회복력", "problem": "기후 변화로 인한 위험 예측 및 자원 분배 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242199014", "object": "영구동토의 동결-해동 역학", "problem": "동결-해동 모니터링 개선", "relevant": true, "model": "gpt-4o-mini"}

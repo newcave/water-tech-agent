@@ -3545,3 +3545,8 @@
 {"id": "W4390620990", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "고립된 마을의 재생 가능 에너지 시스템", "problem": "경제적 성능 조사"}
 {"id": "W4322211347", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질 국가 통합 시스템의 수력 발전소", "problem": "수력 발전소 운영을 위한 유량 예측 기술 평가 및 비교"}
 {"id": "W4324046770", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "어류 자원 관리", "problem": "자원 보존 및 관리 개선"}
+{"id": "W7242117855", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "폴란드의 전력 생산 현장", "problem": "사회적 경험을 이해하고 개선하기"}
+{"id": "W7242186320", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "계단식 저수지 운영", "problem": "블루워터 경계 보호 통합"}
+{"id": "W7241954841", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전소의 저수지 운영", "problem": "전력 생산과 수자원 수요 간의 균형 맞추기"}
+{"id": "W7241629399", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "관개 수로의 소규모 수력 발전 시스템", "problem": "얼음 덩어리의 유입으로 인한 발전 출력 감소 및 로터 정지 문제 해결"}
+{"id": "W4313396498", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강의 에너지 활용", "problem": "수력 발전을 위한 테스트 장비 모델링"}

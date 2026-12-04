@@ -6411,3 +6411,11 @@
 {"id": "W7242023128", "object": "토양 수분", "problem": "정확한 토양 수분 정보 제공", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4390741627", "object": "농작물의 유전 질병", "problem": "질병 예측 및 진단 비용 절감", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241675929", "object": "Nasarawa LGA의 식생 및 토지 이용 유형", "problem": "식생 및 토지 이용 유형 매핑", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242191441", "object": "포르투갈 해안의 해조류 및 비해조류 식물", "problem": "해조류 서식지 적합성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242240196", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7242303620", "object": "수계-저수지 시스템의 생태적 과정", "problem": "영향을 미치는 수리-열적 변수를 이해하고 관리하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242008695", "object": "위성 기반 수증기 제품", "problem": "정확도 차이 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242303802", "object": "호수의 식물플랑크톤 분류", "problem": "위성 센서 특성의 영향을 조사하다", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242304854", "object": "레바논의 농작물 생태학적 특성", "problem": "계절적 캐노피 동역학 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242099650", "object": "수역의 최적 밴드 조합", "problem": "최적의 밴드 조합을 식별하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239410535", "object": "Prince Edward Island의 해안선 및 육수 변화", "problem": "해안선 및 육수 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}

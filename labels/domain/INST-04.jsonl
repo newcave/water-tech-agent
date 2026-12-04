@@ -1182,3 +1182,5 @@
 {"id": "W7241643135", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "barragens", "problem": "모니터링 및 안전성 향상"}
 {"id": "W4405902379", "domain_primary": "W2", "domain_secondary": ["W1"], "confidence": 0.9, "domain_ver": "v0.1", "object": "O-eo 저수지", "problem": "홍수 유입 및 유출 동역학 이해"}
 {"id": "W7242001532", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 안전 모니터링 지식 그래프", "problem": "지식 그래프 자동 구축"}
+{"id": "W7242169017", "domain_primary": "W8", "domain_secondary": ["W7"], "confidence": 0.8, "domain_ver": "v0.1", "object": "고산 아시아의 수력 발전 안전성", "problem": "기후 변화로 인한 복합 재해 위험 평가"}
+{"id": "W7241364475", "domain_primary": "W2", "domain_secondary": ["W1"], "confidence": 0.9, "domain_ver": "v0.1", "object": "Berdan Dam 건설 현장", "problem": "홍수 문제 해결"}

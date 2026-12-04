@@ -3731,3 +3731,10 @@
 {"id": "W7240822717", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 손실 관리 구성 요소", "problem": "수돗물 손실 관리에서 효과적인 구성 요소를 결정하기"}
 {"id": "W4387844378", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식도 GI 기질종양", "problem": "희귀 사례의 관리"}
 {"id": "W4384935425", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "환자의 소변 내 벤조디아제핀 검출", "problem": "검사 방법의 신뢰성 평가"}
+{"id": "W7242280531", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "유틸리티 부문 보안 운영 아키텍처", "problem": "보안 운영의 효율성 향상"}
+{"id": "W7242078926", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "콜롬비아의 혼합 자본 공공 유틸리티 기업", "problem": "정치적 영향력 감소"}
+{"id": "W7242183524", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "곤다르 시의 수돗물 공급 시스템", "problem": "수압, 유속 및 물 손실 부족 해결"}
+{"id": "W7242322297", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Tirta Anai 지역 음용수 공공 서비스", "problem": "디지털 인재 역량 개발 전략"}
+{"id": "W7143353165", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "사우디아라비아의 국내 물 수요", "problem": "물 수요 예측 및 지속 가능성 평가"}
+{"id": "W4307827215", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "히마찰 프라데시의 자연 재해", "problem": "홍수 및 눈사태 위험 분석"}
+{"id": "W7241474239", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Porsuk Basin의 수질 모델", "problem": "GEMStat 데이터를 활용한 수질 모델의 유용성 조사"}

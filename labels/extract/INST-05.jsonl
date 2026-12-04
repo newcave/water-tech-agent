@@ -3631,3 +3631,8 @@
 {"id": "W4390620990", "object": "고립된 마을의 재생 가능 에너지 시스템", "problem": "경제적 성능 조사", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4322211347", "object": "브라질 국가 통합 시스템의 수력 발전소", "problem": "수력 발전소 운영을 위한 유량 예측 기술 평가 및 비교", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4324046770", "object": "어류 자원 관리", "problem": "자원 보존 및 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242117855", "object": "폴란드의 전력 생산 현장", "problem": "사회적 경험을 이해하고 개선하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242186320", "object": "계단식 저수지 운영", "problem": "블루워터 경계 보호 통합", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241954841", "object": "수력 발전소의 저수지 운영", "problem": "전력 생산과 수자원 수요 간의 균형 맞추기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7241629399", "object": "관개 수로의 소규모 수력 발전 시스템", "problem": "얼음 덩어리의 유입으로 인한 발전 출력 감소 및 로터 정지 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4313396498", "object": "강의 에너지 활용", "problem": "수력 발전을 위한 테스트 장비 모델링", "relevant": true, "model": "gpt-4o-mini"}

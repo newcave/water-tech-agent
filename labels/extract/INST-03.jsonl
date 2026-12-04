@@ -7099,3 +7099,17 @@
 {"id": "W4381663909", "object": "Honakere Hobli의 음용수", "problem": "음용수의 품질을 분석하고 개선하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4379800286", "object": "Karaknath 병아리", "problem": "콜리바실로시스 발생 및 조기 사망 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4361263994", "object": "염수", "problem": "염수 처리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242315873", "object": "방글라데시 라자샤히의 슬럼 지역 주민들의 물과 위생 서비스", "problem": "서비스 결과의 지속 가능성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242088643", "object": "보니 섬의 수돗물에서의 곰팡이 군집 구성", "problem": "곰팡이 다양성 및 조성 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242175574", "object": "소아 급성 설사를 앓고 있는 어린이에서 분리된 Shigella spp.", "problem": "Shigella spp.의 항균제 내성 및 바이오필름 형성 능력 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242233056", "object": "아프리카 호른 지역의 신장 건강", "problem": "기후 관련 위험 요소와 의료 중단을 포함한 임상 감시 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242253773", "object": "peat water", "problem": "humic acid, iron, and colour 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242324112", "object": "상업용 브로일러", "problem": "성장 성능 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242332028", "object": "Lake Erie의 미세시안톡신 초과 상태", "problem": "미세시안톡신 초과 확률 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4404787165", "object": "어류 양식에 사용되는 수원", "problem": "수원 유형과 계절적 변동이 수질 특성과 중금속 농도에 미치는 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242241644", "object": "Saveh의 음용수 공급 시스템", "problem": "안전성 평가 및 위험 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242314392", "object": "육계의 성장과 장 건강", "problem": "재사용된 깔짚과 코크시디아 백신 도전에서 장 손상을 줄이기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242226067", "object": "5세 이하 아동의 설사 질병 발생", "problem": "가정의 물, 위생 및 청결 상태가 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242245522", "object": "인간의 건강과 안전한 분뇨 관리", "problem": "위험을 줄이기 위한 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242306791", "object": "테네시 주의 음용수", "problem": "PFAS 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240771126", "object": "안전한 식수 서비스", "problem": "접근성 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
