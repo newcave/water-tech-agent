@@ -1197,3 +1197,10 @@
 {"id": "W7242001532", "object": "댐 안전 모니터링 지식 그래프", "problem": "지식 그래프 자동 구축", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242169017", "object": "고산 아시아의 수력 발전 안전성", "problem": "기후 변화로 인한 복합 재해 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241364475", "object": "Berdan Dam 건설 현장", "problem": "홍수 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242374991", "object": "지하에 서식하는 흰개미", "problem": "흰개미 활동의 환경적 원인 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242473451", "object": "수리 구조물의 안전성", "problem": "안전 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242496511", "object": "고아치 댐", "problem": "지진 후 안전성 평가 및 분류 지수 시스템 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242480171", "object": "댐 인프라 구조", "problem": "모니터링 및 제어 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242374669", "object": "개방형 광산 벽 및 Tailings 댐", "problem": "안전성 모니터링 및 변형 감지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7213452404", "object": "수자원 관리 분야의 안전", "problem": "직원 안전사고 예방", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7150920892", "object": "지하수 시스템", "problem": "오염물질의 이동 경로 이해 및 건강 위험 평가", "relevant": true, "model": "gpt-4o-mini"}

@@ -1184,3 +1184,10 @@
 {"id": "W7242001532", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 안전 모니터링 지식 그래프", "problem": "지식 그래프 자동 구축"}
 {"id": "W7242169017", "domain_primary": "W8", "domain_secondary": ["W7"], "confidence": 0.8, "domain_ver": "v0.1", "object": "고산 아시아의 수력 발전 안전성", "problem": "기후 변화로 인한 복합 재해 위험 평가"}
 {"id": "W7241364475", "domain_primary": "W2", "domain_secondary": ["W1"], "confidence": 0.9, "domain_ver": "v0.1", "object": "Berdan Dam 건설 현장", "problem": "홍수 문제 해결"}
+{"id": "W7242374991", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지하에 서식하는 흰개미", "problem": "흰개미 활동의 환경적 원인 이해하기"}
+{"id": "W7242473451", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수리 구조물의 안전성", "problem": "안전 문제 해결"}
+{"id": "W7242496511", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고아치 댐", "problem": "지진 후 안전성 평가 및 분류 지수 시스템 개발"}
+{"id": "W7242480171", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 인프라 구조", "problem": "모니터링 및 제어 개선"}
+{"id": "W7242374669", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "개방형 광산 벽 및 Tailings 댐", "problem": "안전성 모니터링 및 변형 감지"}
+{"id": "W7213452404", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 관리 분야의 안전", "problem": "직원 안전사고 예방"}
+{"id": "W7150920892", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 시스템", "problem": "오염물질의 이동 경로 이해 및 건강 위험 평가"}

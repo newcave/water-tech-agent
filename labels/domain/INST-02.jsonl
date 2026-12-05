@@ -2087,3 +2087,12 @@
 {"id": "W4386748415", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Salipit River Basin의 수자원 관리", "problem": "토지 이용 및 토지 피복 변화의 영향을 정량화하기"}
 {"id": "W4379882595", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 자원", "problem": "기후 변화로 인한 지하수 자원의 감소 및 품질 저하"}
 {"id": "W4324339476", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Upper Awash 유역의 수자원", "problem": "LULC 변화가 수자원에 미치는 영향 분석"}
+{"id": "W7242392192", "domain_primary": "W1", "domain_secondary": ["W3"], "confidence": 0.8, "domain_ver": "v0.1", "object": "중부 유럽 농업 유역의 질산염(NO₃⁻) 수출 행동", "problem": "기후 변화에 따른 극단적인 가뭄의 영향 분석"}
+{"id": "W7242480318", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "안탈리아와 메르신 해안 지역의 평균 기온 및 총 강수량 시계열", "problem": "동질성과 변화점 분석"}
+{"id": "W7242480358", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토양 건강과 환경 지속 가능성", "problem": "토양 관리 관행이 생물지구화학적 과정에 미치는 영향 이해하기"}
+{"id": "W7242517043", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "AI 데이터 센터의 수자원 접근성 및 수문학적 특성", "problem": "AI 데이터 센터의 수자원 사용에 따른 문제 분석"}
+{"id": "W7242534211", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "눈 덮임 관측", "problem": "구름으로 인한 데이터 공백 해소"}
+{"id": "W7213446418", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "엘시노어 밸리의 수자원 공급", "problem": "기후 변화에 따른 수자원 공급의 변화 대응"}
+{"id": "W7213404991", "domain_primary": "W8", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Vis 섬의 물 및 에너지 시스템", "problem": "신뢰할 수 있는 물과 에너지 시스템 확보"}
+{"id": "W7150920892", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 시스템", "problem": "오염물질의 이동 경로 이해 및 건강 위험 평가"}
+{"id": "W7135218358", "domain_primary": "W1", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Vienne 강 유역의 수자원", "problem": "미래 수자원 경로 및 할당 문제 지원"}

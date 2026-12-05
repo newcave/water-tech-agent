@@ -6362,3 +6362,18 @@
 {"id": "W7242304854", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "레바논의 농작물 생태학적 특성", "problem": "계절적 캐노피 동역학 평가"}
 {"id": "W7242099650", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "수역의 최적 밴드 조합", "problem": "최적의 밴드 조합을 식별하기"}
 {"id": "W7239410535", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Prince Edward Island의 해안선 및 육수 변화", "problem": "해안선 및 육수 변화 모니터링"}
+{"id": "W7242370383", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "개방형 광산의 생태환경 품질", "problem": "모니터링의 정확성 향상"}
+{"id": "W7242416752", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도 북서 히말라야 지역의 홍수 취약성", "problem": "재해 위험 감소를 위한 평가 및 계획"}
+{"id": "W7242430003", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업 생태계의 총 생물 생산성 및 탄소 동화", "problem": "농업 생태계에서 탄소 동화 추정 방법의 문제 해결"}
+{"id": "W7242431306", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소규모 담수체에서의 메탄 배출", "problem": "메탄 배출 추정의 정확성 향상"}
+{"id": "W7242517562", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "옥수수에서 UAV의 효과", "problem": "UAV의 실험적 및 장소 특정 환경에서의 정보 제공"}
+{"id": "W7242527047", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "위성 이미지 데이터셋", "problem": "수작업 레이블링 부담 경감"}
+{"id": "W7242534211", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "눈 덮임 관측", "problem": "구름으로 인한 데이터 공백 해소"}
+{"id": "W7241643750", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "인도의 지하수 자원", "problem": "지하수 고갈 문제 해결"}
+{"id": "W7242518320", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "작은 수역", "problem": "정확한 경계 재구성을 통한 식별 개선"}
+{"id": "W7242371932", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아제르바이잔 카스피해 지역의 해안 생태계", "problem": "해안 동태 및 생태 조건 평가"}
+{"id": "W7242458660", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "상부 카라바흐 지역의 토양 자원", "problem": "토양 자원의 공간 패턴 및 퇴화 과정 평가"}
+{"id": "W7242002037", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Mokwa Local Government Area의 토지 이용 및 토지 피복 변화", "problem": "지속 가능한 토지 관리를 위한 변화 평가"}
+{"id": "W7213463516", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강 및 수역 건강 관리", "problem": "모니터링 및 분석 능력의 불일치 해결"}
+{"id": "W7242041948", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하리아나의 토지 이용 및 토지 피복 변화", "problem": "토지 이용 변화에 따른 농업 및 도시화 압력 이해"}
+{"id": "W7242281267", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우즈베키스탄 안디잔 지역 아사카 지구의 토지 이용 및 토지 피복 변화", "problem": "장기적인 토지 이용 및 피복 동태 분석"}

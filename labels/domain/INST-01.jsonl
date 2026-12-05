@@ -3738,3 +3738,76 @@
 {"id": "W7143353165", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "사우디아라비아의 국내 물 수요", "problem": "물 수요 예측 및 지속 가능성 평가"}
 {"id": "W4307827215", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "히마찰 프라데시의 자연 재해", "problem": "홍수 및 눈사태 위험 분석"}
 {"id": "W7241474239", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Porsuk Basin의 수질 모델", "problem": "GEMStat 데이터를 활용한 수질 모델의 유용성 조사"}
+{"id": "W7242382609", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "산업용 물 관리 시스템", "problem": "자원 통합 부족 해결"}
+{"id": "W7242382662", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "체내 수분 구성", "problem": "체내 수분 상태 평가"}
+{"id": "W7242456015", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유지혈액투석(MHD) 환자의 체액 상태 및 영양 상태", "problem": "비침습적 체액 상태 평가 및 영양 상태 개선"}
+{"id": "W7241575933", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사용자 만족도", "problem": "시설 제공과 서비스 품질의 영향 조사"}
+{"id": "W7241599167", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토양 건강과 작물 생리", "problem": "abiotic stress 관리"}
+{"id": "W7213441780", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 회수 시설의 질", "problem": "질소 제거를 위한 효율성 향상"}
+{"id": "W7213442953", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북플로리다의 지하수 자원", "problem": "지하수 재충전을 위한 대안 프로젝트 개념 식별"}
+{"id": "W7213445810", "domain_primary": "W6", "domain_secondary": ["W7"], "confidence": 0.8, "domain_ver": "v0.1", "object": "노후화된 소화조 인프라", "problem": "성능과 신뢰성 유지"}
+{"id": "W7213446418", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "엘시노어 밸리의 수자원 공급", "problem": "기후 변화에 따른 수자원 공급의 변화 대응"}
+{"id": "W7213446984", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 처리 시설의 인프라 개선", "problem": "인프라 요구 사항 및 규제 준수 해결"}
+{"id": "W7213447244", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Clean Water Services의 데이터 관리 시스템", "problem": "데이터 통합 및 접근성 개선"}
+{"id": "W7213448575", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Vero Beach의 수자원 관리 및 지속 가능성", "problem": "대체 수자원 공급 확대를 통한 식수 소비 감소"}
+{"id": "W7213449451", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시설의 용량과 지속 가능성", "problem": "PCMF 기술을 통한 폐수 처리 효율성 향상"}
+{"id": "W7213452349", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고속 침전 시스템(HRC)", "problem": "고온 다습한 조건에서의 성능 최적화"}
+{"id": "W7213452709", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 분야의 의사결정 품질", "problem": "무의식적 편향 완화"}
+{"id": "W7213458257", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 관리 분야의 리더십", "problem": "리더십 개발 프로그램의 필요성"}
+{"id": "W7213463391", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Denton Creek Regional Wastewater System (DCRWS)", "problem": "운영자의 SRT 목표 설정 및 피크 유량 관리 관행 개발"}
+{"id": "W7213463846", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "자산 관리 시스템", "problem": "운영 데이터의 분산 문제 해결"}
+{"id": "W7213463923", "domain_primary": "W6", "domain_secondary": ["W8"], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 자원 회수 시설의 재생 가능 천연 가스 프로그램", "problem": "폐수 잔여물을 에너지 자원으로 전환하기"}
+{"id": "W7213464845", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지방 자치단체의 통합 계획", "problem": "통합 계획을 통한 수질 개선"}
+{"id": "W7213464917", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지역 염수 관리", "problem": "효율적인 지역 염수 관리 방안 개발"}
+{"id": "W7213467079", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농촌 지역의 폐수 프로젝트", "problem": "폐수 프로젝트 전달 개선을 위한 이해관계자 동맹 식별"}
+{"id": "W7213468504", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "WWTP 운영자", "problem": "운영자의 참여 및 삶의 질 향상"}
+{"id": "W7213468821", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Marshfield의 하수도 시스템", "problem": "하수도 시스템의 누수 문제 해결"}
+{"id": "W7213469248", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 및 폐수 관리 유틸리티", "problem": "AI 거버넌스 부족으로 인한 운영 리스크 해결"}
+{"id": "W7213470101", "domain_primary": "W6", "domain_secondary": ["W1"], "confidence": 0.8, "domain_ver": "v0.1", "object": "폭우 관리 및 하수도 시스템", "problem": "기후 변화에 따른 불확실성을 고려한 의사결정 개선"}
+{"id": "W7213470247", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공공 신뢰와 인식", "problem": "신뢰 구축 및 정보 전달"}
+{"id": "W7213470967", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고농도 TDS 생산수", "problem": "효율적인 처리 및 재사용 전략 개발"}
+{"id": "W7213440437", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "필라델피아의 수질", "problem": "수질 개선을 위한 모델 개발"}
+{"id": "W7213443582", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 처리 시설", "problem": "PFAS 잔여물 관리 문제 해결"}
+{"id": "W7213444831", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 인프라", "problem": "디지털 검사로 전환하여 검사 정확성 향상"}
+{"id": "W7213445011", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지역 하수도 시스템", "problem": "하수도 시스템 성능 개선 및 안정화"}
+{"id": "W7213446089", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "폐지 자원 회수", "problem": "에너지 회수 및 바이오슬러지 생산을 위한 폐지 관리"}
+{"id": "W7213447006", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "신시내티의 우수 관리 시스템", "problem": "홍수 문제를 완화하기 위한 대안 개발"}
+{"id": "W7213447668", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수도 시스템의 상호 의존성", "problem": "상호 의존성을 평가하고 해결 방법을 개발하기"}
+{"id": "W7213449900", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "플로리다 브로워드 카운티의 바이오솔리드 관리", "problem": "지속 가능한 바이오솔리드 관리 솔루션 개발"}
+{"id": "W7213451646", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 시스템의 수문학적 이해", "problem": "실시간 센서 데이터의 효율적 통합 및 분석"}
+{"id": "W7213451936", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "필라델피아의 결합 하수 시스템 내의 대형 하수관", "problem": "하수관 용량 평가 및 서비스 수준 개선"}
+{"id": "W7213452177", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 처리 시스템의 효율성", "problem": "산업 폐수의 영향 평가"}
+{"id": "W7213455086", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 슬러지 관리 및 자원 회수", "problem": "탄소 중립성 달성을 위한 기술적 성능 평가"}
+{"id": "W7213455113", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리에서의 PFAS", "problem": "PFAS 제거를 위한 혁신적인 전략 개발"}
+{"id": "W7213461687", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지역 사회의 물 서비스 개선", "problem": "주민들이 물 서비스 개선을 위해 지불할 의향"}
+{"id": "W7213461818", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "William E. Dunn Water Reclamation Facility의 폐수 슬러지", "problem": "슬러지 탈수 성능 최적화 및 비용 절감"}
+{"id": "W7213463516", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강과 수역의 건강", "problem": "모니터링 및 분석 도구 부족 해결"}
+{"id": "W7213464153", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 및 폐수 관리 인프라", "problem": "기후 변화에 대한 적응 전략 통합"}
+{"id": "W7213465454", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수도 시스템의 침투 및 유입(I/I) 관리", "problem": "I/I 감소의 비용 효과 비교"}
+{"id": "W7213465463", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 처리 과정에서의 암모니아 및 질산염 농도", "problem": "효율적인 공기 공급 제어 전략 비교"}
+{"id": "W7213467336", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS 오염", "problem": "규제 준수를 위한 효과적인 처리 솔루션 개발"}
+{"id": "W7213470269", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "WRRFs에서의 아산화질소(N₂O) 배출 모니터링", "problem": "N₂O 모니터링을 위한 실용적인 지침 개발"}
+{"id": "W7213472720", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Kline's Island Sewer System", "problem": "지역 하수 계획의 성공 요인 파악"}
+{"id": "W7213440627", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "바이오솔리드 관리", "problem": "대체 방법 이해 및 비용 평가"}
+{"id": "W7213440633", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수도 및 하수도 시스템의 인프라", "problem": "노후 인프라의 효율적 관리 및 위험 평가"}
+{"id": "W7213440883", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS 농도", "problem": "산업 배출 통제의 효과 평가"}
+{"id": "W7213443836", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "부분 탈질-아나목스(PdNA) 기술", "problem": "신뢰할 수 있는 제어 전략을 입증하기"}
+{"id": "W7213446349", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "콜롬비아 강 시스템", "problem": "기후 변화에 따른 위험 평가 및 인프라 계획 개선"}
+{"id": "W7213447175", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "데이터 센터 인프라의 신뢰성", "problem": "부식으로 인한 실패 방지"}
+{"id": "W7213451505", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "버틀러 카운티의 슬러지 관리", "problem": "슬러지 처분 리스크 감소"}
+{"id": "W7213452884", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지역 사회의 회복력", "problem": "기후 변화에 대한 적응력 향상"}
+{"id": "W7213457927", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Kaelepulu 유역의 수질", "problem": "오염물질 감소를 위한 최적의 관리 관행 개발"}
+{"id": "W7213458658", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Clewiston의 하수 처리 시설", "problem": "하수 처리 용량 및 수질 개선"}
+{"id": "W7213459598", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "올랜도 습지", "problem": "자연 기반의 폐수 처리 솔루션 개발"}
+{"id": "W7213460582", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미국 중서부의 물 공급", "problem": "물 재사용을 통한 수자원 증대"}
+{"id": "W7213466226", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수질 기준 준수를 위한 하수 처리 시설", "problem": "규제 준수를 위한 비용과 실행 가능성 균형 맞추기"}
+{"id": "W7202068503", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "카노 주의 안전하고 지속 가능한 물 공급 서비스", "problem": "물 공급 부족 해결"}
+{"id": "W7160604620", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농장 내 혐기성 소화 과정에서의 가축 분뇨", "problem": "혐기성 소화 성능 향상"}
+{"id": "W7160614357", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "로저스 수자원 공사의 바이오슬러지 관리", "problem": "신뢰할 수 있는 건조 기술 선택"}
+{"id": "W7160627263", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "바이오솔리드 관리", "problem": "단일 관리 경로에 대한 의존성 문제 해결"}
+{"id": "W7160638025", "domain_primary": "W6", "domain_secondary": ["W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "하수 슬러지 관리 및 에너지 회수", "problem": "운영 비용 절감 및 탄소 중립 달성"}
+{"id": "W7160609063", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "바이오슬러지 관리", "problem": "효율적인 바이오슬러지 운영 관리"}
+{"id": "W7156048572", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 배수 및 환경 보호", "problem": "지속 가능한 물 관리 개선"}
+{"id": "W7242135020", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐의 측면 방류구에서 하류 채널로의 균일한 수리 흐름", "problem": "측면 방류구에서 하류 채널로의 균일한 방류 보장"}
+{"id": "W7242387658", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 물 자원 관리", "problem": "공급과 수요 전략의 정렬"}
+{"id": "W7242451496", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 분배 네트워크", "problem": "흐름 방향 결정"}

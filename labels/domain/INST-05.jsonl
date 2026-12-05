@@ -3550,3 +3550,21 @@
 {"id": "W7241954841", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전소의 저수지 운영", "problem": "전력 생산과 수자원 수요 간의 균형 맞추기"}
 {"id": "W7241629399", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "관개 수로의 소규모 수력 발전 시스템", "problem": "얼음 덩어리의 유입으로 인한 발전 출력 감소 및 로터 정지 문제 해결"}
 {"id": "W4313396498", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강의 에너지 활용", "problem": "수력 발전을 위한 테스트 장비 모델링"}
+{"id": "W7242378523", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "삼峡댐의 홍수 시즌 운영 수위", "problem": "예측 정보를 실시간 운영 행동으로 변환하기"}
+{"id": "W7242397024", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "코소보의 자급자족 주택", "problem": "오프그리드 패시브 주택의 실행 가능성 평가"}
+{"id": "W7242401579", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "탄자니아의 전력 공급 상태", "problem": "전력 공급 개선 및 지역 전력 거래 기회 창출"}
+{"id": "W7242410799", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도의 재생 가능 에너지 자원 실현", "problem": "주 간 재생 가능 에너지 자원 배치의 차이 분석"}
+{"id": "W7242434305", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수도 시스템의 수력 발전 잠재력", "problem": "하수도 시스템에서 수력 발전 예측의 어려움"}
+{"id": "W7242113666", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "미국의 에너지 전환 및 탈탄소화 목표", "problem": "다양한 에너지와 환경 관련 기술 간의 관계 탐색"}
+{"id": "W7242498541", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "전력 시스템의 수력 발전소와 열 발전소", "problem": "최적 부하 할당 결정하기"}
+{"id": "W7242511234", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "어업 생물다양성", "problem": "인간 활동으로 인한 생물다양성 감소"}
+{"id": "W7242405741", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Penstock PLTA Bili-Bili", "problem": "head loss 평가 및 최적화"}
+{"id": "W7242315751", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소형 수력 발전소의 연간 전력 생산", "problem": "발전소의 에너지 효율성 개선"}
+{"id": "W4414957824", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미국 서부 전력망의 자원 적정성", "problem": "수력 발전소의 가용성 부족에 따른 자원 적정성 민감도 평가"}
+{"id": "W7168564206", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "조정 가능한 속도의 양수 저장 수력 발전 시스템", "problem": "최적의 출력/입력 제어 개선"}
+{"id": "W7160033608", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "재생 가능 에너지 시스템", "problem": "신뢰할 수 있는 통신 없이 분산 발전 조정 불가능"}
+{"id": "W7164909433", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질의 재생 가능 에너지 시스템", "problem": "폐기물 자원 관리 및 에너지 회수 효율성 향상"}
+{"id": "W7238962755", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전 최적화 모델", "problem": "최적 솔루션 차이 이해하기"}
+{"id": "W7131740632", "domain_primary": "W8", "domain_secondary": ["W1"], "confidence": 0.8, "domain_ver": "v0.1", "object": "안디잔 지역의 기존 집수 배수 네트워크", "problem": "소규모 수력 발전소 건설을 위한 에너지 잠재력 평가"}
+{"id": "W7160041700", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Narmada Basin 수력 발전 시스템", "problem": "단기 최적 발전 스케줄링 개선"}
+{"id": "W7162581884", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질 전력 시스템의 에너지 저장 기술", "problem": "에너지 저장 기술의 최적화 및 환경적 영향 평가"}

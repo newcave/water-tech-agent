@@ -6997,3 +6997,33 @@
 {"id": "W7242245522", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인간의 건강과 안전한 분뇨 관리", "problem": "위험을 줄이기 위한 연구"}
 {"id": "W7242306791", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "테네시 주의 음용수", "problem": "PFAS 오염 문제 해결"}
 {"id": "W7240771126", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "안전한 식수 서비스", "problem": "접근성 부족 해결"}
+{"id": "W7242421702", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업용 물의 염소 소독", "problem": "소독에 필요한 농도-시간 제품(Ct) 결정"}
+{"id": "W7242450198", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Ulu Sawa Village의 깨끗한 물 시설 접근성", "problem": "깨끗한 물의 안전한 사용 부족"}
+{"id": "W7242507175", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알비노 쥐의 간 및 신장", "problem": "플루오르화물 유도 독성으로부터 보호하기"}
+{"id": "W7242516904", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Banda 지역의 지하수", "problem": "지하수의 화학적 특성과 건강 위험 평가"}
+{"id": "W7242526960", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물리적 필터링 장치에서의 박테리아, 원생동물 및 탁도의 감소", "problem": "물리적 필터링의 효과를 측정하고 이해하기"}
+{"id": "W7242373883", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "모로왈리 지역의 리필 음용수", "problem": "미생물 오염 문제 해결"}
+{"id": "W7242407410", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 품질", "problem": "오염된 지하수로 인한 건강 위험 평가"}
+{"id": "W7242381007", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "가금류의 생산성 및 면역과 장 건강", "problem": "생산성 및 면역과 장 건강 개선"}
+{"id": "W7242388422", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "혈액투석 환자의 나트륨 및 수분 균형", "problem": "혈액투석 중 과도한 수분 제거 방지"}
+{"id": "W7242405231", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식품 산업에서의 물", "problem": "물의 오염물질 제거 및 정화"}
+{"id": "W7242461891", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "혈액투석 환자", "problem": "재난 대비 수준 향상"}
+{"id": "W7240068194", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식수 처리 공장 내 PFAS 농도", "problem": "PFAS 제거 효율 개선"}
+{"id": "W7240989678", "domain_primary": "W6", "domain_secondary": ["W3"], "confidence": 0.9, "domain_ver": "v0.1", "object": "시민 하수", "problem": "재사용을 위한 수질 개선"}
+{"id": "W7213441780", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 회수 시설의 질", "problem": "질소 제거를 위한 효율성 향상"}
+{"id": "W7213446507", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 유틸리티의 공공 신뢰", "problem": "PFAS 위험을 효과적으로 전달하기"}
+{"id": "W7213449451", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시설의 효율성과 지속 가능성", "problem": "기존 처리 기술의 한계를 극복하고 자원 회수 및 에너지 중립성을 달성하기"}
+{"id": "W7213464845", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지방 자치단체의 통합 계획", "problem": "통합 계획을 통한 수질 개선"}
+{"id": "W7241975461", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "장티푸스 치료에서의 항생제 내성", "problem": "항생제 내성 문제 해결"}
+{"id": "W7213443582", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하수 처리 시설", "problem": "PFAS 잔여물 관리 문제 해결"}
+{"id": "W7213451181", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS 오염수", "problem": "PFAS 제거 및 파괴"}
+{"id": "W7213452962", "domain_primary": "W6", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "델라웨어 카운티의 물 공급 시스템", "problem": "물 재사용 대안 식별 및 공급 격차 정량화"}
+{"id": "W7213460168", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폭풍수에서 암모니아와 인 회수를 위한 마그네슘 함유 지오텍스타일", "problem": "폭풍수에서 영양소 제거 성능 향상"}
+{"id": "W7213467336", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS 오염", "problem": "규제 준수를 위한 효과적인 처리 솔루션 개발"}
+{"id": "W7213440883", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS 농도", "problem": "산업 배출 통제의 효과 평가"}
+{"id": "W7213449349", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "바이오솔리드 관리", "problem": "온실가스 배출 및 오염물질 감소"}
+{"id": "W7213459195", "domain_primary": "W5", "domain_secondary": ["W6"], "confidence": 0.9, "domain_ver": "v0.1", "object": "위치타의 물 공급 신뢰성", "problem": "물 재사용 프로그램을 통해 공급 부족 문제 해결"}
+{"id": "W7213460582", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미국 중서부의 물 공급", "problem": "물 재사용을 통한 공급 증대"}
+{"id": "W7213467608", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물과 폐수 처리 시스템", "problem": "UV LED 소독 시스템의 경제성과 성능 비교"}
+{"id": "W7213467744", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지자체의 물 및 폐수 소독", "problem": "UV LED 기술의 대규모 적용 가능성 평가"}
+{"id": "W7242367770", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Raspador 지역의 수자원 접근성", "problem": "사회적 대사 불균형 해결"}
