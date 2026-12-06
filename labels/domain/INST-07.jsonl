@@ -1340,3 +1340,6 @@
 {"id": "W7242439744", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "중앙 라이베리아의 지하수 잠재력", "problem": "지하수 잠재력 예측"}
 {"id": "W7242496578", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "동팅호의 수생 생태계 생산성", "problem": "환경 요인에 대한 반응 이해하기"}
 {"id": "W7241607052", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Júcar River Basin의 월간 유량 예측 집합", "problem": "유량 예측 정확도 향상"}
+{"id": "W7242623115", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "빙권", "problem": "미래 빙권 변화 예측"}
+{"id": "W7125480727", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍수 예측 시스템", "problem": "정확하고 시기적절한 예측 제공"}
+{"id": "W7241959822", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Chesapeake Bay 지역", "problem": "환경 변화의 원인 탐색 및 시스템 동역학 분석"}

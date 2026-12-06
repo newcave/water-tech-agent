@@ -3944,3 +3944,10 @@
 {"id": "W7242135020", "object": "댐의 측면 방류구에서 하류 채널로의 균일한 수리 흐름", "problem": "측면 방류구에서 하류 채널로의 균일한 방류 보장", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242387658", "object": "도시 물 자원 관리", "problem": "공급과 수요 전략의 정렬", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242451496", "object": "수자원 분배 네트워크", "problem": "흐름 방향 결정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242562060", "object": "자립 도시", "problem": "도시 자립성을 향상시키기 위한 방법 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242618100", "object": "산업 폐수", "problem": "안전하게 관리하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242437655", "object": "위생, 물, 위생(WASH) 서비스", "problem": "서비스 연속성과 접근성 보장", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7236207701", "object": "수질 안전 관리", "problem": "미생물 오염의 시간적 변동성 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4415951604", "object": "칠리 가공 시설", "problem": "에너지 효율성 및 환경 지속 가능성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7125482971", "object": "수자원 분배 시스템", "problem": "효율적이고 지속 가능한 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242664100", "object": "도시의 기후 위험 상태", "problem": "지역 사회의 복잡한 위험 상호작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}

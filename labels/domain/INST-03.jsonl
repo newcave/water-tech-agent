@@ -7027,3 +7027,23 @@
 {"id": "W7213467608", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물과 폐수 처리 시스템", "problem": "UV LED 소독 시스템의 경제성과 성능 비교"}
 {"id": "W7213467744", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지자체의 물 및 폐수 소독", "problem": "UV LED 기술의 대규모 적용 가능성 평가"}
 {"id": "W7242367770", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Raspador 지역의 수자원 접근성", "problem": "사회적 대사 불균형 해결"}
+{"id": "W7242560318", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bharatnagar Lake의 수질", "problem": "산업 활동으로 인한 수질 악화"}
+{"id": "W7242567793", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "안전한 식수 접근성", "problem": "오염물질 제거"}
+{"id": "W7242568717", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수에서의 미세플라스틱", "problem": "미세플라스틱의 건강 위험과 제거 기술 이해"}
+{"id": "W7242604734", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "네오니코티노이드 살충제의 환경적 운명과 위험", "problem": "부모 화합물 중심의 평가 한계 극복"}
+{"id": "W7242607148", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지방 자치단체의 음용수", "problem": "형광 유기 물질의 특성 이해"}
+{"id": "W7242611487", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "육계 성장 성능", "problem": "수익성 개선"}
+{"id": "W7242615246", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 PFAS 오염", "problem": "PFAS의 발생 및 제거 문제 해결"}
+{"id": "W7242618073", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "일본 메추라기 성장 성능", "problem": "파인애플 껍질 실란지 주스의 효과 평가"}
+{"id": "W7242633481", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수질 사고에서의 화학물질", "problem": "알 수 없는 화학물질의 신속한 식별"}
+{"id": "W7242635269", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수질 오염", "problem": "콜레라 및 기타 수인성 질병 감소"}
+{"id": "W7242650261", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미세플라스틱 측정 데이터", "problem": "물의 질 평가 및 환경 지속 가능성 지원"}
+{"id": "W7242599711", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소고기 cattle의 영양소 소화율 및 미생물 군집", "problem": "산소가 풍부한 물 소비의 효과 평가"}
+{"id": "W7242629075", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 장 건강", "problem": "장 성장과 점막 발달 개선"}
+{"id": "W7242445686", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 배급 시스템의 납 농도", "problem": "납 방출 제어를 위한 수질 화학적 요인 분석"}
+{"id": "W7242579526", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 안전성", "problem": "미세플라스틱과 항생제의 상호작용으로 인한 문제 해결"}
+{"id": "W7242580569", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "오염된 광산 수자원", "problem": "정화 시스템 개발 및 성능 평가"}
+{"id": "W7242592956", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알츠하이머병 환자의 신경 염증 및 병리", "problem": "유해 금속 노출의 기여 분석"}
+{"id": "W7242607435", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대사 장애와 인지 기능 저하", "problem": "대사 질환과 인지 저하의 연관성 규명"}
+{"id": "W7242608260", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Rayagada 지역의 수질", "problem": "오염된 물 정화"}
+{"id": "W7242614651", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알츠하이머병 진행", "problem": "고지방 식이로 인한 악화 완화"}

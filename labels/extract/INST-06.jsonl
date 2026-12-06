@@ -6435,3 +6435,13 @@
 {"id": "W7213463516", "object": "강 및 수역 건강 관리", "problem": "모니터링 및 분석 능력의 불일치 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242041948", "object": "하리아나의 토지 이용 및 토지 피복 변화", "problem": "토지 이용 변화에 따른 농업 및 도시화 압력 이해", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242281267", "object": "우즈베키스탄 안디잔 지역 아사카 지구의 토지 이용 및 토지 피복 변화", "problem": "장기적인 토지 이용 및 피복 동태 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242585304", "object": "층상 강수 수분(LPW)", "problem": "TPW로부터 LPW 추정하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242604694", "object": "작물의 수분 상태", "problem": "정확한 관개 일정 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242605115", "object": "농업 관측", "problem": "관개 관행 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242607414", "object": "스페인 시에라 네바다의 눈 쌓임 동역학", "problem": "눈 자원의 양을 정량화하고 관리 전략을 지원하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242620005", "object": "Bode 유역의 강 물 온도", "problem": "강 물 온도 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242637208", "object": "Choghakhor 습지의 생태계 회복력", "problem": "수질 및 영양 상태 악화 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242432923", "object": "농작물의 생리적 특성", "problem": "정확한 농업 모니터링을 위한 데이터 제공", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242598016", "object": "농작물 건강 및 정밀 관개 시스템", "problem": "농작물 스트레스 조기 인식 및 관개 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239746753", "object": "지구의 육상 식생", "problem": "강수 변동성에 대한 반응을 이해하고 개선하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7159574047", "object": "지구의 수자원", "problem": "정확한 원격 감지 개선", "relevant": true, "model": "gpt-4o-mini"}

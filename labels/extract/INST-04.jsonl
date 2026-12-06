@@ -1204,3 +1204,7 @@
 {"id": "W7242374669", "object": "개방형 광산 벽 및 Tailings 댐", "problem": "안전성 모니터링 및 변형 감지", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7213452404", "object": "수자원 관리 분야의 안전", "problem": "직원 안전사고 예방", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7150920892", "object": "지하수 시스템", "problem": "오염물질의 이동 경로 이해 및 건강 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7125481609", "object": "댐 수위 모니터링 및 제어", "problem": "실시간 데이터 수집 및 관리 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4414070391", "object": "Bystřička 댐", "problem": "안전 모니터링 및 원격 제어 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7234919180", "object": "구조물 건강 모니터링 시스템", "problem": "효과적인 모니터링 프로그램 설계 및 구현", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240823292", "object": "Suspended sediment concentration (SSC)", "problem": "SSC 추정 개선", "relevant": true, "model": "gpt-4o-mini"}

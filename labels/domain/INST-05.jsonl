@@ -3568,3 +3568,16 @@
 {"id": "W7131740632", "domain_primary": "W8", "domain_secondary": ["W1"], "confidence": 0.8, "domain_ver": "v0.1", "object": "안디잔 지역의 기존 집수 배수 네트워크", "problem": "소규모 수력 발전소 건설을 위한 에너지 잠재력 평가"}
 {"id": "W7160041700", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Narmada Basin 수력 발전 시스템", "problem": "단기 최적 발전 스케줄링 개선"}
 {"id": "W7162581884", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질 전력 시스템의 에너지 저장 기술", "problem": "에너지 저장 기술의 최적화 및 환경적 영향 평가"}
+{"id": "W7242575393", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하천 생태계의 지속 가능성", "problem": "하천 생태계에서의 어류 산란 반응 이해하기"}
+{"id": "W7242588622", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "아프리카의 CO2 배출량", "problem": "수력 발전 용량과 CO2 배출 간의 관계 이해하기"}
+{"id": "W7242617197", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알바니아의 태양광 발전소 건설 위치", "problem": "가장 적합한 위치 평가 및 선택"}
+{"id": "W7242646242", "domain_primary": "W2", "domain_secondary": ["W3", "W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "황하 상류의 주요 저수지", "problem": "수력 발전과 생태 보호 및 온실가스 배출 감소 조화"}
+{"id": "W7242649932", "domain_primary": "W3", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "그라츠 뮐강", "problem": "도시 생태적 기능 개선 및 사회적 접근성 증대"}
+{"id": "W7242584009", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "태양광-하이브리드 양수 저장 시스템", "problem": "피크 절감을 위한 스케줄링 최적화"}
+{"id": "W7240091549", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전 및 태양광 발전 예측", "problem": "시간대별 예측의 변동성 해결"}
+{"id": "W7134917812", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중국의 적합한 재생 가능 에너지 자원(MRE)", "problem": "효과적이고 저렴한 에너지 시스템 선택"}
+{"id": "W7134977823", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지방 전력 부문의 탄소 발자국 요인", "problem": "탄소 중립으로의 전환을 위한 지침 제공"}
+{"id": "W7134177036", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 터빈 블레이드", "problem": "품질 보증 문제 해결"}
+{"id": "W7125501583", "domain_primary": "W8", "domain_secondary": ["W1"], "confidence": 0.8, "domain_ver": "v0.1", "object": "산악 유역의 재생 가능 수력 발전 출력", "problem": "정확한 발전량 예측"}
+{"id": "W7125586990", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "중국의 녹색 전력 시장", "problem": "녹색 전력 환경 가치의 정량적 방법 부족"}
+{"id": "W7242044803", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Çine River sub-basin의 수자원", "problem": "기후 변화와 수요 관리 시나리오에 따른 수자원 관리 개선"}

@@ -2191,3 +2191,5 @@
 {"id": "W7213404991", "object": "Vis 섬의 물 및 에너지 시스템", "problem": "신뢰할 수 있는 물과 에너지 시스템 확보", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7150920892", "object": "지하수 시스템", "problem": "오염물질의 이동 경로 이해 및 건강 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7135218358", "object": "Vienne 강 유역의 수자원", "problem": "미래 수자원 경로 및 할당 문제 지원", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242624449", "object": "홍수 위험 및 수자원 관리", "problem": "모델 성능 평가의 차이", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4416982700", "object": "유역 관리 전략", "problem": "수질과 생태계 균형에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}

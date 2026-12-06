@@ -2096,3 +2096,5 @@
 {"id": "W7213404991", "domain_primary": "W8", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Vis 섬의 물 및 에너지 시스템", "problem": "신뢰할 수 있는 물과 에너지 시스템 확보"}
 {"id": "W7150920892", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 시스템", "problem": "오염물질의 이동 경로 이해 및 건강 위험 평가"}
 {"id": "W7135218358", "domain_primary": "W1", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Vienne 강 유역의 수자원", "problem": "미래 수자원 경로 및 할당 문제 지원"}
+{"id": "W7242624449", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍수 위험 및 수자원 관리", "problem": "모델 성능 평가의 차이"}
+{"id": "W4416982700", "domain_primary": "W3", "domain_secondary": ["W1"], "confidence": 0.9, "domain_ver": "v0.1", "object": "유역 관리 전략", "problem": "수질과 생태계 균형에 미치는 영향 이해하기"}
