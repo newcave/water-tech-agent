@@ -7163,3 +7163,12 @@
 {"id": "W7242607435", "object": "대사 장애와 인지 기능 저하", "problem": "대사 질환과 인지 저하의 연관성 규명", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242608260", "object": "Rayagada 지역의 수질", "problem": "오염된 물 정화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242614651", "object": "알츠하이머병 진행", "problem": "고지방 식이로 인한 악화 완화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7243168863", "object": "음용수의 브로메이트 및 유기 미세오염물질", "problem": "브로메이트 및 유기 미세오염물질 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7243257920", "object": "혈중 요산 농도", "problem": "요산 감소 효과 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7243436538", "object": "스마트 인라인 수처리 시스템", "problem": "물의 안전성을 보장하는 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7246012053", "object": "고양이 물고기 너겟", "problem": "대체 보충식으로서의 수용성 및 영양 가치 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242594042", "object": "PFAS 처리 비용", "problem": "비용 부담 주체와 시점 파악하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7243865920", "object": "브로일러의 생체 중량 및 혈중 콜레스테롤 수치", "problem": "생체 중량 및 콜레스테롤 수치 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242608705", "object": "막 성능", "problem": "막 오염 역전 및 장기 효율성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7244355188", "object": "산업 폐수에서의 중금속 오염물질", "problem": "중금속 농도 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4393352317", "object": "카라치의 음용수", "problem": "곰팡이 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

@@ -1,17 +1,12 @@
 {
-  "last_collect_date": "2026-12-06",
+  "last_collect_date": "2026-12-07",
   "history_next_year": 2014,
-  "resweep_next_year": 2024,
+  "resweep_next_year": 2023,
   "resweep_window": [
     2022,
     2026
   ],
   "resweep_log": [
-    {
-      "date": "2026-11-27",
-      "year": 2024,
-      "added": 193
-    },
     {
       "date": "2026-11-28",
       "year": 2023,
@@ -56,6 +51,11 @@
       "date": "2026-12-06",
       "year": 2025,
       "added": 17
+    },
+    {
+      "date": "2026-12-07",
+      "year": 2024,
+      "added": 13
     }
   ],
   "collect_basis": "rep",

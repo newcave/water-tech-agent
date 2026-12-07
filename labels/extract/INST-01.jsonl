@@ -3951,3 +3951,10 @@
 {"id": "W4415951604", "object": "칠리 가공 시설", "problem": "에너지 효율성 및 환경 지속 가능성 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7125482971", "object": "수자원 분배 시스템", "problem": "효율적이고 지속 가능한 관리", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242664100", "object": "도시의 기후 위험 상태", "problem": "지역 사회의 복잡한 위험 상호작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242906703", "object": "공공 유틸리티 및 수도 공급 기업", "problem": "전략적 관리 메커니즘 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242557404", "object": "다중 기관의 사건 관리", "problem": "실시간 데이터 부족 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7163076927", "object": "비상 대비 키트", "problem": "비상 상황에 대비하는 방법을 교육하고 준비시키기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4399331730", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7242738566", "object": "도시 물 공급 서비스", "problem": "효율성 향상 및 서비스 신뢰성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W6939892654", "object": "프로그래머블 로직 컨트롤러(PLC)", "problem": "PLC의 보안 취약점 분석 및 방어 방법 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4404832490", "object": "루이지애나의 수자원", "problem": "기후 변화로 인한 수자원 감소 분석", "relevant": true, "model": "gpt-4o-mini"}

@@ -3668,3 +3668,5 @@
 {"id": "W7125501583", "object": "산악 유역의 재생 가능 수력 발전 출력", "problem": "정확한 발전량 예측", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7125586990", "object": "중국의 녹색 전력 시장", "problem": "녹색 전력 환경 가치의 정량적 방법 부족", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242044803", "object": "Çine River sub-basin의 수자원", "problem": "기후 변화와 수요 관리 시나리오에 따른 수자원 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7244890567", "object": "탄자니아의 소수력 발전 잠재력", "problem": "소수력 발전 프로젝트 식별 및 개발 제약 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W3088262983", "object": "남아시아의 농업 및 사회경제적 발전", "problem": "기후 변화와 자연 재해의 영향 이해 및 적응 방안 개선", "relevant": true, "model": "gpt-4o-mini"}

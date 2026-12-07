@@ -6387,3 +6387,9 @@
 {"id": "W7242598016", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농작물 건강 및 정밀 관개 시스템", "problem": "농작물 스트레스 조기 인식 및 관개 관리 개선"}
 {"id": "W7239746753", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지구의 육상 식생", "problem": "강수 변동성에 대한 반응을 이해하고 개선하기"}
 {"id": "W7159574047", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지구의 수자원", "problem": "정확한 원격 감지 개선"}
+{"id": "W7243483072", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Abuja의 수면수 및 배수 특성", "problem": "수면수 추출 및 배수 평가"}
+{"id": "W7242795608", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "시리아의 환경", "problem": "환경 변화와 복구 평가"}
+{"id": "W7243913977", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Studena Dam의 저수량", "problem": "저수량의 시공간 동역학 모니터링"}
+{"id": "W7242578809", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Himachal Pradesh의 빙하 호수", "problem": "GLOF 위험 평가"}
+{"id": "W7204253253", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "전 세계 육상의 수증기", "problem": "고해상도 수증기 제품 생성"}
+{"id": "W7245830077", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍수 침수 지역", "problem": "홍수 지역의 신속한 매핑 및 해석 개선"}

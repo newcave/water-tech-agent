@@ -1208,3 +1208,5 @@
 {"id": "W4414070391", "object": "Bystřička 댐", "problem": "안전 모니터링 및 원격 제어 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7234919180", "object": "구조물 건강 모니터링 시스템", "problem": "효과적인 모니터링 프로그램 설계 및 구현", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240823292", "object": "Suspended sediment concentration (SSC)", "problem": "SSC 추정 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242174518", "object": "tailings storage facilities", "problem": "monitoring stability and safety", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4412921356", "object": "댐 및 지반 공학 구조물", "problem": "안전성 평가", "relevant": true, "model": "gpt-4o-mini"}
