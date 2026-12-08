@@ -3670,3 +3670,6 @@
 {"id": "W7242044803", "object": "Çine River sub-basin의 수자원", "problem": "기후 변화와 수요 관리 시나리오에 따른 수자원 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7244890567", "object": "탄자니아의 소수력 발전 잠재력", "problem": "소수력 발전 프로젝트 식별 및 개발 제약 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W3088262983", "object": "남아시아의 농업 및 사회경제적 발전", "problem": "기후 변화와 자연 재해의 영향 이해 및 적응 방안 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7246113265", "object": "중국의 산업 물-토지-에너지-탄소 시스템", "problem": "구조적 불일치와 기술적 비효율성 분리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4319601740", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4385339148", "object": "이탈리아의 수력 발전 시스템", "problem": "수력 발전 세부사항이 에너지 시스템 모델에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}

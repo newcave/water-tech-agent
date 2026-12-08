@@ -6451,3 +6451,7 @@
 {"id": "W7242578809", "object": "Himachal Pradesh의 빙하 호수", "problem": "GLOF 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7204253253", "object": "전 세계 육상의 수증기", "problem": "고해상도 수증기 제품 생성", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7245830077", "object": "홍수 침수 지역", "problem": "홍수 지역의 신속한 매핑 및 해석 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247104131", "object": "알제리의 비계측 지역에서의 홍수 감지", "problem": "위성 기반 홍수 감지 방법 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7246382194", "object": "밀 농작물", "problem": "물 스트레스가 밀 성장에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242555971", "object": "영국 북부의 고지대 이탄 습지", "problem": "이탄 습지의 상태 변화 이해 및 모니터링 기술 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7216680742", "object": "수자원 모니터링 시스템", "problem": "수자원 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

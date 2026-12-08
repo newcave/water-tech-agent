@@ -7056,3 +7056,6 @@
 {"id": "W7242608705", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "막 성능", "problem": "막 오염 역전 및 장기 효율성 개선"}
 {"id": "W7244355188", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산업 폐수에서의 중금속 오염물질", "problem": "중금속 농도 평가"}
 {"id": "W4393352317", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "카라치의 음용수", "problem": "곰팡이 오염 문제 해결"}
+{"id": "W7246289004", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고품질 식수 처리 시설", "problem": "물의 전 과정 품질 안전 보장"}
+{"id": "W7246523066", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bahir Dar City의 의료 시설 내 물, 위생 및 청결 서비스", "problem": "WASH 서비스의 부족과 질 저하"}
+{"id": "W7247012007", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산란계의 생산성과 생리적 성능", "problem": "계란 생산량 증가 및 순환 지질 수준 감소"}

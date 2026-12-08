@@ -3824,3 +3824,6 @@
 {"id": "W7242738566", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 물 공급 서비스", "problem": "효율성 향상 및 서비스 신뢰성 개선"}
 {"id": "W6939892654", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "프로그래머블 로직 컨트롤러(PLC)", "problem": "PLC의 보안 취약점 분석 및 방어 방법 탐색"}
 {"id": "W4404832490", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "루이지애나의 수자원", "problem": "기후 변화로 인한 수자원 감소 분석"}
+{"id": "W7247014634", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "터키 공공 재정 관리", "problem": "효율성 원칙과 내부 통제 요구 사항 충족"}
+{"id": "W7245706493", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "에너지, 물, 통신 및 폐기물 시스템", "problem": "위기 대응을 위한 핫스팟 식별"}
+{"id": "W7161269028", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bicherli Pond의 수질", "problem": "부영양화로 인한 수질 악화 문제 해결"}
