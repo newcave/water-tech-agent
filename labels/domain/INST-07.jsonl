@@ -1344,3 +1344,6 @@
 {"id": "W7125480727", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍수 예측 시스템", "problem": "정확하고 시기적절한 예측 제공"}
 {"id": "W7241959822", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Chesapeake Bay 지역", "problem": "환경 변화의 원인 탐색 및 시스템 동역학 분석"}
 {"id": "W7246653445", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "페루 북부의 Tumbes, Chira 및 Piura 강 유역", "problem": "홍수 조기 경고 지수 개발 및 평가"}
+{"id": "W4411222705", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "영국의 수문학적 유역", "problem": "유량 성능 개선 및 지하수 수준 시뮬레이션 문제 해결"}
+{"id": "W7247619967", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기"}
+{"id": "W7249216799", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수문학적 재해", "problem": "예측 모델 개선"}

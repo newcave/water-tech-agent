@@ -6455,3 +6455,19 @@
 {"id": "W7246382194", "object": "밀 농작물", "problem": "물 스트레스가 밀 성장에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242555971", "object": "영국 북부의 고지대 이탄 습지", "problem": "이탄 습지의 상태 변화 이해 및 모니터링 기술 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7216680742", "object": "수자원 모니터링 시스템", "problem": "수자원 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248762038", "object": "홍수 범람 예측을 위한 글로벌 위성 수문 데이터셋", "problem": "정확한 홍수 범람 예측을 위한 데이터 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248785703", "object": "수중 부유 입자 추적", "problem": "QAA의 정확도 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248864225", "object": "해안 수질 필드", "problem": "위성 반사율로부터 회수하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247546733", "object": "농작물 보험 청구", "problem": "청구 손실 검증", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247551543", "object": "Khorezm 지역의 관개 농업", "problem": "물 부족 및 토양 염류화 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247572750", "object": "담수 저수지의 수질", "problem": "수질 동태 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247587343", "object": "Ganges Delta의 수자원 상태", "problem": "수자원 감소와 대기 에어로졸 증가 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247650005", "object": "중앙 텍사스의 홍수 평야", "problem": "플래시 플러딩의 증가 원인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247709759", "object": "해양 생태계", "problem": "석유 유출 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248791442", "object": "소규모 농업 비즈니스의 디지털 전환", "problem": "디지털 혁신 채택의 장애물 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247756609", "object": "유역 수질 모니터링", "problem": "AI와 원격 감지를 통한 수질 추정 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247655887", "object": "에티오피아의 수문학적으로 측정되지 않은 국경을 초월한 유역", "problem": "현재 및 미래의 물 가용성 정량화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247707010", "object": "농업-도시 유역의 수질 회복 시간 및 지속적 저하 패턴", "problem": "수질 저하 및 회복 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7120505774", "object": "Pampulha Lake의 수질", "problem": "클로로필-a 농도 예측 및 모델링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4360924454", "object": "홍수 발생 가능성", "problem": "홍수 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4206610244", "object": "해양 환경", "problem": "COVID-19 봉쇄 조치의 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}

@@ -3827,3 +3827,17 @@
 {"id": "W7247014634", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "터키 공공 재정 관리", "problem": "효율성 원칙과 내부 통제 요구 사항 충족"}
 {"id": "W7245706493", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "에너지, 물, 통신 및 폐기물 시스템", "problem": "위기 대응을 위한 핫스팟 식별"}
 {"id": "W7161269028", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bicherli Pond의 수질", "problem": "부영양화로 인한 수질 악화 문제 해결"}
+{"id": "W7222156717", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "부유식 태양광 발전 시스템", "problem": "신뢰할 수 있는 전력망 통합 보장"}
+{"id": "W7247533924", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "현대 디젤 상용차의 실제 배출량", "problem": "실제 배출 성능 이해"}
+{"id": "W7247564037", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 유틸리티의 자산 관리 및 재정 회복력 지표", "problem": "지표 목록을 정리하고 분류하기"}
+{"id": "W7247801811", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "mulloway (Argyrosomus japonicus) 어종", "problem": "어획 사망률 감소"}
+{"id": "W7247540922", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "구리 광산의 물 및 자원 회수", "problem": "오염물질 제어를 통한 자원 회수 지원"}
+{"id": "W7248787110", "domain_primary": "W1", "domain_secondary": ["W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "콩고강 유역의 퇴적물 관리", "problem": "퇴적물로 인한 수력 발전소 운영 문제 해결"}
+{"id": "W7226010974", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수질 샘플 운송", "problem": "운송 최적화"}
+{"id": "W7248756272", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해수 담수화 기술", "problem": "통합 담수화 솔루션의 확장"}
+{"id": "W7242549078", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Crummock Water의 수문학적 및 경관적 상태", "problem": "저수지 해체의 영향 개선"}
+{"id": "W7242560166", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 지역의 유틸리티 자원 네트워크", "problem": "인프라 네트워크의 구성 및 관리 개선"}
+{"id": "W4220915454", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 관리 시스템", "problem": "지속 가능한 순환 물 경제로의 전환"}
+{"id": "W7247804218", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지속 가능한 인프라", "problem": "친환경 건축물 설계 개선"}
+{"id": "W7124455487", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Phantom Space SLC-5 Orbital Launch Site Project", "problem": "역사적 자산의 영향 평가"}
+{"id": "W7132066415", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "호수의 상태", "problem": "기후 변화의 영향을 이해하고 관리하기"}

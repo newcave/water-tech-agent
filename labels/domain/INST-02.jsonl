@@ -2103,3 +2103,10 @@
 {"id": "W4366826781", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리", "problem": "효율성과 지속 가능성 개선"}
 {"id": "W4321016666", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "카슈미르 계곡의 강수량 데이터", "problem": "강수량의 공간 구조 분석 및 정량화"}
 {"id": "W7245080273", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "작물 증발산량(ETo)", "problem": "계절 예측의 정확성 향상"}
+{"id": "W7247619967", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기"}
+{"id": "W7247615567", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리 및 수문학 교육", "problem": "전통적인 교육에서 멘토링으로의 전환"}
+{"id": "W4284693902", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수질", "problem": "모니터링 및 평가의 효율성 향상"}
+{"id": "W4297891833", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Sierra Nevada meadow water quality", "problem": "수질 개선을 위한 복원 효과 조사"}
+{"id": "W7245058378", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Sava River basin의 지하수 자원", "problem": "지하수 자원 관리의 지속 가능성 확보"}
+{"id": "W7245313742", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "사바 강의 저수지 생태계", "problem": "수생 생태계의 수조 조건 변화에 따른 어류와 무척추동물의 먹이망 변화 분석"}
+{"id": "W7246005828", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Sava River basin의 지하수 자원", "problem": "지하수와 표면수 상호작용 정의 및 기후 변화 영향 평가"}

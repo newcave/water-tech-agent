@@ -2200,3 +2200,11 @@
 {"id": "W4321016666", "object": "카슈미르 계곡의 강수량 데이터", "problem": "강수량의 공간 구조 분석 및 정량화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7245080273", "object": "작물 증발산량(ETo)", "problem": "계절 예측의 정확성 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7245750925", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7247619967", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247615567", "object": "수자원 관리 및 수문학 교육", "problem": "전통적인 교육에서 멘토링으로의 전환", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4284693902", "object": "수질", "problem": "모니터링 및 평가의 효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4285091974", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4297891833", "object": "Sierra Nevada meadow water quality", "problem": "수질 개선을 위한 복원 효과 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7245058378", "object": "Sava River basin의 지하수 자원", "problem": "지하수 자원 관리의 지속 가능성 확보", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7245313742", "object": "사바 강의 저수지 생태계", "problem": "수생 생태계의 수조 조건 변화에 따른 어류와 무척추동물의 먹이망 변화 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7246005828", "object": "Sava River basin의 지하수 자원", "problem": "지하수와 표면수 상호작용 정의 및 기후 변화 영향 평가", "relevant": true, "model": "gpt-4o-mini"}

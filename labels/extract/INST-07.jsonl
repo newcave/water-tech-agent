@@ -1385,3 +1385,6 @@
 {"id": "W7125480727", "object": "홍수 예측 시스템", "problem": "정확하고 시기적절한 예측 제공", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7241959822", "object": "Chesapeake Bay 지역", "problem": "환경 변화의 원인 탐색 및 시스템 동역학 분석", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7246653445", "object": "페루 북부의 Tumbes, Chira 및 Piura 강 유역", "problem": "홍수 조기 경고 지수 개발 및 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4411222705", "object": "영국의 수문학적 유역", "problem": "유량 성능 개선 및 지하수 수준 시뮬레이션 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247619967", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249216799", "object": "수문학적 재해", "problem": "예측 모델 개선", "relevant": true, "model": "gpt-4o-mini"}

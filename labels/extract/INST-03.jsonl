@@ -7175,3 +7175,15 @@
 {"id": "W7246289004", "object": "고품질 식수 처리 시설", "problem": "물의 전 과정 품질 안전 보장", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7246523066", "object": "Bahir Dar City의 의료 시설 내 물, 위생 및 청결 서비스", "problem": "WASH 서비스의 부족과 질 저하", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247012007", "object": "산란계의 생산성과 생리적 성능", "problem": "계란 생산량 증가 및 순환 지질 수준 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248766468", "object": "전통 약용 식물", "problem": "장티푸스 치료를 위한 전통 약용 식물의 효능 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248802359", "object": "의료 시설의 안전한 물 서비스", "problem": "물 서비스의 질과 접근성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248847392", "object": "수질에서 납(Pb) 오염", "problem": "납의 감지 및 포획 기술 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247583364", "object": "급성 딸꾹질", "problem": "딸꾹질 지속 시간 단축", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247586917", "object": "인도적 환경에서의 음용수 안전성", "problem": "음용수 품질이 물 사용 행동에 미치는 영향 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247789631", "object": "정수 처리 공정에서의 응집제 투입량", "problem": "다음 시간 응집제 투입량 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247756609", "object": "유역 수질 모니터링", "problem": "AI와 원격 감지를 통한 수질 추정 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242548378", "object": "건강한 젊은 자원자들의 기분과 인지 성능", "problem": "기분과 인지 성능에 대한 급성 효과 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4229059447", "object": "칠면조의 호르몬 수준", "problem": "호르몬 수준의 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4280595872", "object": "하이브리드 인공 습지 폐수 처리 시설", "problem": "지하수 오염 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4221122826", "object": "콜리폼 및 엔테로코쿠스 박테리아", "problem": "저온에서의 태양광 소독 효과 검증", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4388984517", "object": "Musi 강의 수질", "problem": "오염 문제 분석 및 개선", "relevant": true, "model": "gpt-4o-mini"}
