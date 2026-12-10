@@ -7071,3 +7071,11 @@
 {"id": "W4280595872", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하이브리드 인공 습지 폐수 처리 시설", "problem": "지하수 오염 감소"}
 {"id": "W4221122826", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "콜리폼 및 엔테로코쿠스 박테리아", "problem": "저온에서의 태양광 소독 효과 검증"}
 {"id": "W4388984517", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Musi 강의 수질", "problem": "오염 문제 분석 및 개선"}
+{"id": "W7246200934", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물의 잔여 염소 농도", "problem": "잔여 염소 농도 초과 문제 해결"}
+{"id": "W7247727745", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "DSS 유도 궤양성 대장염", "problem": "타시멜테온이 설파살라진의 보호 효과를 증대시키는지 여부"}
+{"id": "W7242698501", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 미세플라스틱 오염", "problem": "미세플라스틱의 발생 및 인간 노출에 대한 불확실성 이해"}
+{"id": "W7243502377", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업 및 지역 사회의 관개용 수원으로서의 강물", "problem": "강물의 품질 저하 문제 해결"}
+{"id": "W7240247969", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "회복 가능한 미래의 보존", "problem": "회복 가능성 제약 시스템의 통합 및 지속 가능성 확보"}
+{"id": "W7247720424", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공공 수원", "problem": "미생물 오염 문제 해결"}
+{"id": "W7247704607", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "마카사르 항구 지역의 음용수", "problem": "미생물 오염으로 인한 건강 위험 추정"}
+{"id": "W7166721319", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Taowu 외골격 시스템", "problem": "물리적 한계를 준수하며 안전한 작동을 위한 설계 개선"}

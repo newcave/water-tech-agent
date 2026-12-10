@@ -2110,3 +2110,5 @@
 {"id": "W7245058378", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Sava River basin의 지하수 자원", "problem": "지하수 자원 관리의 지속 가능성 확보"}
 {"id": "W7245313742", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "사바 강의 저수지 생태계", "problem": "수생 생태계의 수조 조건 변화에 따른 어류와 무척추동물의 먹이망 변화 분석"}
 {"id": "W7246005828", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Sava River basin의 지하수 자원", "problem": "지하수와 표면수 상호작용 정의 및 기후 변화 영향 평가"}
+{"id": "W7248783570", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "하류 지역의 수자원 지속 가능성", "problem": "가계의 생계 소득 안전성 향상"}
+{"id": "W7247791478", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "복합 수자원 결합 시스템", "problem": "모델링 분석의 정확성과 실용성 개선"}

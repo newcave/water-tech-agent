@@ -1198,3 +1198,6 @@
 {"id": "W7242174518", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "tailings storage facilities", "problem": "monitoring stability and safety"}
 {"id": "W4412921356", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 및 지반 공학 구조물", "problem": "안전성 평가"}
 {"id": "W7248861675", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고 콘크리트 면댐의 장기 변형", "problem": "저수지 수위 변동에 의한 잔여 변형의 기여 분석"}
+{"id": "W7247762802", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "콘크리트 댐", "problem": "댐 변위 예측 정확도 향상"}
+{"id": "W7247544548", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "콘크리트 댐 표면 건설 안전성", "problem": "인간-기계 충돌 위험 식별 및 실시간 경고 개선"}
+{"id": "W7247629657", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Hekoucun 수리 보존 프로젝트", "problem": "변형 추세 모니터링 및 잠재적 안전 위험 식별"}

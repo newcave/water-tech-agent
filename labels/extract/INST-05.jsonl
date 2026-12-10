@@ -3689,3 +3689,10 @@
 {"id": "W7240825146", "object": "터키의 재생 가능 에너지 잠재력", "problem": "전력 생산을 위한 재생 가능 에너지 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7242494046", "object": "파키스탄의 전력 부문", "problem": "전력 생산을 위한 수입 연료 의존 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247726822", "object": "유럽의 가뭄 상태", "problem": "가뭄으로 인한 물 부족 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240041715", "object": "전력 시스템 운영 및 최적화", "problem": "운영 비용을 줄이면서 공급-수요 균형을 유지하는 문제", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7213649417", "object": "네팔의 잉여 수력 전력", "problem": "경제적으로 효율적인 에너지 저장 시스템 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247778862", "object": "수력 발전소의 용량", "problem": "기존 수력 발전소의 잠재력 활용 및 재생 가능 에너지 통합 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247692389", "object": "Batang Hydropower Station", "problem": "일일 운영 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247693307", "object": "저수지 지역의 대형 축적체", "problem": "변형 및 불안정성으로 인한 급증 위험", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247711041", "object": "Yarkant River Basin의 수자원 관리", "problem": "다목적 조정의 어려움 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7203974844", "object": "다칭 철도", "problem": "화물 운송 용량 증가", "relevant": true, "model": "gpt-4o-mini"}

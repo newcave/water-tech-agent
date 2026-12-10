@@ -6471,3 +6471,13 @@
 {"id": "W7120505774", "object": "Pampulha Lake의 수질", "problem": "클로로필-a 농도 예측 및 모델링", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4360924454", "object": "홍수 발생 가능성", "problem": "홍수 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4206610244", "object": "해양 환경", "problem": "COVID-19 봉쇄 조치의 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7243016110", "object": "Khorezm 지역의 오아시스 경관", "problem": "GIS 기술을 활용한 연구의 방법론적 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7224766322", "object": "Centre-Val de Loire 지역의 자연 자원", "problem": "위성 원격 감지를 통합하여 디지털 트윈 구축", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242636000", "object": "인도 농업", "problem": "환경 지속 가능성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247408504", "object": "지구 표면 상태 및 토지 이용 패턴", "problem": "토지 이용 모니터링 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247472286", "object": "도시 열섬", "problem": "열섬 현상 개선 및 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7204457341", "object": "하천, 하구 및 해안 지역의 부유 침전물 농도", "problem": "부유 침전물 농도 모니터링의 한계 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247722301", "object": "관개 면적", "problem": "신속한 관개 면적 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247789970", "object": "진샤 강 상류의 수면 면적", "problem": "위성의 해상도 차이에 따른 모니터링 정확도 차이 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247783702", "object": "강 채널 지형", "problem": "정확한 강 채널 정보 확보", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247769065", "object": "Poyang Lake의 클로로필-a 농도", "problem": "클로로필-a 농도 추정 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}

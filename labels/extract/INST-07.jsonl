@@ -1388,3 +1388,4 @@
 {"id": "W4411222705", "object": "영국의 수문학적 유역", "problem": "유량 성능 개선 및 지하수 수준 시뮬레이션 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247619967", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7249216799", "object": "수문학적 재해", "problem": "예측 모델 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7204807086", "object": "수문 모델의 성능", "problem": "모델 성능 해석의 불확실성 감소", "relevant": true, "model": "gpt-4o-mini"}

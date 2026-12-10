@@ -1347,3 +1347,4 @@
 {"id": "W4411222705", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "영국의 수문학적 유역", "problem": "유량 성능 개선 및 지하수 수준 시뮬레이션 문제 해결"}
 {"id": "W7247619967", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기"}
 {"id": "W7249216799", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수문학적 재해", "problem": "예측 모델 개선"}
+{"id": "W7204807086", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수문 모델의 성능", "problem": "모델 성능 해석의 불확실성 감소"}

@@ -3841,3 +3841,10 @@
 {"id": "W7247804218", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지속 가능한 인프라", "problem": "친환경 건축물 설계 개선"}
 {"id": "W7124455487", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Phantom Space SLC-5 Orbital Launch Site Project", "problem": "역사적 자산의 영향 평가"}
 {"id": "W7132066415", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "호수의 상태", "problem": "기후 변화의 영향을 이해하고 관리하기"}
+{"id": "W7248868894", "domain_primary": "W3", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Three-North Region의 수자원", "problem": "생태수요와 수자원 수용능력 불일치 해결"}
+{"id": "W7248860259", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "AI 기반 의미론적 통신 네트워크", "problem": "정보 표현 및 전송 최적화"}
+{"id": "W7245581780", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 분배 네트워크의 수질", "problem": "소독 부산물 최소화"}
+{"id": "W7245703214", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소독된 음용수 공급 시스템", "problem": "소독되지 않은 시스템에서 소독된 시스템으로의 전환 지원"}
+{"id": "W7247672513", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "개발도상국의 산업 폐수 관리", "problem": "지속 가능한 폐수 관리 체계 구축"}
+{"id": "W7201849401", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 유출수 관리 및 자연 기반 솔루션", "problem": "지속 가능한 클러스터 활동 보장"}
+{"id": "W7245740088", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리 조직", "problem": "WEFE 넥서스 자원 관리 촉진"}
