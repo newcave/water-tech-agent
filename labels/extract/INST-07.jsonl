@@ -1389,3 +1389,7 @@
 {"id": "W7247619967", "object": "얕은 비포화대 대수층", "problem": "지하수 저장 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7249216799", "object": "수문학적 재해", "problem": "예측 모델 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7204807086", "object": "수문 모델의 성능", "problem": "모델 성능 해석의 불확실성 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250266797", "object": "상파울루 시의 홍수 취약성", "problem": "홍수 취약성 모델링 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250273606", "object": "하수 처리장 유입 예측", "problem": "유입량 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250226283", "object": "습기 있는 생태계의 건강 상태", "problem": "용존 산소 이벤트 분류", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7236870441", "object": "노르웨이의 아랫얼음 지형", "problem": "아랫얼음 지형의 형성과 보존 이해하기", "relevant": true, "model": "gpt-4o-mini"}

@@ -3696,3 +3696,29 @@
 {"id": "W7247693307", "object": "저수지 지역의 대형 축적체", "problem": "변형 및 불안정성으로 인한 급증 위험", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247711041", "object": "Yarkant River Basin의 수자원 관리", "problem": "다목적 조정의 어려움 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7203974844", "object": "다칭 철도", "problem": "화물 운송 용량 증가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250243922", "object": "캐나다의 녹색 경제", "problem": "녹색 성장 방향을 분석하고 개선하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250254616", "object": "zamonaviy qayta tiklanadigan energiya manbalari", "problem": "qayta tiklanadigan energiya manbalarining afzalliklari va cheklovlarini baholash", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250267096", "object": "브라질의 재생 가능 에너지 발전 및 제한 현황", "problem": "재생 가능 에너지의 높은 제한 수준 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249460023", "object": "Generator Step-Up Transformer (GSUT)", "problem": "잔여 자화의 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249520898", "object": "나이지리아의 농촌 전력화", "problem": "하이브리드 오프그리드 재생 가능 에너지 시스템의 최적 구성 찾기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249561737", "object": "유역 규모의 연계 수력-풍력-태양광 복합 시스템", "problem": "전력 시스템의 일일 최적 배치 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249659564", "object": "우크라이나 카르파티아 지역의 산악 공동체", "problem": "수자원에 대한 권리와 수익을 확보하지 못함", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249994602", "object": "유럽의 재생 가능 에너지 시스템", "problem": "전력망 혼잡 및 저장 용량 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250127666", "object": "대규모 재생 가능 에너지 자원과 주요 부하 중심", "problem": "HVDC 활용을 극대화하고 시스템 비용을 최소화하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250249244", "object": "재생 가능 에너지 소비", "problem": "정책 불확실성이 재생 가능 에너지 소비에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249749552", "object": "콩고 민주 공화국의 전력 시스템", "problem": "전력 접근성 향상 및 지속 가능한 전력 계획 수립", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250237084", "object": "계단식 수력-태양광 보완 시스템", "problem": "합리적인 월별 계약 전력량 결정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250271486", "object": "지하 양수 저장 수력 발전소", "problem": "설계 및 에너지 효율성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250299747", "object": "카리바 북은행의 전력 생산", "problem": "기후 변동성과 수력 발전의 상호작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4410550252", "object": "수력 발전소의 지상 네트워크", "problem": "고장 모니터링 및 탐지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247762705", "object": "계곡의 소규모 수력 발전소", "problem": "생태 유량 제약을 포함한 다목적 최적화 스케줄링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247700760", "object": "한강의 흥롱 수력발전소", "problem": "퇴적물 축적 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247712380", "object": "수력-풍력-태양광 통합 청정 에너지 기반", "problem": "안정성 지원 성능 탐색 및 최적 스케줄링 실현", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7236900208", "object": "수자원 관리", "problem": "에너지 생산과 농업 지속 가능성 간의 상호작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247581735", "object": "수력 발전 시스템의 발전 용량", "problem": "전통적인 발전 용량 예측의 정확도와 안정성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247803254", "object": "계단식 수력 발전 시스템", "problem": "전력 생산 및 수자원 조절 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247469350", "object": "Sitara S.A.S의 물 관리", "problem": "물 낭비 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247573898", "object": "수력-풍력-태양광 복합 시스템의 최적 운영", "problem": "전송 교차 구간에서의 공동 최적 스케줄링 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247651541", "object": "수자원 할당과 발전 스케줄링", "problem": "수자원 할당과 발전 스케줄링 간의 균형을 맞추기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247798279", "object": "남부 저장성의 수력 발전", "problem": "효율성 향상 및 용량 확대", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247742437", "object": "유출형 수력 발전소의 전력 예측", "problem": "전력 예측 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}

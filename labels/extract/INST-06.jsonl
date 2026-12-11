@@ -6481,3 +6481,23 @@
 {"id": "W7247789970", "object": "진샤 강 상류의 수면 면적", "problem": "위성의 해상도 차이에 따른 모니터링 정확도 차이 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247783702", "object": "강 채널 지형", "problem": "정확한 강 채널 정보 확보", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247769065", "object": "Poyang Lake의 클로로필-a 농도", "problem": "클로로필-a 농도 추정 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249796904", "object": "토양 자원", "problem": "토양 자원의 평가 및 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250203316", "object": "숲속의 봄철 연못", "problem": "봄철 연못 탐지 및 매핑 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250223494", "object": "남부 스페인 그라나다의 수증기", "problem": "장기적인 변동성과 증가 추세 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250239249", "object": "농업의 기후 적응력", "problem": "물 자원 관리 및 작물 계획 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250250909", "object": "메인 주의 내륙 호수의 수질", "problem": "위성 데이터에서 수질 정보를 정확하게 추출하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250259555", "object": "캐노피 원격 감지 기술", "problem": "기술 간 통합 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250274143", "object": "토양 침식", "problem": "토양 침식의 동적 모델링 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249571741", "object": "산호초 생태계", "problem": "원격 감지 이미지의 분류 체계 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250252243", "object": "동북 중국의 수면 수자원", "problem": "수면 수자원의 시공간 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250213104", "object": "생태계 및 식생 동역학", "problem": "생태계 서비스 평가 및 탄소 순환 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250274655", "object": "빙권 모니터링", "problem": "인공지능을 활용한 기후 변화 시나리오의 불확실성 정량화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7106015852", "object": "토지 피복 분류", "problem": "정확한 토지 유형 식별 및 분류", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4411452196", "object": "자연 자원 변화", "problem": "기후 변화로 인한 자연 자원 변화 탐지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247622775", "object": "미계측 저수지의 수체", "problem": "수체 탐지 및 변화 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247810767", "object": "홍수 지역", "problem": "홍수 지역 인식 및 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392657137", "object": "홍수 조기 경고 시스템", "problem": "다양한 측면 탐색 및 상호 연결성 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392657225", "object": "농업용수 자원 관리", "problem": "대체 수자원 활용 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392658115", "object": "농업 생산성", "problem": "침수로 인한 농업 피해 및 경제 손실 정량화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392660895", "object": "파미르 산맥의 빙하화된 유역", "problem": "빙하 질량 균형의 계절적 역학 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392661408", "object": "Haor 지역의 퇴적물", "problem": "플래시 홍수로 인한 퇴적물 양 측정", "relevant": true, "model": "gpt-4o-mini"}

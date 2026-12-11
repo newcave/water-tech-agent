@@ -3848,3 +3848,11 @@
 {"id": "W7247672513", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "개발도상국의 산업 폐수 관리", "problem": "지속 가능한 폐수 관리 체계 구축"}
 {"id": "W7201849401", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 유출수 관리 및 자연 기반 솔루션", "problem": "지속 가능한 클러스터 활동 보장"}
 {"id": "W7245740088", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리 조직", "problem": "WEFE 넥서스 자원 관리 촉진"}
+{"id": "W7250217633", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "스마트하고 지속 가능한 유틸리티", "problem": "효율성 및 복원력 강화"}
+{"id": "W7250222546", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "탄자니아의 디젤 및 휘발유 가격", "problem": "가격 변동 문제 해결"}
+{"id": "W7250173279", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Upper Severn 지역의 수자원 관리 혁신 공간", "problem": "정치적 및 제도적 도전 극복하기"}
+{"id": "W7250219415", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "대학 캠퍼스의 학생 시설", "problem": "자원 낭비를 줄이고 운영 비용을 절감하기"}
+{"id": "W7247706555", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "Garden Dream Project", "problem": "개선 요인 식별 및 제안"}
+{"id": "W7247749889", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "빈집 상태", "problem": "빈집 판별 과정 최적화"}
+{"id": "W7250242883", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "방글라데시의 에너지 자립성", "problem": "예측 가능한 국내 에너지 기반 확보"}
+{"id": "W7247700826", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Ziya River Basin의 가뭄 모니터링", "problem": "위성 강수 추정의 정확성 평가"}

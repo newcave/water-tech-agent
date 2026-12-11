@@ -7079,3 +7079,11 @@
 {"id": "W7247720424", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공공 수원", "problem": "미생물 오염 문제 해결"}
 {"id": "W7247704607", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "마카사르 항구 지역의 음용수", "problem": "미생물 오염으로 인한 건강 위험 추정"}
 {"id": "W7166721319", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Taowu 외골격 시스템", "problem": "물리적 한계를 준수하며 안전한 작동을 위한 설계 개선"}
+{"id": "W7249127194", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가정용 수돗물의 미생물학적 품질", "problem": "미생물 오염 문제 해결"}
+{"id": "W7242845307", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "발달 중인 쥐의 뇌", "problem": "모성 갑상선 호르몬의 변화가 유전자 발현에 미치는 영향 조사"}
+{"id": "W7247749276", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "경안천 유역의 수질", "problem": "오염부하의 동태 분석 및 개선"}
+{"id": "W7247744824", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "염증성 장 질환", "problem": "염증성 장 질환 개선"}
+{"id": "W7247591481", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 중 과불화화합물(PFAS)", "problem": "PFAS 오염 문제 해결"}
+{"id": "W7249585735", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가자 지구의 공공 수돗물 품질", "problem": "수인성 질병 발생 통제 이해"}
+{"id": "W4410813822", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업에서의 질소 유출", "problem": "질소 유출 문제 해결"}
+{"id": "W7151339985", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "인간 건강과 환경", "problem": "생산 및 적용으로 인한 위험 평가"}
