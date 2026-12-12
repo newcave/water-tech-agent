@@ -3996,3 +3996,18 @@
 {"id": "W7247749889", "object": "빈집 상태", "problem": "빈집 판별 과정 최적화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250242883", "object": "방글라데시의 에너지 자립성", "problem": "예측 가능한 국내 에너지 기반 확보", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247700826", "object": "Ziya River Basin의 가뭄 모니터링", "problem": "위성 강수 추정의 정확성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250336527", "object": "다세대 우주선", "problem": "우주 여행을 위한 환경 안정성 확보", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250377036", "object": "잔지바르 수자원 당국의 서비스 성과", "problem": "고객 서비스 헌장 기준 미달", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250391850", "object": "Baguio City의 R&N D Transient House", "problem": "친환경 운영 관행을 통한 운영 비용 효율성 및 수익 성장 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7203607441", "object": "Psenopsis anomala 서식지 적합성", "problem": "서식지 적합성의 공간적 및 계절적 변화를 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250355546", "object": "인도의 유역 지속 가능성", "problem": "유역 지속 가능성 지수 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249798918", "object": "도시의 물 관리 시스템", "problem": "물 부족 및 분배 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247725462", "object": "장마 시종일", "problem": "정확한 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4404455469", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7249806873", "object": "폐수 처리 시스템", "problem": "효율성 향상 및 운영 비용 절감", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250032611", "object": "폐수 처리 시스템", "problem": "효율성 향상 및 운영 비용 절감", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250162917", "object": "물 공급 시스템", "problem": "에너지 소비 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4402139479", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4401667245", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4401336135", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4396588571", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

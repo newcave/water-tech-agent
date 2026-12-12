@@ -3856,3 +3856,13 @@
 {"id": "W7247749889", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "빈집 상태", "problem": "빈집 판별 과정 최적화"}
 {"id": "W7250242883", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "방글라데시의 에너지 자립성", "problem": "예측 가능한 국내 에너지 기반 확보"}
 {"id": "W7247700826", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Ziya River Basin의 가뭄 모니터링", "problem": "위성 강수 추정의 정확성 평가"}
+{"id": "W7250336527", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "다세대 우주선", "problem": "우주 여행을 위한 환경 안정성 확보"}
+{"id": "W7250377036", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "잔지바르 수자원 당국의 서비스 성과", "problem": "고객 서비스 헌장 기준 미달"}
+{"id": "W7250391850", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Baguio City의 R&N D Transient House", "problem": "친환경 운영 관행을 통한 운영 비용 효율성 및 수익 성장 개선"}
+{"id": "W7203607441", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Psenopsis anomala 서식지 적합성", "problem": "서식지 적합성의 공간적 및 계절적 변화를 이해하기"}
+{"id": "W7250355546", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도의 유역 지속 가능성", "problem": "유역 지속 가능성 지수 평가"}
+{"id": "W7249798918", "domain_primary": "W5", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시의 물 관리 시스템", "problem": "물 부족 및 분배 문제 해결"}
+{"id": "W7247725462", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "장마 시종일", "problem": "정확한 예측"}
+{"id": "W7249806873", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시스템", "problem": "효율성 향상 및 운영 비용 절감"}
+{"id": "W7250032611", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시스템", "problem": "효율성 향상 및 운영 비용 절감"}
+{"id": "W7250162917", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 공급 시스템", "problem": "에너지 소비 감소"}

@@ -6501,3 +6501,4 @@
 {"id": "W4392658115", "object": "농업 생산성", "problem": "침수로 인한 농업 피해 및 경제 손실 정량화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4392660895", "object": "파미르 산맥의 빙하화된 유역", "problem": "빙하 질량 균형의 계절적 역학 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4392661408", "object": "Haor 지역의 퇴적물", "problem": "플래시 홍수로 인한 퇴적물 양 측정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247703027", "object": "자동화된 과수원 관개 시스템", "problem": "관개 상태 모니터링 개선", "relevant": true, "model": "gpt-4o-mini"}

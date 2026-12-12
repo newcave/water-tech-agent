@@ -427,3 +427,4 @@
 {"ts": "2026-12-10T03:50:10Z", "forward": 0, "hist_year": 2026, "hist": 48, "backfilled": 48, "extracted": 39, "assigned": 38, "total": 25633, "failures": 52, "duration_s": 278}
 {"ts": "2026-12-10T23:36:48Z", "forward": 0, "hist_year": null, "hist": 0, "backfilled": 0, "extracted": 0, "assigned": 0, "total": 25633, "failures": 0, "duration_s": 2}
 {"ts": "2026-12-11T16:00:30Z", "forward": 43, "hist_year": 2025, "hist": 45, "backfilled": 88, "extracted": 84, "assigned": 82, "total": 25715, "failures": 52, "duration_s": 438}
+{"ts": "2026-12-12T10:04:43Z", "forward": 45, "hist_year": 2024, "hist": 14, "backfilled": 59, "extracted": 59, "assigned": 50, "total": 25765, "failures": 71, "duration_s": 447}

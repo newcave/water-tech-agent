@@ -1212,3 +1212,4 @@
 {"id": "W7247601578", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 인프라 안전 및 안정적 운영", "problem": "정확도와 신뢰성 향상"}
 {"id": "W7250127780", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bakhtiari Dam의 구조적 안정성", "problem": "기초 침투의 영향을 평가하기"}
 {"id": "W7245538906", "domain_primary": "W7", "domain_secondary": ["W2"], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐의 구조적 무결성과 운영 효율성", "problem": "댐의 안전하고 지속적인 운영 보장"}
+{"id": "W7250394096", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "치과 치료 중 나트륨 하이포클로라이트 사고", "problem": "사고로 인한 조직 손상 및 합병증 예방"}

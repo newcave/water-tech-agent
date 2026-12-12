@@ -1225,3 +1225,5 @@
 {"id": "W7247601578", "object": "수자원 인프라 안전 및 안정적 운영", "problem": "정확도와 신뢰성 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250127780", "object": "Bakhtiari Dam의 구조적 안정성", "problem": "기초 침투의 영향을 평가하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7245538906", "object": "댐의 구조적 무결성과 운영 효율성", "problem": "댐의 안전하고 지속적인 운영 보장", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250545672", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7250394096", "object": "치과 치료 중 나트륨 하이포클로라이트 사고", "problem": "사고로 인한 조직 손상 및 합병증 예방", "relevant": true, "model": "gpt-4o-mini"}

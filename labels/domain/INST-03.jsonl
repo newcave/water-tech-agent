@@ -7087,3 +7087,34 @@
 {"id": "W7249585735", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가자 지구의 공공 수돗물 품질", "problem": "수인성 질병 발생 통제 이해"}
 {"id": "W4410813822", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업에서의 질소 유출", "problem": "질소 유출 문제 해결"}
 {"id": "W7151339985", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "인간 건강과 환경", "problem": "생산 및 적용으로 인한 위험 평가"}
+{"id": "W7242535962", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해초(아포스티코푸스 자포니쿠스) 생식소 지질", "problem": "DSS 유도 대장염 완화"}
+{"id": "W7250161867", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "테트라사이클린과 그래핀 유사 표면의 상호작용", "problem": "테트라사이클린의 환경적 영향 이해 및 제거 방법 개선"}
+{"id": "W7250328513", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "티푸스 전염병", "problem": "전염병 확산 관리 개선"}
+{"id": "W7250335848", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "환경에서의 가돌리늄 기반 조영제", "problem": "환경 오염 문제 해결"}
+{"id": "W7250360204", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "남성 생쥐의 인지 기능 및 행동", "problem": "ESCİ 복용 후 인지 기능 저하 및 금단 행동 변화"}
+{"id": "W7250360359", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "닭의 살모넬라 오염", "problem": "병원체 제어 및 건강 개선"}
+{"id": "W7250363948", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우물 물의 물리화학적 매개변수", "problem": "우물 물의 오염 및 품질 변화를 개선하기 위해"}
+{"id": "W7250368501", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "췌장관 선암(PDAC) 세포 생존", "problem": "락테이트가 SLC40A1 발현에 미치는 영향 규명"}
+{"id": "W7250374232", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알츠하이머병 환자의 전해질 불균형", "problem": "전해질 불균형으로 인한 신경학적 증상 복잡성 해결"}
+{"id": "W7250385861", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 처리", "problem": "최적의 응집제 투여량 추천"}
+{"id": "W7250397631", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Stone Lake의 수질", "problem": "수질 악화 문제 해결"}
+{"id": "W7163167488", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "간의 스테아로일-CoA 탈포화효소-1 (SCD1)", "problem": "간 SCD1의 조절 메커니즘 이해하기"}
+{"id": "W7250206272", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "저장된 처리수의 수질", "problem": "수질 저하 신호를 모니터링하기"}
+{"id": "W7250209805", "domain_primary": "W7", "domain_secondary": ["W3"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Patani Local Government Area의 수자원 인프라와 수질", "problem": "수자원 인프라의 지속 가능성 및 안전성 평가"}
+{"id": "W7250220043", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농촌 가정의 물 안전성", "problem": "물 안전성 향상"}
+{"id": "W7250245121", "domain_primary": "W5", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Awajún 원주민 공동체의 음용수 공급 시스템", "problem": "음용수의 항생제 내성 문제 해결"}
+{"id": "W7250246301", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "GCC 국가의 생활 수준", "problem": "음용수 및 위생 인프라 접근성 개선"}
+{"id": "W7250259655", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "육계의 혈액학적 및 혈액 생화학적 매개변수", "problem": "물 처리의 효과 평가"}
+{"id": "W7249598872", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "젖소 물소의 열 저항성", "problem": "영양 개입을 통한 열 스트레스 완화"}
+{"id": "W7249613571", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수의 망간(Mn) 농도", "problem": "망간 제거"}
+{"id": "W7249689816", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 및 하천 수질", "problem": "오염물질 농도 측정 및 영향 평가"}
+{"id": "W7249765439", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bangou Municipality의 가정용 수자원 공급", "problem": "빗물 수확을 통한 수자원 개선"}
+{"id": "W7249858800", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "오염된 수돗물", "problem": "효과적인 처리 방법 개발"}
+{"id": "W7249940569", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "비샤카파트남의 지하수", "problem": "지하수의 음용성과 맛 평가"}
+{"id": "W7249961158", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Aksum 지역의 지하수", "problem": "물의 질을 평가하고 개선하기"}
+{"id": "W7250075202", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "포로 상태의 일반 마모셋", "problem": "약물 복용 수용성 향상"}
+{"id": "W7249845896", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Moringa oleifera 씨앗 바이오매스", "problem": "수질 오염 물질 제거 능력 향상"}
+{"id": "W7250156599", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "젊은 쥐의 성장과 대사", "problem": "GABA 보충이 성장과 대사를 조절하는지 탐구"}
+{"id": "W7250235526", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bulan 지역의 수돗물 수용성", "problem": "수돗물에 대한 수용성 향상"}
+{"id": "W7247615201", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "막의 표면 수분 친화성", "problem": "막 오염 문제 완화"}
+{"id": "W7247651887", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "춘천시의 먹는 물", "problem": "유기인계난연제의 발생 및 위해성 평가"}
