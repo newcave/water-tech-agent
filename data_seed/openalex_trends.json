@@ -1,12 +1,6 @@
 {
  "history": [
   {
-   "ts": 1792532401,
-   "kwater": 412,
-   "related_1y": 16762,
-   "journal_corpus": 103739
-  },
-  {
    "ts": 1792558500,
    "kwater": 412,
    "related_1y": 16762,
@@ -719,20 +713,602 @@
    "kwater": 604,
    "related_1y": 4983,
    "journal_corpus": 116795
+  },
+  {
+   "ts": 1797136367,
+   "kwater": 604,
+   "related_1y": 19424,
+   "journal_corpus": 116795
   }
  ],
- "updated": 1797068407,
+ "updated": 1797136367,
  "window_from": "2025-07-01",
  "institutes": {
   "INST-01": {
    "name": "경영연구소",
    "keyword": "water utility management",
-   "recent_1y": 2395
+   "recent_1y": 2395,
+   "by_year": {
+    "2022": 623,
+    "2023": 667,
+    "2024": 937,
+    "2025": 1408,
+    "2026": 1717
+   },
+   "keywords": [
+    "water utility management",
+    "water policy governance",
+    "water economics pricing",
+    "water industry innovation",
+    "integrated water resources management policy"
+   ],
+   "by_kw": {
+    "water utility management": {
+     "2022": 623,
+     "2023": 667,
+     "2024": 937,
+     "2025": 1408,
+     "2026": 1717
+    },
+    "water policy governance": {
+     "2022": 680,
+     "2023": 831,
+     "2024": 1098,
+     "2025": 2822,
+     "2026": 5056
+    },
+    "water economics pricing": {
+     "2022": 82,
+     "2023": 86,
+     "2024": 84,
+     "2025": 115,
+     "2026": 292
+    },
+    "water industry innovation": {
+     "2022": 517,
+     "2023": 624,
+     "2024": 1080,
+     "2025": 1719,
+     "2026": 1560
+    },
+    "integrated water resources management policy": {
+     "2022": 266,
+     "2023": 260,
+     "2024": 399,
+     "2025": 781,
+     "2026": 934
+    }
+   },
+   "by_kw_top10": {
+    "water utility management": {
+     "2022": 72,
+     "2023": 77,
+     "2024": 96,
+     "2025": 142,
+     "2026": 105
+    },
+    "water policy governance": {
+     "2022": 137,
+     "2023": 172,
+     "2024": 195,
+     "2025": 374,
+     "2026": 416
+    },
+    "water economics pricing": {
+     "2022": 16,
+     "2023": 11,
+     "2024": 9,
+     "2025": 13,
+     "2026": 5
+    },
+    "water industry innovation": {
+     "2022": 85,
+     "2023": 100,
+     "2024": 167,
+     "2025": 245,
+     "2026": 144
+    },
+    "integrated water resources management policy": {
+     "2022": 33,
+     "2023": 36,
+     "2024": 65,
+     "2025": 94,
+     "2026": 68
+    }
+   },
+   "cit_updated": 1797136367,
+   "by_year_all": {
+    "2022": 1939,
+    "2023": 2203,
+    "2024": 3200,
+    "2025": 6077,
+    "2026": 8511
+   },
+   "by_year_all_top10": {
+    "2022": 308,
+    "2023": 359,
+    "2024": 474,
+    "2025": 756,
+    "2026": 658
+   }
+  },
+  "INST-02": {
+   "name": "수자원환경연구소",
+   "keyword": "water resources hydrology",
+   "recent_1y": 1003,
+   "by_year": {
+    "2022": 533,
+    "2023": 560,
+    "2024": 507,
+    "2025": 777,
+    "2026": 725
+   },
+   "keywords": [
+    "water resources hydrology",
+    "watershed management",
+    "river water quality",
+    "harmful algal bloom reservoir",
+    "aquatic ecosystem restoration",
+    "drought flood risk water"
+   ],
+   "by_kw": {
+    "water resources hydrology": {
+     "2022": 533,
+     "2023": 560,
+     "2024": 507,
+     "2025": 777,
+     "2026": 725
+    },
+    "watershed management": {
+     "2022": 2862,
+     "2023": 3067,
+     "2024": 3386,
+     "2025": 4810,
+     "2026": 5534
+    },
+    "river water quality": {
+     "2022": 5609,
+     "2023": 6027,
+     "2024": 6414,
+     "2025": 8032,
+     "2026": 8590
+    },
+    "harmful algal bloom reservoir": {
+     "2022": 49,
+     "2023": 56,
+     "2024": 66,
+     "2025": 75,
+     "2026": 103
+    },
+    "aquatic ecosystem restoration": {
+     "2022": 299,
+     "2023": 375,
+     "2024": 438,
+     "2025": 715,
+     "2026": 812
+    },
+    "drought flood risk water": {
+     "2022": 383,
+     "2023": 495,
+     "2024": 449,
+     "2025": 823,
+     "2026": 1192
+    }
+   },
+   "by_year_all": {
+    "2022": 8968,
+    "2023": 9771,
+    "2024": 10384,
+    "2025": 13881,
+    "2026": 15481
+   }
+  },
+  "INST-03": {
+   "name": "상하수도연구소",
+   "keyword": "drinking water treatment",
+   "recent_1y": 6979,
+   "by_year": {
+    "2022": 3830,
+    "2023": 4050,
+    "2024": 4293,
+    "2025": 4562,
+    "2026": 4838
+   },
+   "keywords": [
+    "drinking water treatment",
+    "water distribution network",
+    "membrane filtration water",
+    "sewage wastewater treatment",
+    "water quality sensor pipeline",
+    "non-revenue water leakage"
+   ],
+   "by_kw": {
+    "drinking water treatment": {
+     "2022": 3830,
+     "2023": 4050,
+     "2024": 4293,
+     "2025": 4562,
+     "2026": 4838
+    },
+    "water distribution network": {
+     "2022": 2891,
+     "2023": 2879,
+     "2024": 3331,
+     "2025": 4464,
+     "2026": 6121
+    },
+    "membrane filtration water": {
+     "2022": 1571,
+     "2023": 1575,
+     "2024": 1756,
+     "2025": 2007,
+     "2026": 2329
+    },
+    "sewage wastewater treatment": {
+     "2022": 1643,
+     "2023": 1668,
+     "2024": 1687,
+     "2025": 1665,
+     "2026": 1475
+    },
+    "water quality sensor pipeline": {
+     "2022": 28,
+     "2023": 42,
+     "2024": 42,
+     "2025": 79,
+     "2026": 178
+    },
+    "non-revenue water leakage": {
+     "2022": 19,
+     "2023": 19,
+     "2024": 25,
+     "2025": 39,
+     "2026": 78
+    }
+   },
+   "by_year_all": {
+    "2022": 9328,
+    "2023": 9530,
+    "2024": 10418,
+    "2025": 12034,
+    "2026": 14111
+   }
+  },
+  "INST-04": {
+   "name": "물인프라안전연구소",
+   "keyword": "dam safety monitoring",
+   "recent_1y": 919,
+   "by_year": {
+    "2022": 152,
+    "2023": 229,
+    "2024": 303,
+    "2025": 520,
+    "2026": 650
+   },
+   "keywords": [
+    "dam safety monitoring",
+    "water infrastructure resilience",
+    "pipeline structural health water",
+    "seismic safety dam",
+    "aging water infrastructure",
+    "levee embankment safety"
+   ],
+   "by_kw": {
+    "dam safety monitoring": {
+     "2022": 152,
+     "2023": 229,
+     "2024": 303,
+     "2025": 520,
+     "2026": 650
+    },
+    "water infrastructure resilience": {
+     "2022": 520,
+     "2023": 608,
+     "2024": 1177,
+     "2025": 3098,
+     "2026": 4772
+    },
+    "pipeline structural health water": {
+     "2022": 18,
+     "2023": 11,
+     "2024": 23,
+     "2025": 38,
+     "2026": 69
+    },
+    "seismic safety dam": {
+     "2022": 82,
+     "2023": 82,
+     "2024": 119,
+     "2025": 219,
+     "2026": 252
+    },
+    "aging water infrastructure": {
+     "2022": 365,
+     "2023": 389,
+     "2024": 618,
+     "2025": 1091,
+     "2026": 1611
+    },
+    "levee embankment safety": {
+     "2022": 2,
+     "2023": 10,
+     "2024": 10,
+     "2025": 9,
+     "2026": 13
+    }
+   },
+   "by_year_all": {
+    "2022": 1067,
+    "2023": 1226,
+    "2024": 2111,
+    "2025": 4560,
+    "2026": 6775
+   }
   },
   "INST-05": {
    "name": "물에너지연구소",
    "keyword": "hydropower generation",
-   "recent_1y": 2588
+   "recent_1y": 2588,
+   "by_year": {
+    "2022": 988,
+    "2023": 1023,
+    "2024": 1179,
+    "2025": 1548,
+    "2026": 1888
+   },
+   "keywords": [
+    "hydropower generation",
+    "pumped storage hydropower",
+    "floating photovoltaic reservoir",
+    "small hydro turbine",
+    "water energy nexus",
+    "green hydrogen water"
+   ],
+   "by_kw": {
+    "hydropower generation": {
+     "2022": 988,
+     "2023": 1023,
+     "2024": 1179,
+     "2025": 1548,
+     "2026": 1888
+    },
+    "pumped storage hydropower": {
+     "2022": 193,
+     "2023": 219,
+     "2024": 300,
+     "2025": 393,
+     "2026": 535
+    },
+    "floating photovoltaic reservoir": {
+     "2022": 56,
+     "2023": 66,
+     "2024": 83,
+     "2025": 107,
+     "2026": 164
+    },
+    "small hydro turbine": {
+     "2022": 96,
+     "2023": 125,
+     "2024": 118,
+     "2025": 114,
+     "2026": 128
+    },
+    "water energy nexus": {
+     "2022": 972,
+     "2023": 915,
+     "2024": 1120,
+     "2025": 1273,
+     "2026": 1791
+    },
+    "green hydrogen water": {
+     "2022": 1609,
+     "2023": 2242,
+     "2024": 3119,
+     "2025": 3924,
+     "2026": 4443
+    }
+   },
+   "by_kw_top10": {
+    "hydropower generation": {
+     "2022": 120,
+     "2023": 125,
+     "2024": 150,
+     "2025": 152,
+     "2026": 106
+    },
+    "pumped storage hydropower": {
+     "2022": 26,
+     "2023": 24,
+     "2024": 43,
+     "2025": 49,
+     "2026": 34
+    },
+    "floating photovoltaic reservoir": {
+     "2022": 13,
+     "2023": 9,
+     "2024": 9,
+     "2025": 5,
+     "2026": 14
+    },
+    "small hydro turbine": {
+     "2022": 11,
+     "2023": 11,
+     "2024": 6,
+     "2025": 11,
+     "2026": 8
+    },
+    "water energy nexus": {
+     "2022": 145,
+     "2023": 161,
+     "2024": 175,
+     "2025": 171,
+     "2026": 172
+    },
+    "green hydrogen water": {
+     "2022": 315,
+     "2023": 458,
+     "2024": 551,
+     "2025": 616,
+     "2026": 607
+    }
+   },
+   "cit_updated": 1797136367,
+   "by_year_all": {
+    "2022": 3622,
+    "2023": 4220,
+    "2024": 5404,
+    "2025": 6714,
+    "2026": 8185
+   },
+   "by_year_all_top10": {
+    "2022": 581,
+    "2023": 726,
+    "2024": 851,
+    "2025": 922,
+    "2026": 868
+   }
+  },
+  "INST-06": {
+   "name": "수자원위성연구소",
+   "keyword": "satellite remote sensing water",
+   "recent_1y": 4802,
+   "by_year": {
+    "2022": 1806,
+    "2023": 2039,
+    "2024": 2330,
+    "2025": 3255,
+    "2026": 3406
+   },
+   "keywords": [
+    "satellite remote sensing water",
+    "SAR flood mapping",
+    "water body detection satellite",
+    "soil moisture satellite",
+    "river discharge remote sensing",
+    "water quality remote sensing"
+   ],
+   "by_kw": {
+    "satellite remote sensing water": {
+     "2022": 1806,
+     "2023": 2039,
+     "2024": 2330,
+     "2025": 3255,
+     "2026": 3406
+    },
+    "SAR flood mapping": {
+     "2022": 135,
+     "2023": 135,
+     "2024": 167,
+     "2025": 297,
+     "2026": 533
+    },
+    "water body detection satellite": {
+     "2022": 105,
+     "2023": 151,
+     "2024": 174,
+     "2025": 271,
+     "2026": 298
+    },
+    "soil moisture satellite": {
+     "2022": 923,
+     "2023": 1104,
+     "2024": 1059,
+     "2025": 1636,
+     "2026": 2016
+    },
+    "river discharge remote sensing": {
+     "2022": 199,
+     "2023": 198,
+     "2024": 198,
+     "2025": 298,
+     "2026": 351
+    },
+    "water quality remote sensing": {
+     "2022": 908,
+     "2023": 1057,
+     "2024": 1204,
+     "2025": 1867,
+     "2026": 2135
+    }
+   },
+   "by_year_all": {
+    "2022": 3137,
+    "2023": 3567,
+    "2024": 3948,
+    "2025": 5773,
+    "2026": 6712
+   }
+  },
+  "INST-07": {
+   "name": "AI연구소",
+   "keyword": "machine learning hydrology",
+   "recent_1y": 738,
+   "by_year": {
+    "2022": 152,
+    "2023": 218,
+    "2024": 261,
+    "2025": 430,
+    "2026": 566
+   },
+   "keywords": [
+    "machine learning hydrology",
+    "deep learning water quality prediction",
+    "digital twin water system",
+    "AI water management",
+    "large language model water",
+    "anomaly detection water infrastructure"
+   ],
+   "by_kw": {
+    "machine learning hydrology": {
+     "2022": 152,
+     "2023": 218,
+     "2024": 261,
+     "2025": 430,
+     "2026": 566
+    },
+    "deep learning water quality prediction": {
+     "2022": 127,
+     "2023": 200,
+     "2024": 307,
+     "2025": 547,
+     "2026": 632
+    },
+    "digital twin water system": {
+     "2022": 134,
+     "2023": 211,
+     "2024": 347,
+     "2025": 699,
+     "2026": 1511
+    },
+    "AI water management": {
+     "2022": 230,
+     "2023": 409,
+     "2024": 963,
+     "2025": 2567,
+     "2026": 3709
+    },
+    "large language model water": {
+     "2022": 98,
+     "2023": 148,
+     "2024": 162,
+     "2025": 387,
+     "2026": 1001
+    },
+    "anomaly detection water infrastructure": {
+     "2022": 32,
+     "2023": 42,
+     "2024": 82,
+     "2025": 237,
+     "2026": 402
+    }
+   },
+   "by_year_all": {
+    "2022": 696,
+    "2023": 1075,
+    "2024": 1868,
+    "2025": 4241,
+    "2026": 6560
+   }
   }
  },
  "journals": {
