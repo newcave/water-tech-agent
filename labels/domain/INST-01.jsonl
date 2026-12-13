@@ -3866,3 +3866,6 @@
 {"id": "W7249806873", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시스템", "problem": "효율성 향상 및 운영 비용 절감"}
 {"id": "W7250032611", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시스템", "problem": "효율성 향상 및 운영 비용 절감"}
 {"id": "W7250162917", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 공급 시스템", "problem": "에너지 소비 감소"}
+{"id": "W7248772570", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사용된 이온 교환 수지", "problem": "방사성 탄소-14 제거"}
+{"id": "W7250306146", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Jubones 강 유역의 수자원 관리", "problem": "기후 변화의 영향 평가"}
+{"id": "W7217755916", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "소규모 관개 시스템의 관리", "problem": "농민 참여 증진"}

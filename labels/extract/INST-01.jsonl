@@ -4011,3 +4011,6 @@
 {"id": "W4401667245", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4401336135", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4396588571", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7248772570", "object": "사용된 이온 교환 수지", "problem": "방사성 탄소-14 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250306146", "object": "Jubones 강 유역의 수자원 관리", "problem": "기후 변화의 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7217755916", "object": "소규모 관개 시스템의 관리", "problem": "농민 참여 증진", "relevant": true, "model": "gpt-4o-mini"}

@@ -7237,3 +7237,6 @@
 {"id": "W7250235526", "object": "Bulan 지역의 수돗물 수용성", "problem": "수돗물에 대한 수용성 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247615201", "object": "막의 표면 수분 친화성", "problem": "막 오염 문제 완화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7247651887", "object": "춘천시의 먹는 물", "problem": "유기인계난연제의 발생 및 위해성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247547303", "object": "염증성 장질환", "problem": "궤양성 대장염 완화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4321250378", "object": "안전하지 않은 식수의 품질", "problem": "식수의 품질 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4321372757", "object": "골격 미네랄화 및 골세포와 WNT 신호 억제제", "problem": "E'Jiao의 효과 조사", "relevant": true, "model": "gpt-4o-mini"}
