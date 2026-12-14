@@ -3869,3 +3869,9 @@
 {"id": "W7248772570", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사용된 이온 교환 수지", "problem": "방사성 탄소-14 제거"}
 {"id": "W7250306146", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Jubones 강 유역의 수자원 관리", "problem": "기후 변화의 영향 평가"}
 {"id": "W7217755916", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "소규모 관개 시스템의 관리", "problem": "농민 참여 증진"}
+{"id": "W7251253107", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "네바다의 금광 및 폐기물 저장소", "problem": "표면 변화 모니터링 및 기후 변동성 이해"}
+{"id": "W7250727261", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "튀니지의 교육, 교통 및 건강 서비스", "problem": "법적 분열로 인한 서비스 전달 문제 해결"}
+{"id": "W7250745281", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "스포츠 인프라", "problem": "에너지 및 도시 인프라 허브로 재설계"}
+{"id": "W7250295424", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "켄터키의 수자원 인프라 인력", "problem": "운영자 채용 및 유지 문제 해결"}
+{"id": "W7211309773", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "남부 아프리카 사바나의 방목 잔디", "problem": "방목 잔디의 분포 및 구조 변화 모니터링"}
+{"id": "W7245833805", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "kvaliteta podzemne vode", "problem": "sačuvati kvalitetu podzemne vode"}

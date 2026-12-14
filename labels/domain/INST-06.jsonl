@@ -6454,3 +6454,11 @@
 {"id": "W7250355546", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도의 유역 지속 가능성", "problem": "유역 지속 가능성 지수 평가"}
 {"id": "W7247683473", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "저수지의 퇴적 상태", "problem": "퇴적물로 인한 저장 용량 감소 평가"}
 {"id": "W4322009810", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유럽의 이탄지", "problem": "수분 상태 변화 분석"}
+{"id": "W7250718151", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농작물의 수분 요구량", "problem": "정확한 증발산량 추정"}
+{"id": "W7250728228", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "나일 강 로제타 지류의 환경", "problem": "홍수로 인한 환경 영향 평가"}
+{"id": "W7250269434", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도 강의 수질", "problem": "수질 평가 및 모니터링"}
+{"id": "W7250727641", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 물 관리", "problem": "농업 물 사용 효율성 향상"}
+{"id": "W7135061013", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "버려진 광산 지역의 수자원 관리", "problem": "장기적인 수질 변화 평가"}
+{"id": "W7250286048", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Soutpansberg Mountains의 지하수 자원", "problem": "지하수 자원 이해 개선"}
+{"id": "W7251541508", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 토지 관리 및 증발산 추정", "problem": "정확한 물 요구량 추정"}
+{"id": "W7146344381", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Busuanga의 해초 생태계", "problem": "해초 생태계의 변화와 영향을 평가하기"}

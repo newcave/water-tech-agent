@@ -3643,3 +3643,10 @@
 {"id": "W7107868845", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지속 가능한 미래 에너지", "problem": "핵 에너지와 재생 가능 에너지를 결합하여 에너지 수요 충족"}
 {"id": "W7247632503", "domain_primary": "W6", "domain_secondary": ["W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "하수 처리장", "problem": "소수력 발전 잠재용량 예측"}
 {"id": "W7247674478", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유럽연합의 수력 발전", "problem": "전력 시장의 가격 변동성과 공급 안정성 문제 해결"}
+{"id": "W7251318189", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "세계 에너지 수요 및 공급", "problem": "에너지 전환의 신뢰성 판단하기"}
+{"id": "W7251452808", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "베트남의 재생 가능 에너지 개발 잠재력", "problem": "재생 가능 에너지의 발전과 활용을 촉진하기 위한 정책 및 전략 분석"}
+{"id": "W7250739838", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우즈베키스탄의 소수력 발전소", "problem": "기술적, 에너지 및 경제적 효율성 평가"}
+{"id": "W7250732493", "domain_primary": "W2", "domain_secondary": ["W1"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Konaweha 강 유역의 수자원 개발", "problem": "저수지 성능 평가"}
+{"id": "W7250720293", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "저수지의 수용 능력과 사회경제적 발전", "problem": "저수지 퇴적물 문제 해결"}
+{"id": "W7251206457", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "아제르바이잔의 산업 연소 관련 이산화탄소 배출", "problem": "재생 가능 전기와의 연관성 검토"}
+{"id": "W7250739120", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "파키스탄의 에너지 위기", "problem": "핵 에너지를 통한 에너지 생산 개선"}

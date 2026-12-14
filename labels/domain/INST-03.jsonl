@@ -7121,3 +7121,15 @@
 {"id": "W7247547303", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "염증성 장질환", "problem": "궤양성 대장염 완화"}
 {"id": "W4321250378", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "안전하지 않은 식수의 품질", "problem": "식수의 품질 개선"}
 {"id": "W4321372757", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "골격 미네랄화 및 골세포와 WNT 신호 억제제", "problem": "E'Jiao의 효과 조사"}
+{"id": "W7250859620", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "전해질 음용수 소독 장치", "problem": "수요 변화에 따른 수압 조건 선택"}
+{"id": "W7251030922", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 염소 농도", "problem": "염소 생산량 결정하기"}
+{"id": "W7164584155", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "방글라데시의 지하수 오염", "problem": "다중 오염물질의 건강 부담 추정"}
+{"id": "W7250727274", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 질", "problem": "공공 건강에 미치는 영향 평가"}
+{"id": "W7250731358", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "스타터 단계 육계", "problem": "모링가 잎 추출물의 효과를 평가하기"}
+{"id": "W7250732428", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Odogwa 강의 수면수에서의 다환 방향족 탄화수소", "problem": "건강 위험 평가"}
+{"id": "W7250739069", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "POU/POE 수돗물 처리 시스템", "problem": "채택 및 지속적 사용 개선"}
+{"id": "W7251027574", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "일본 메추라기의 알 품질", "problem": "발효된 호박 폐기물 보충의 효과 평가"}
+{"id": "W7250726598", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Dublje의 온천 광천수", "problem": "온천수의 발효 및 건강 지향적 레크리에이션 활용 가능성 평가"}
+{"id": "W7250730628", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 성장 성능 및 혈청 생화학적 매개변수", "problem": "식물성 첨가제가 성장 성능에 미치는 영향 평가"}
+{"id": "W7221104041", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Butterfly Pea flower drink", "problem": "비타민 C 수준 개선"}
+{"id": "W7251523975", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 지역의 지하수 자원", "problem": "해안 지역의 지하수 오염 문제 해결"}

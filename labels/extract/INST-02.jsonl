@@ -2219,3 +2219,4 @@
 {"id": "W7247791094", "object": "Nenjiang River Basin", "problem": "극단적인 수문학적 변화 이해", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4411464683", "object": "자연 및 인간 영향을 받은 근접 표면 환경", "problem": "이해하려는 다양한 지구 물리학적 특성 및 과정", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4317401726", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7251479022", "object": "산악 생태계의 수원 관리", "problem": "기후 변화로 인한 수원 수량 감소 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

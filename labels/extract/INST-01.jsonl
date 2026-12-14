@@ -4014,3 +4014,9 @@
 {"id": "W7248772570", "object": "사용된 이온 교환 수지", "problem": "방사성 탄소-14 제거", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250306146", "object": "Jubones 강 유역의 수자원 관리", "problem": "기후 변화의 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7217755916", "object": "소규모 관개 시스템의 관리", "problem": "농민 참여 증진", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251253107", "object": "네바다의 금광 및 폐기물 저장소", "problem": "표면 변화 모니터링 및 기후 변동성 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250727261", "object": "튀니지의 교육, 교통 및 건강 서비스", "problem": "법적 분열로 인한 서비스 전달 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250745281", "object": "스포츠 인프라", "problem": "에너지 및 도시 인프라 허브로 재설계", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250295424", "object": "켄터키의 수자원 인프라 인력", "problem": "운영자 채용 및 유지 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7211309773", "object": "남부 아프리카 사바나의 방목 잔디", "problem": "방목 잔디의 분포 및 구조 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7245833805", "object": "kvaliteta podzemne vode", "problem": "sačuvati kvalitetu podzemne vode", "relevant": true, "model": "gpt-4o-mini"}

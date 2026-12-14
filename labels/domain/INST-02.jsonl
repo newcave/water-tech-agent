@@ -2117,3 +2117,4 @@
 {"id": "W7245194211", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지 복원", "problem": "대규모 복원 방법 이해하기"}
 {"id": "W7247791094", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Nenjiang River Basin", "problem": "극단적인 수문학적 변화 이해"}
 {"id": "W4411464683", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "자연 및 인간 영향을 받은 근접 표면 환경", "problem": "이해하려는 다양한 지구 물리학적 특성 및 과정"}
+{"id": "W7251479022", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산악 생태계의 수원 관리", "problem": "기후 변화로 인한 수원 수량 감소 문제 해결"}
