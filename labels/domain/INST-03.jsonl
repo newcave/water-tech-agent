@@ -7133,3 +7133,20 @@
 {"id": "W7250730628", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 성장 성능 및 혈청 생화학적 매개변수", "problem": "식물성 첨가제가 성장 성능에 미치는 영향 평가"}
 {"id": "W7221104041", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Butterfly Pea flower drink", "problem": "비타민 C 수준 개선"}
 {"id": "W7251523975", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 지역의 지하수 자원", "problem": "해안 지역의 지하수 오염 문제 해결"}
+{"id": "W7251556124", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "하이데라바드의 부비동 혼잡", "problem": "부비동 혼잡의 원인과 관리 방법 이해하기"}
+{"id": "W7251601072", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "나노플라스틱", "problem": "인간의 노출 및 건강 영향 이해하기"}
+{"id": "W7251610871", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인간 혈액 내 PFAS 농도", "problem": "PFAS 농도 감소"}
+{"id": "W7251759547", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "남수의 잔여 염소 농도", "problem": "낮은 잔여 염소 농도 문제 해결"}
+{"id": "W7251949087", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "위생 근로자의 면역 기능", "problem": "직업적 염증 완화"}
+{"id": "W7252003723", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 시스템의 막 오염 관리", "problem": "막 오염 모니터링, 예측 및 제어 개선"}
+{"id": "W7252174516", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Vinnychy 지역의 인구 건강", "problem": "수질 오염이 건강에 미치는 영향 분석"}
+{"id": "W7252184805", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 처리 및 배급 시스템의 미생물 군집", "problem": "미생물의 공존 및 다양성 이해하기"}
+{"id": "W7252186085", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "막 여과 기술", "problem": "막 오염 문제 해결"}
+{"id": "W7252352912", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 생리적 및 면역적 매개변수", "problem": "영양 보충이 생리적 지표에 미치는 영향 분석"}
+{"id": "W7252373908", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 생리적 및 생산적 특성", "problem": "아르템이시아 허바 알바 수용성 잎 추출물의 효과 분석"}
+{"id": "W7251842549", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "골격근의 대사체", "problem": "AGE가 골격근 위축에 미치는 영향 이해하기"}
+{"id": "W7252114843", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Microcystis aeruginosa에서 유래한 유기물", "problem": "소독 부산물(DBPs) 형성 문제 해결"}
+{"id": "W7252309200", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 정화에 사용되는 식물", "problem": "식물의 특정 화학 성분 비교 및 정량 분석"}
+{"id": "W7250258391", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아테네의 음용수 처리 단위", "problem": "물의 품질 개선"}
+{"id": "W7249371655", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "노인 인구의 탈수 상태", "problem": "탈수 진단 및 예방 방법 개선"}
+{"id": "W7251532804", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 납 부식 통제", "problem": "기후 변화에 따른 수질 변화에 대한 적응"}

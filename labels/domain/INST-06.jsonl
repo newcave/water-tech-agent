@@ -6462,3 +6462,15 @@
 {"id": "W7250286048", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Soutpansberg Mountains의 지하수 자원", "problem": "지하수 자원 이해 개선"}
 {"id": "W7251541508", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 토지 관리 및 증발산 추정", "problem": "정확한 물 요구량 추정"}
 {"id": "W7146344381", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Busuanga의 해초 생태계", "problem": "해초 생태계의 변화와 영향을 평가하기"}
+{"id": "W7250721159", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강-지류 합류부의 퇴적 동역학", "problem": "퇴적 변화 감지"}
+{"id": "W7251782506", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 모니터링 시스템", "problem": "기후 변화와 인위적 압력에 따른 수자원 위험 평가"}
+{"id": "W7251917164", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Mobile Bay의 수질", "problem": "플룸과 수질 변수의 모니터링 개선"}
+{"id": "W7252126350", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "콜카타의 도시 열섬 효과", "problem": "도시 열섬 효과 완화 방안 모색"}
+{"id": "W7252133670", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고산 습지의 지하수 수준", "problem": "역사적 지하수 수준 추정"}
+{"id": "W7252182155", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Rothamsted North Wyke Farm Platform의 생물량", "problem": "위성 데이터와 생물량 측정의 시계열 분석"}
+{"id": "W7251983421", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "쿠마시, 가나의 peri-urban 농업 경관", "problem": "일일 뿌리대 수분 균형 및 잠재적 지하수 재충전 평가"}
+{"id": "W7251992441", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Avacha Bay의 해양 환경", "problem": "폐수 배출로 인한 인위적 영향 모니터링"}
+{"id": "W7252232426", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "산불 감지", "problem": "산불 영향을 받는 지역의 범위 결정"}
+{"id": "W4410746291", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Gangotri Glacier", "problem": "빙하의 동역학 및 질량 손실 이해"}
+{"id": "W7252190562", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리", "problem": "기후 변화에 따른 수자원 평가 방법 개선"}
+{"id": "W7161790105", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "기후 변화 감지", "problem": "신뢰할 수 있는 모니터링 방법 개발"}

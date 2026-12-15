@@ -3738,3 +3738,11 @@
 {"id": "W7250720293", "object": "저수지의 수용 능력과 사회경제적 발전", "problem": "저수지 퇴적물 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7251206457", "object": "아제르바이잔의 산업 연소 관련 이산화탄소 배출", "problem": "재생 가능 전기와의 연관성 검토", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250739120", "object": "파키스탄의 에너지 위기", "problem": "핵 에너지를 통한 에너지 생산 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251707133", "object": "유럽 에너지 시스템", "problem": "탄소 배출 제로 목표 달성", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251864961", "object": "중앙 유라시아의 지속 가능한 발전", "problem": "녹색 전환을 통한 에너지 효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252178073", "object": "그리스 전력 시장의 지속 가능한 전력 시스템", "problem": "재생 가능 에너지 통합의 경제적 지속 가능성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251980301", "object": "해양 수자원 시설의 전력 공급", "problem": "전력 공급 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251826974", "object": "우즈베키스탄의 재생 가능 에너지 전환", "problem": "2030년 목표 달성을 위한 재생 가능 에너지 비율 증가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251945866", "object": "수력 발전의 신뢰성 및 안정성", "problem": "수력 발전 모델링의 격차 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250201730", "object": "수력-풍력-태양광 복합 시스템", "problem": "재생 가능 에너지 흡수 능력 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250722502", "object": "필리핀 농촌 지역의 전력 공급", "problem": "저렴한 전력 접근성 향상", "relevant": true, "model": "gpt-4o-mini"}

@@ -1227,3 +1227,8 @@
 {"id": "W7245538906", "object": "댐의 구조적 무결성과 운영 효율성", "problem": "댐의 안전하고 지속적인 운영 보장", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250545672", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7250394096", "object": "치과 치료 중 나트륨 하이포클로라이트 사고", "problem": "사고로 인한 조직 손상 및 합병증 예방", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252022352", "object": "콘크리트 댐의 균열", "problem": "균열 탐지 성능 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7242392148", "object": "tailings storage facility", "problem": "모니터링 및 수위 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250712492", "object": "토폴란 토건", "problem": "변형 안전성 평가 기준 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7171477445", "object": "아치 댐의 방사형 변형", "problem": "정확한 변형 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7171482900", "object": "토사댐의 침투 안전 모니터링", "problem": "침투 예측 정확도 개선", "relevant": true, "model": "gpt-4o-mini"}

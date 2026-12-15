@@ -4020,3 +4020,14 @@
 {"id": "W7250295424", "object": "켄터키의 수자원 인프라 인력", "problem": "운영자 채용 및 유지 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7211309773", "object": "남부 아프리카 사바나의 방목 잔디", "problem": "방목 잔디의 분포 및 구조 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7245833805", "object": "kvaliteta podzemne vode", "problem": "sačuvati kvalitetu podzemne vode", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251572649", "object": "양조 공정의 성과 및 위험 지표", "problem": "지표 정의의 일관성 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251597219", "object": "사헬 지역의 목축 단위에서의 수목 재생과 이동 목축의 조화", "problem": "목축 자원의 공유 사용과 수목 재생의 조화 방법 찾기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251693712", "object": "사헬 지역의 목축 단위에서의 수목 재생과 이동 목축 간의 균형", "problem": "목축 자원의 공유 사용과 수목 재생의 조화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251751210", "object": "사헬 지역의 목축 단위에서의 수목 재생과 이동 목축 간의 균형", "problem": "목축 자원의 공유 사용과 수목 재생의 조화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251773634", "object": "조지아의 천연가스 배급 요금", "problem": "비용 반영 요금 결정에서의 규제 감사 역할 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251787306", "object": "사헬 지역의 목축 단위에서의 수목 재생과 이동 목축의 조화", "problem": "목축 자원의 공유 사용과 수목 재생의 조화 방법 찾기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252268371", "object": "도시 물 공급 시스템의 강건성", "problem": "협력적 물 공급 관리 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252348537", "object": "도시 유틸리티 네트워크", "problem": "효율적인 모니터링 및 관리 시스템 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251629109", "object": "디트로이트의 홍수 회복력", "problem": "홍수 회복력을 위한 도시 설계 접근법 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7214028866", "object": "남아프리카의 불법 광물 자원 채굴로 영향을 받는 지역 사회", "problem": "불법 채굴로 인한 사회경제적 및 환경적 안정성 저하", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252360078", "object": "vodohospodářské inženýrské sítě v obci Dřínov", "problem": "navrhnout efektivní vodohospodářské systémy", "relevant": true, "model": "gpt-4o-mini"}
