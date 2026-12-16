@@ -6532,3 +6532,15 @@
 {"id": "W4410746291", "object": "Gangotri Glacier", "problem": "빙하의 동역학 및 질량 손실 이해", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252190562", "object": "수자원 관리", "problem": "기후 변화에 따른 수자원 평가 방법 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7161790105", "object": "기후 변화 감지", "problem": "신뢰할 수 있는 모니터링 방법 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7225063905", "object": "남극의 거대한 표면 얼음bergs", "problem": "얼음bergs의 이동 및 상태 추적", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252389325", "object": "광저우 시의 역사적 수변 지역", "problem": "도시 공간 진화를 이해하고 재구성하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252430755", "object": "아프가니스탄 남서부의 지하수 자원", "problem": "지하수 잠재력 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252448435", "object": "Bear Creek Watershed의 증발산", "problem": "도시화에 따른 증발산 패턴 변화 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252459786", "object": "광저우 시의 역사적 수변 지역", "problem": "도시 공간 진화를 이해하고 재구성하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252464373", "object": "농업 시스템의 물 관리", "problem": "극단적인 기상 사건에 대한 대응 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252530518", "object": "Бузько-Дніпровсько-Лиманський канал", "problem": "인간 활동에 의한 지형 변화 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252474281", "object": "Темирор 강 유역의 토사 흐름", "problem": "토사 흐름의 역사 복원 및 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392661905", "object": "토양 염도 및 탄산칼슘 변동", "problem": "정확한 토양 특성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392758958", "object": "해양 생태계", "problem": "인간이 만든 플라스틱 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392759457", "object": "해양 생태계의 수질", "problem": "클로로필-a 추출 알고리즘 성능 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392760150", "object": "이탈리아 알프스의 토탄지", "problem": "정확한 분포 맵을 작성하기", "relevant": true, "model": "gpt-4o-mini"}

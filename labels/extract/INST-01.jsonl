@@ -4031,3 +4031,11 @@
 {"id": "W7251629109", "object": "디트로이트의 홍수 회복력", "problem": "홍수 회복력을 위한 도시 설계 접근법 탐색", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7214028866", "object": "남아프리카의 불법 광물 자원 채굴로 영향을 받는 지역 사회", "problem": "불법 채굴로 인한 사회경제적 및 환경적 안정성 저하", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252360078", "object": "vodohospodářské inženýrské sítě v obci Dřínov", "problem": "navrhnout efektivní vodohospodářské systémy", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252472098", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7252486544", "object": "이스탄불의 도시 물 자원", "problem": "이상 패턴 탐지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7111939156", "object": "도시 배수 인프라의 지속 가능성", "problem": "복합 하수도 유출 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252459794", "object": "인도네시아의 지방 정부 소속 수도 공기업", "problem": "비수익수 관리의 복잡성 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252429241", "object": "부에노스아이레스의 물 공급 접근성", "problem": "물 공급 접근성 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247688529", "object": "지하 유틸리티 파이프라인", "problem": "물리적 충격으로 인한 손상 감지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250071892", "object": "물 자원과 생물 다양성", "problem": "기후 변화와 과도한 개발로 인한 위협 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4413821510", "object": "도시 물 시스템", "problem": "디지털화로 인한 복잡한 데이터 통합 및 모델 정확성 확보", "relevant": true, "model": "gpt-4o-mini"}

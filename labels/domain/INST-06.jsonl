@@ -6474,3 +6474,15 @@
 {"id": "W4410746291", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Gangotri Glacier", "problem": "빙하의 동역학 및 질량 손실 이해"}
 {"id": "W7252190562", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리", "problem": "기후 변화에 따른 수자원 평가 방법 개선"}
 {"id": "W7161790105", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "기후 변화 감지", "problem": "신뢰할 수 있는 모니터링 방법 개발"}
+{"id": "W7225063905", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "남극의 거대한 표면 얼음bergs", "problem": "얼음bergs의 이동 및 상태 추적"}
+{"id": "W7252389325", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "광저우 시의 역사적 수변 지역", "problem": "도시 공간 진화를 이해하고 재구성하기"}
+{"id": "W7252430755", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아프가니스탄 남서부의 지하수 자원", "problem": "지하수 잠재력 평가"}
+{"id": "W7252448435", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bear Creek Watershed의 증발산", "problem": "도시화에 따른 증발산 패턴 변화 이해"}
+{"id": "W7252459786", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "광저우 시의 역사적 수변 지역", "problem": "도시 공간 진화를 이해하고 재구성하기"}
+{"id": "W7252464373", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업 시스템의 물 관리", "problem": "극단적인 기상 사건에 대한 대응 개선"}
+{"id": "W7252530518", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Бузько-Дніпровсько-Лиманський канал", "problem": "인간 활동에 의한 지형 변화 이해"}
+{"id": "W7252474281", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Темирор 강 유역의 토사 흐름", "problem": "토사 흐름의 역사 복원 및 위험 평가"}
+{"id": "W4392661905", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토양 염도 및 탄산칼슘 변동", "problem": "정확한 토양 특성 평가"}
+{"id": "W4392758958", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 생태계", "problem": "인간이 만든 플라스틱 오염 문제 해결"}
+{"id": "W4392759457", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 생태계의 수질", "problem": "클로로필-a 추출 알고리즘 성능 비교"}
+{"id": "W4392760150", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "이탈리아 알프스의 토탄지", "problem": "정확한 분포 맵을 작성하기"}

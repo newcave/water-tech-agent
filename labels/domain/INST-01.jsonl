@@ -3886,3 +3886,10 @@
 {"id": "W7251629109", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "디트로이트의 홍수 회복력", "problem": "홍수 회복력을 위한 도시 설계 접근법 탐색"}
 {"id": "W7214028866", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "남아프리카의 불법 광물 자원 채굴로 영향을 받는 지역 사회", "problem": "불법 채굴로 인한 사회경제적 및 환경적 안정성 저하"}
 {"id": "W7252360078", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "vodohospodářské inženýrské sítě v obci Dřínov", "problem": "navrhnout efektivní vodohospodářské systémy"}
+{"id": "W7252486544", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "이스탄불의 도시 물 자원", "problem": "이상 패턴 탐지"}
+{"id": "W7111939156", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 배수 인프라의 지속 가능성", "problem": "복합 하수도 유출 감소"}
+{"id": "W7252459794", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "인도네시아의 지방 정부 소속 수도 공기업", "problem": "비수익수 관리의 복잡성 해결"}
+{"id": "W7252429241", "domain_primary": "W5", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "부에노스아이레스의 물 공급 접근성", "problem": "물 공급 접근성 부족 해결"}
+{"id": "W7247688529", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하 유틸리티 파이프라인", "problem": "물리적 충격으로 인한 손상 감지"}
+{"id": "W7250071892", "domain_primary": "W3", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 자원과 생물 다양성", "problem": "기후 변화와 과도한 개발로 인한 위협 해결"}
+{"id": "W4413821510", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 물 시스템", "problem": "디지털화로 인한 복잡한 데이터 통합 및 모델 정확성 확보"}

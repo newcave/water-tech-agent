@@ -3746,3 +3746,8 @@
 {"id": "W7251945866", "object": "수력 발전의 신뢰성 및 안정성", "problem": "수력 발전 모델링의 격차 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250201730", "object": "수력-풍력-태양광 복합 시스템", "problem": "재생 가능 에너지 흡수 능력 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250722502", "object": "필리핀 농촌 지역의 전력 공급", "problem": "저렴한 전력 접근성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252396315", "object": "도시 인프라의 에너지 회복력", "problem": "전시 위험 하의 에너지 공급 취약점 분석 및 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252405871", "object": "라인 강과 다뉴브 강의 저수량", "problem": "저수량 감소 원인 분석 및 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252427189", "object": "버려진 광산의 수력 저장 발전", "problem": "적합성 평가 기준 개발 및 협력적 거버넌스 경로 제시", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252444603", "object": "영국의 전력 시스템", "problem": "전력 공급의 안정성과 시스템 균형 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252481819", "object": "인도 재생 가능 에너지 기술", "problem": "재생 가능 에너지 선택을 위한 의사결정 프레임워크 개발", "relevant": true, "model": "gpt-4o-mini"}
