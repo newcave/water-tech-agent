@@ -7270,3 +7270,17 @@
 {"id": "W7250258391", "object": "아테네의 음용수 처리 단위", "problem": "물의 품질 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7249371655", "object": "노인 인구의 탈수 상태", "problem": "탈수 진단 및 예방 방법 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7251532804", "object": "음용수의 납 부식 통제", "problem": "기후 변화에 따른 수질 변화에 대한 적응", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252405996", "object": "Mbandaka의 가정용 물, 위생 및 위생 상태", "problem": "도시 내 불평등 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252396187", "object": "콜레라 전염병", "problem": "전염병 확산을 이해하고 통제하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252436625", "object": "소아 급성 바이러스 간염 A 및 E", "problem": "질병의 중증도 및 회복과 관련된 요인 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252436758", "object": "Vinnytsia 지역의 수자원", "problem": "수질 오염이 건강 지표에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252439267", "object": "Neemuch 지역의 지하수", "problem": "플루오르 제거를 위한 목표 정의", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252442908", "object": "브로일러 치킨의 성장 성능", "problem": "식물성 첨가제로 성장 성능 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252448448", "object": "자살 예방", "problem": "리튬 섭취의 역할 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252466962", "object": "수용액에서 납 이온", "problem": "납 이온 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252469944", "object": "지하수의 철 농도", "problem": "철의 생물흡착 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252056431", "object": "직물 염료 오염", "problem": "효율적이고 친환경적인 정화 전략 필요", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250709435", "object": "골격근의 대사체", "problem": "AGE가 골격근 위축에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252445725", "object": "Stony Clove 유역의 탁도 예측", "problem": "탁도 예측을 위한 RNN 선택 및 하이퍼파라미터 조정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252498743", "object": "Oberon Reservoir의 수질", "problem": "온도층화로 인한 수질 저하 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248869265", "object": "음용수에서의 트리플루오로아세테이트(TFA) 제거", "problem": "TFA의 효과적인 제거 방법 찾기", "relevant": true, "model": "gpt-4o-mini"}

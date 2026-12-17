@@ -1364,3 +1364,5 @@
 {"id": "W7225303845", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "공간 보간 및 지리정보 시스템(GIS)에서의 예측 정확도", "problem": "예측 정확도와 불확실성 평가 개선"}
 {"id": "W7225723780", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "나이로비 시의 도로", "problem": "홍수 취약성 평가 개선"}
 {"id": "W7225858865", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산악 지역의 하천 범람원에서의 지하수", "problem": "비버에 의해 유도된 범람에 대한 지하수 반응의 불확실성 해결"}
+{"id": "W7252392663", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "호수의 표면적", "problem": "예측 가능성을 이해하려는 문제"}
+{"id": "W7252481915", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "남아시아의 농업 시스템", "problem": "기후 위험에 대한 적절한 대응 방안 마련"}
