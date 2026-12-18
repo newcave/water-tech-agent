@@ -3751,3 +3751,11 @@
 {"id": "W7252427189", "object": "버려진 광산의 수력 저장 발전", "problem": "적합성 평가 기준 개발 및 협력적 거버넌스 경로 제시", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252444603", "object": "영국의 전력 시스템", "problem": "전력 공급의 안정성과 시스템 균형 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252481819", "object": "인도 재생 가능 에너지 기술", "problem": "재생 가능 에너지 선택을 위한 의사결정 프레임워크 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252584067", "object": "스페인의 태양광 발전", "problem": "일식으로 인한 발전 손실 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252618704", "object": "수력 발전 유닛의 주파수 안정성", "problem": "주파수 안정성 조절 성능 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252619879", "object": "브라질의 전력망", "problem": "가뭄에 대한 전력 공급 안정성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252565430", "object": "원격 에너지 고립 지역의 공유 수위 다중 사이트 소형 수력 발전소", "problem": "지속 가능한 운영 보장", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252580904", "object": "Columbia River Basin의 저수지 운영 정책", "problem": "정책의 강건성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252637732", "object": "지속 가능한 미래를 위한 시스템", "problem": "환경 문제 해결을 위한 학제 간 사고 촉진", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252646874", "object": "ENGIE Brasil Energia S.A. 주식의 내재 가치", "problem": "내재 가치 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252405772", "object": "남아프리카 공화국의 바이오연료 생산 및 소비", "problem": "바이오연료 생산에 영향을 미치는 지리적 요인 분석", "relevant": true, "model": "gpt-4o-mini"}

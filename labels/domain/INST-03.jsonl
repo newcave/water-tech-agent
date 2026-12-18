@@ -7164,3 +7164,23 @@
 {"id": "W7252445725", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Stony Clove 유역의 탁도 예측", "problem": "탁도 예측을 위한 RNN 선택 및 하이퍼파라미터 조정"}
 {"id": "W7252498743", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Oberon Reservoir의 수질", "problem": "온도층화로 인한 수질 저하 해결"}
 {"id": "W7248869265", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수에서의 트리플루오로아세테이트(TFA) 제거", "problem": "TFA의 효과적인 제거 방법 찾기"}
+{"id": "W7252565416", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "محطات تصفية مياه الشرب في مدينة الديوانية", "problem": "تقييم كفاءة المياه المعالجة ومطابقتها للمحددات القياسية"}
+{"id": "W7237352648", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Taenia solium 예방 관행", "problem": "장기적인 유지 관리 문제"}
+{"id": "W7252538539", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "로드사이드 스프링의 수질", "problem": "수질에 영향을 미치는 요인 평가"}
+{"id": "W7252559417", "domain_primary": "W4", "domain_secondary": ["W3"], "confidence": 0.8, "domain_ver": "v0.1", "object": "병원 수돗물 배관 시스템의 비결핵성 마이코박테리아", "problem": "잔여 소독제의 효과 평가"}
+{"id": "W7252566375", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유해 조류 발생", "problem": "조류 성장 억제"}
+{"id": "W7252571401", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS(퍼플루오로알킬물질)", "problem": "PFAS의 효과적인 분리 및 관리 방법 개선"}
+{"id": "W7252574172", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "캄보디아 크라티에 주의 강물과 병입수의 수질", "problem": "수질 비교 및 개선"}
+{"id": "W7252576678", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Lake Radoniqi water", "problem": "악취와 맛 제거"}
+{"id": "W7252595362", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "파키스탄의 병입 음료수 품질", "problem": "품질 모니터링 결과 분석"}
+{"id": "W7252601342", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상수도 품질", "problem": "미생물 안전성 개선"}
+{"id": "W7252607213", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "신생아 쥐의 도파민 시스템", "problem": "납 노출로 인한 신경 발달 장애 이해"}
+{"id": "W7252622947", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 방글라데시의 음용수 안전성", "problem": "가축 사육으로 인한 대변 오염 문제 해결"}
+{"id": "W7252628545", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Drosophila melanogaster의 대사 및 단백질 구조", "problem": "대사 및 단백질 구조의 변화 이해하기"}
+{"id": "W7252400515", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "인플루엔자 감염 후의 항바이러스 방어", "problem": "항생제 치료가 결과를 악화시킬 수 있음"}
+{"id": "W7252540696", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대사 기능 장애와 관련된 지방간 질환(MASLD)", "problem": "상태 개선 및 이해"}
+{"id": "W7252541055", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "GLP-1 시스템의 갈증 조절 메커니즘", "problem": "갈증 관련 회로의 이해"}
+{"id": "W7252550777", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사우디아라비아의 공기 오염과 WASH 서비스 성과", "problem": "공기 오염으로 인한 사망률 감소"}
+{"id": "W7252665205", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수의 불소 농도", "problem": "불소 농도 감소"}
+{"id": "W7220812905", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Data Ganj Bakhsh Town의 지하수", "problem": "중금속 오염 문제 해결"}
+{"id": "W7251533239", "domain_primary": "W6", "domain_secondary": ["W3"], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 및 폐수 처리 시설의 미세플라스틱 오염", "problem": "미세플라스틱 제거 효율성 조사"}

@@ -2120,3 +2120,4 @@
 {"id": "W7251479022", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산악 생태계의 수원 관리", "problem": "기후 변화로 인한 수원 수량 감소 문제 해결"}
 {"id": "W7252190562", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리", "problem": "기후 변화에 따른 수자원 평가 방법 개선"}
 {"id": "W7251025310", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "담수 자원", "problem": "기후 변화에 따른 담수 가용성 변화 이해"}
+{"id": "W7252545488", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지의 수문 주기", "problem": "연간 습지 수문 주기 예측"}

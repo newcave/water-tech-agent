@@ -6486,3 +6486,14 @@
 {"id": "W4392758958", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 생태계", "problem": "인간이 만든 플라스틱 오염 문제 해결"}
 {"id": "W4392759457", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 생태계의 수질", "problem": "클로로필-a 추출 알고리즘 성능 비교"}
 {"id": "W4392760150", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "이탈리아 알프스의 토탄지", "problem": "정확한 분포 맵을 작성하기"}
+{"id": "W7252560776", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수생 생태계의 건강과 생산성", "problem": "수생 생태계의 영양 상태 평가"}
+{"id": "W7252597576", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수생 생태계", "problem": "지식 개선"}
+{"id": "W7252617356", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "연안 얕은 생태계", "problem": "모니터링 및 관리 개선"}
+{"id": "W7252545488", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지의 수문학적 주기", "problem": "연간 습지 수문학적 주기 예측"}
+{"id": "W7252552673", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "광학적으로 복잡한 해안 및 내수 유형", "problem": "클로로필-a 및 시안 박테리아 색소의 회수"}
+{"id": "W7252579772", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유해 조류 발생(HAB)", "problem": "위험한 조류 발생 모니터링 개선"}
+{"id": "W7252585177", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "호주 내 숲 식재 환경의 생태계 수자원 사용", "problem": "누적 증발산 추정 및 수자원 사용 핫스팟 맵핑"}
+{"id": "W7252602619", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강의 상태", "problem": "인간 활동에 의한 영향 평가 개선"}
+{"id": "W7252612665", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지의 침수 범위", "problem": "습지 침수 맵핑 개선"}
+{"id": "W7252619490", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "관개 명령 지역의 실제 증발산", "problem": "정확한 증발산 추정"}
+{"id": "W7252619554", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "채널 형태", "problem": "전통적인 측량 방법의 한계 극복"}

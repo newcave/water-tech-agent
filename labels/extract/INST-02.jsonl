@@ -2222,3 +2222,5 @@
 {"id": "W7251479022", "object": "산악 생태계의 수원 관리", "problem": "기후 변화로 인한 수원 수량 감소 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252190562", "object": "수자원 관리", "problem": "기후 변화에 따른 수자원 평가 방법 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7251025310", "object": "담수 자원", "problem": "기후 변화에 따른 담수 가용성 변화 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252545488", "object": "습지의 수문 주기", "problem": "연간 습지 수문 주기 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252606690", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

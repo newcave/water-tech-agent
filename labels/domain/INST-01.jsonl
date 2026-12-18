@@ -3893,3 +3893,7 @@
 {"id": "W7247688529", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하 유틸리티 파이프라인", "problem": "물리적 충격으로 인한 손상 감지"}
 {"id": "W7250071892", "domain_primary": "W3", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 자원과 생물 다양성", "problem": "기후 변화와 과도한 개발로 인한 위협 해결"}
 {"id": "W4413821510", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "도시 물 시스템", "problem": "디지털화로 인한 복잡한 데이터 통합 및 모델 정확성 확보"}
+{"id": "W7252545488", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지의 수문 주기", "problem": "연간 습지 수문 주기 예측"}
+{"id": "W7252629803", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "리비아의 석유 필드 및 항구의 주거 서비스 및 유틸리티 시스템", "problem": "주거 서비스 시스템의 재설계"}
+{"id": "W7252649219", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "호텔 건물의 에너지 효율성", "problem": "에너지 성능 개선"}
+{"id": "W7251535834", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "닭의 건강과 생산성", "problem": "식이 전략의 효과 평가"}

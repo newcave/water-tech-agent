@@ -1407,3 +1407,4 @@
 {"id": "W7225858865", "object": "산악 지역의 하천 범람원에서의 지하수", "problem": "비버에 의해 유도된 범람에 대한 지하수 반응의 불확실성 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252392663", "object": "호수의 표면적", "problem": "예측 가능성을 이해하려는 문제", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252481915", "object": "남아시아의 농업 시스템", "problem": "기후 위험에 대한 적절한 대응 방안 마련", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252628706", "object": "미래 산사태 취약성", "problem": "기후 변화에 따른 산사태 취약성 평가", "relevant": true, "model": "gpt-4o-mini"}
