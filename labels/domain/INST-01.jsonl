@@ -3897,3 +3897,10 @@
 {"id": "W7252629803", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "리비아의 석유 필드 및 항구의 주거 서비스 및 유틸리티 시스템", "problem": "주거 서비스 시스템의 재설계"}
 {"id": "W7252649219", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "호텔 건물의 에너지 효율성", "problem": "에너지 성능 개선"}
 {"id": "W7251535834", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "닭의 건강과 생산성", "problem": "식이 전략의 효과 평가"}
+{"id": "W7252709106", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 인프라 프로젝트", "problem": "효과적인 프로젝트 전달 방법 개선"}
+{"id": "W7252712419", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "이탈리아의 도시 공공 서비스 데이터 통합", "problem": "데이터 단절 문제 해결"}
+{"id": "W7252728154", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수도 분배 시스템", "problem": "고장 예측 모델 개선"}
+{"id": "W7252624725", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐수 처리 시스템", "problem": "자원 회수의 경제적 효용 평가"}
+{"id": "W7252801663", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Red Shiner 개체군", "problem": "YY Red Shiner 생산을 위한 성별 식별 마커와 여성화 처리의 유용성 테스트"}
+{"id": "W4291513530", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "핵 발전 기술 및 공학", "problem": "핵 발전의 안전성과 효율성을 개선하기 위한 도전 과제 해결"}
+{"id": "W4214834506", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 에너지 인터넷(AEI)", "problem": "농업과 에너지 시스템 간의 협력 부족 해결"}

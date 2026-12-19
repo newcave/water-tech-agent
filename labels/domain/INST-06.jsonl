@@ -6497,3 +6497,20 @@
 {"id": "W7252612665", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지의 침수 범위", "problem": "습지 침수 맵핑 개선"}
 {"id": "W7252619490", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "관개 명령 지역의 실제 증발산", "problem": "정확한 증발산 추정"}
 {"id": "W7252619554", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "채널 형태", "problem": "전통적인 측량 방법의 한계 극복"}
+{"id": "W7252666479", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "초원 지역의 식물 수분 함량 및 표면 토양 수분", "problem": "수분 관련 매개변수 추정 개선"}
+{"id": "W7252674863", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라마푸트라 강 유역의 담수 습지 어류 다양성", "problem": "인간 압력이 어류 군집에 미치는 영향 이해하기"}
+{"id": "W7252681707", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북극 해양의 투명도와 색상", "problem": "투명도와 색상 간의 관계를 이해하려는"}
+{"id": "W7252687870", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고해상도 다중 스펙트럼 반사율 제품", "problem": "고해상도 반사율 생성"}
+{"id": "W7252692021", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "생태계의 수분 사용 및 가뭄 스트레스 진단", "problem": "ET 제품의 정확도 향상"}
+{"id": "W7252704961", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Malanu 보호구역의 토지 피복 변화", "problem": "토지 피복 변화의 체계적 모니터링 필요"}
+{"id": "W7252706652", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "관개 농업에서의 질소 관리", "problem": "질소 손실 감소를 입증하기"}
+{"id": "W7252708373", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식물플랑크톤 색소 농도", "problem": "위성 관측을 통한 색소 농도 추출"}
+{"id": "W7252709479", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유리리아 라군의 침입성 수생 식물", "problem": "예측 가능한 수확 최적화"}
+{"id": "W7252714189", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강 유역 수질", "problem": "실시간 모니터링 개선"}
+{"id": "W7252717739", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Arkavati 강과 Shimsha 강의 저수지 유역", "problem": "저수지 유역의 형태 분석을 통한 토지 및 수자원 관리 개선"}
+{"id": "W7252731587", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 생태계와 수질", "problem": "유해 조류 발생 탐지 및 모니터링"}
+{"id": "W7252745321", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "타밀 나두의 토지 이용 및 토지 피복 변화", "problem": "역사적 LULC 패턴을 매핑하고 미래 전환 추정"}
+{"id": "W7252703453", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산성 광산 배수(AMD)", "problem": "AMD 모니터링을 위한 효과적인 방법 개발"}
+{"id": "W7252730065", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 및 수산 식품 시스템", "problem": "식량 안보를 위한 지속 가능한 농업 변혁"}
+{"id": "W7252790010", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "호수 보숨트위의 수질", "problem": "위성 이미지를 통한 수질 맵 생성"}
+{"id": "W7252690602", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "환경 관리 시스템", "problem": "디지털 기술 도입의 필요성 이해"}

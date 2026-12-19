@@ -1233,3 +1233,5 @@
 {"id": "W7171477445", "object": "아치 댐의 방사형 변형", "problem": "정확한 변형 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7171482900", "object": "토사댐의 침투 안전 모니터링", "problem": "침투 예측 정확도 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252393583", "object": "재해 방지 및 안전성 평가를 위한 배수 댐", "problem": "모니터링 및 안정성 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252740127", "object": "모울레이 부흐타 댐의 지반 기술 시계열 데이터", "problem": "실제 모니터링 데이터 부족 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4308590763", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

@@ -3759,3 +3759,12 @@
 {"id": "W7252637732", "object": "지속 가능한 미래를 위한 시스템", "problem": "환경 문제 해결을 위한 학제 간 사고 촉진", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252646874", "object": "ENGIE Brasil Energia S.A. 주식의 내재 가치", "problem": "내재 가치 추정", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252405772", "object": "남아프리카 공화국의 바이오연료 생산 및 소비", "problem": "바이오연료 생산에 영향을 미치는 지리적 요인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252738506", "object": "에너지 저장 기술", "problem": "전력 시스템의 유연성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252710869", "object": "콜롬비아의 수력 발전", "problem": "산유역의 산림 파괴가 전력 생산에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252722630", "object": "도시 철도 시스템의 배터리 지원 전력 통합", "problem": "재생 가능 에너지 통합 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252722887", "object": "저비용 수소 변환 발전 시스템", "problem": "수소 연료의 경제성 및 성능 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252722956", "object": "Columbia River Basin의 저수지 운영 정책", "problem": "정책 성과 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252673174", "object": "우즈베키스탄의 소규모 재생 가능 에너지 장치", "problem": "효율성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4223577735", "object": "건조 지역의 물 저장 시스템", "problem": "물 수집 및 저장 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4212811269", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7247580333", "object": "라트비아의 환경 이행 상태", "problem": "환경 이행의 도전 과제 해결", "relevant": true, "model": "gpt-4o-mini"}
