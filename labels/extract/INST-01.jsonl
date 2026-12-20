@@ -4050,3 +4050,7 @@
 {"id": "W7252801663", "object": "Red Shiner 개체군", "problem": "YY Red Shiner 생산을 위한 성별 식별 마커와 여성화 처리의 유용성 테스트", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4291513530", "object": "핵 발전 기술 및 공학", "problem": "핵 발전의 안전성과 효율성을 개선하기 위한 도전 과제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4214834506", "object": "농업 에너지 인터넷(AEI)", "problem": "농업과 에너지 시스템 간의 협력 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252862813", "object": "산업 수요 관리 및 주파수 유지", "problem": "부하 프로파일 및 주파수 데이터 생성", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252905597", "object": "개인 주택의 정원", "problem": "생태 디자인 원칙 적용하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252951829", "object": "공공 유틸리티 조직의 디지털 전환", "problem": "HRMS, ICT 채택 및 조직 성과의 연구 진화 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252849235", "object": "산업 및 공공수도 파이프라인의 유량 측정", "problem": "정확하고 지속적인 유량 측정 개선", "relevant": true, "model": "gpt-4o-mini"}

@@ -3679,3 +3679,7 @@
 {"id": "W7252673174", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우즈베키스탄의 소규모 재생 가능 에너지 장치", "problem": "효율성 개선"}
 {"id": "W4223577735", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "건조 지역의 물 저장 시스템", "problem": "물 수집 및 저장 문제 해결"}
 {"id": "W7247580333", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "라트비아의 환경 이행 상태", "problem": "환경 이행의 도전 과제 해결"}
+{"id": "W7252852717", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소규모 수력 발전 시스템의 디지털 유압 전송", "problem": "전송 출력 회전 속도 조절"}
+{"id": "W7252890997", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전소의 전력 생산 관리", "problem": "입력 데이터 불확실성 하에서 최적화 문제 해결"}
+{"id": "W7234429122", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "운영 중인 수력 발전소의 유역", "problem": "유역 강수량 데이터 제공"}
+{"id": "W7225804309", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대형 가변 속도 수력 발전기", "problem": "효율 특성 분석"}

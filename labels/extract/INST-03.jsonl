@@ -7315,3 +7315,18 @@
 {"id": "W7252749885", "object": "젖소 새끼의 아연(Zn) 및 구리(Cu) 상태", "problem": "아연 및 구리 보충의 효과 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4309713982", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4220900049", "object": "수생 미생물의 기능적 다양성", "problem": "수질 개선 및 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252740911", "object": "Yisir 강의 수질", "problem": "산업 오염으로 인한 수질 저하", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252860235", "object": "지오스민(GSM)과 2-메틸이소보르네올(2-MIB)", "problem": "산화 경로와 변환 생성물 독성 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252897222", "object": "Narmada River basin의 수질", "problem": "중금속 오염과 건강 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252899834", "object": "신선한 농산물", "problem": "부패를 방지하고 저장 기간을 연장하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252919006", "object": "크라티 주의 수돗물 및 다양한 수원", "problem": "수원별 수질 기준 충족 여부 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252924891", "object": "농촌 탄자니아의 가정용 식수 처리", "problem": "경제적 자원과 물 접근성의 관계 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252925566", "object": "Bondo Sub-County의 가정용 수돗물 접근성 및 위생 관행", "problem": "수질 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252928952", "object": "음용수 처리에서의 응집제", "problem": "응집 효율 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252953209", "object": "음용수 시스템의 미세플라스틱", "problem": "미세플라스틱 제거 효율 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252913633", "object": "Lviv 지역의 중앙 집중식 수돗물 공급 시스템", "problem": "고품질 식수 제공 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252948031", "object": "중부 드니에스터 강의 생태계", "problem": "유기 오염의 장기적 동향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252483699", "object": "야생 동물 관광 운영의 지속 가능한 물 관리", "problem": "지속 가능한 물 관리 관행 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252947219", "object": "지하수 자원", "problem": "오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240219210", "object": "가정용 식수", "problem": "미생물 감소 일관성 확보", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252954120", "object": "헝가리의 탄산수 품질", "problem": "미생물 및 원소 조성 특성 평가", "relevant": true, "model": "gpt-4o-mini"}

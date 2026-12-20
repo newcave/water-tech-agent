@@ -1220,3 +1220,6 @@
 {"id": "W7171482900", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "토사댐의 침투 안전 모니터링", "problem": "침투 예측 정확도 개선"}
 {"id": "W7252393583", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "재해 방지 및 안전성 평가를 위한 배수 댐", "problem": "모니터링 및 안정성 예측"}
 {"id": "W7252740127", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "모울레이 부흐타 댐의 지반 기술 시계열 데이터", "problem": "실제 모니터링 데이터 부족 문제 해결"}
+{"id": "W7252924701", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐의 피에조메트릭 헤드", "problem": "신뢰할 수 있는 누수 모니터링 개선"}
+{"id": "W7252486332", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "광산 안전 및 지속 가능성", "problem": "지질 데이터 부족으로 인한 재해 방지"}
+{"id": "W7212154802", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Ophthalmia Dam의 안전성", "problem": "홍수 경고 및 위험 관리 개선"}

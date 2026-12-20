@@ -3768,3 +3768,9 @@
 {"id": "W4223577735", "object": "건조 지역의 물 저장 시스템", "problem": "물 수집 및 저장 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4212811269", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7247580333", "object": "라트비아의 환경 이행 상태", "problem": "환경 이행의 도전 과제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252852717", "object": "소규모 수력 발전 시스템의 디지털 유압 전송", "problem": "전송 출력 회전 속도 조절", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252917926", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7252890997", "object": "수력 발전소의 전력 생산 관리", "problem": "입력 데이터 불확실성 하에서 최적화 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7234429122", "object": "운영 중인 수력 발전소의 유역", "problem": "유역 강수량 데이터 제공", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7225804309", "object": "대형 가변 속도 수력 발전기", "problem": "효율 특성 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7143986658", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

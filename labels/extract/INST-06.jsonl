@@ -6572,3 +6572,13 @@
 {"id": "W7252730065", "object": "농업 및 수산 식품 시스템", "problem": "식량 안보를 위한 지속 가능한 농업 변혁", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252790010", "object": "호수 보숨트위의 수질", "problem": "위성 이미지를 통한 수질 맵 생성", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252690602", "object": "환경 관리 시스템", "problem": "디지털 기술 도입의 필요성 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252931078", "object": "토양 수분 지수", "problem": "미래 토양 수분 지수 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252829736", "object": "내륙 수역", "problem": "위성 반사율의 정확한 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252909846", "object": "해양의 엽록소-a 수직 구조", "problem": "해양의 엽록소-a 프로파일 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252943269", "object": "버지니아의 데이터 센터 시설", "problem": "효과적인 지역 계획 및 영향 분석을 위한 데이터 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252834959", "object": "Raipur, Chhattisgarh의 토지 이용 및 토지 피복 정보", "problem": "정확한 LULC 분류 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252562194", "object": "환경 모니터링 및 기후 변화 완화", "problem": "AI와 원격 감지를 활용한 환경 감지 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7240210383", "object": "미국 중서부 지역의 수면 수역 데이터베이스", "problem": "위성 관측을 통한 수면 수역 범위 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239772669", "object": "해양 색상 원격 감지에서의 구름 마스킹", "problem": "정확한 구름 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252478051", "object": "칼미키아의 담수호", "problem": "호수의 장기적인 면적 변화 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252952930", "object": "Aralkum 사막의 표면 퇴적물", "problem": "원격 감지 데이터를 사용하여 입자 크기 특성 식별", "relevant": true, "model": "gpt-4o-mini"}
