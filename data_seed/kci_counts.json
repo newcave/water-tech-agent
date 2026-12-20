@@ -1,7 +1,7 @@
 {
  "source": "KCI(한국학술지인용색인) 데이터 활용",
  "note": "연도별 건수 집계만 저장 (원천 데이터 미저장)",
- "updated": 1797239419,
+ "updated": 1797810646,
  "journals": {
   "J11": {
    "name": "한국수자원학회논문집",
@@ -83,5 +83,9 @@
     "대한토목학회논문집(정기학술대회논문집)": 64
    }
   }
- }
+ },
+ "errors": [
+  "J11: HTTPSConnectionPool(host='open.kci.go.kr', port=443): Max retries exceeded with url: /po/openapi/openApiSearch.kci?apiCode=articleSearch&key=01358003&journal=%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%91&dateFrom=200401&dateTo=200412&displayCount=100&page=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
+  "J12: HTTPSConnectionPool(host='open.kci.go.kr', port=443): Max retries exceeded with url: /po/openapi/openApiSearch.kci?apiCode=articleSearch&key=01358003&journal=%EB%8C%80%ED%95%9C%ED%86%A0%EB%AA%A9%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%91&dateFrom=200001&dateTo=200012&displayCount=100&page=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
+ ]
 }
