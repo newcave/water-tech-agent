@@ -3908,3 +3908,6 @@
 {"id": "W7252905597", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "개인 주택의 정원", "problem": "생태 디자인 원칙 적용하기"}
 {"id": "W7252951829", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "공공 유틸리티 조직의 디지털 전환", "problem": "HRMS, ICT 채택 및 조직 성과의 연구 진화 이해하기"}
 {"id": "W7252849235", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산업 및 공공수도 파이프라인의 유량 측정", "problem": "정확하고 지속적인 유량 측정 개선"}
+{"id": "W7253071890", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농촌 모스크의 자산 관리", "problem": "물 사용 및 전력 소비 감소"}
+{"id": "W7253045455", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "직원 생산성", "problem": "직무 만족도와 직무 스트레스의 관계 개선"}
+{"id": "W7252590327", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "청정수 서비스의 조직적 커뮤니케이션 프로세스", "problem": "정보의 모호성을 관리하는 방법"}

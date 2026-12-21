@@ -1238,3 +1238,6 @@
 {"id": "W7252924701", "object": "댐의 피에조메트릭 헤드", "problem": "신뢰할 수 있는 누수 모니터링 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252486332", "object": "광산 안전 및 지속 가능성", "problem": "지질 데이터 부족으로 인한 재해 방지", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7212154802", "object": "Ophthalmia Dam의 안전성", "problem": "홍수 경고 및 위험 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252887804", "object": "Wistar 쥐의 출산 안전성 및 생식 독성 프로필", "problem": "출산 안전성 및 생식 독성 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252897918", "object": "산사태 댐", "problem": "구조적 안전성 평가의 불확실성 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7247697824", "object": "폐광댐의 안전성", "problem": "댐 실패 위험을 정확히 평가하기", "relevant": true, "model": "gpt-4o-mini"}

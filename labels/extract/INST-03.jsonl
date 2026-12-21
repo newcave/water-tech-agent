@@ -7330,3 +7330,10 @@
 {"id": "W7252947219", "object": "지하수 자원", "problem": "오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7240219210", "object": "가정용 식수", "problem": "미생물 감소 일관성 확보", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252954120", "object": "헝가리의 탄산수 품질", "problem": "미생물 및 원소 조성 특성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252990891", "object": "ItikPINAS 오리의 장 건강", "problem": "프로바이오틱-프리바이오틱 보충의 효과 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252995206", "object": "Basawa Community의 지하수", "problem": "물의 미생물 안전성 확보", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253012638", "object": "농약 변환 생성물", "problem": "건강 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253019341", "object": "선박에서의 담수 생산 시스템", "problem": "해수에서 담수 및 이온 회수", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253021045", "object": "우담푸르 지역의 봄물 수질", "problem": "수질 개선을 위한 전처리 과정 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250713954", "object": "방사선과의 환경 발자국", "problem": "에너지 소비 및 폐기물 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250360006", "object": "수면수, 강 및 호수 퇴적물, 음용수", "problem": "TiO2 섬유의 농도 추정 및 분포 분석", "relevant": true, "model": "gpt-4o-mini"}

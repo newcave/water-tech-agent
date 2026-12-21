@@ -3683,3 +3683,7 @@
 {"id": "W7252890997", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전소의 전력 생산 관리", "problem": "입력 데이터 불확실성 하에서 최적화 문제 해결"}
 {"id": "W7234429122", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "운영 중인 수력 발전소의 유역", "problem": "유역 강수량 데이터 제공"}
 {"id": "W7225804309", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대형 가변 속도 수력 발전기", "problem": "효율 특성 분석"}
+{"id": "W7252989914", "domain_primary": "W2", "domain_secondary": ["W3"], "confidence": 0.9, "domain_ver": "v0.1", "object": "Tarbela Reservoir의 퇴적물 및 델타 진행 상황", "problem": "퇴적물로 인한 저장 용량 감소 및 수질 악화 해결"}
+{"id": "W7115924187", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전 교육 도구", "problem": "기초 수력 발전 개념 교육"}
+{"id": "W7083312709", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "파키스탄의 미소 수력 발전(MHP) 시스템", "problem": "MHP 용량의 저조한 활용"}
+{"id": "W7253050880", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Tulungagung 수력 발전소의 운영 비용", "problem": "운영 비용 절감"}

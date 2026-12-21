@@ -6524,3 +6524,10 @@
 {"id": "W7239772669", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 색상 원격 감지에서의 구름 마스킹", "problem": "정확한 구름 식별"}
 {"id": "W7252478051", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "칼미키아의 담수호", "problem": "호수의 장기적인 면적 변화 평가"}
 {"id": "W7252952930", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Aralkum 사막의 표면 퇴적물", "problem": "원격 감지 데이터를 사용하여 입자 크기 특성 식별"}
+{"id": "W7253048847", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수원지의 수질", "problem": "수질 변화 추세 파악"}
+{"id": "W7239551247", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 관리", "problem": "수역 자동 추론"}
+{"id": "W7247749337", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Heihe River Basin", "problem": "지표 변형 모니터링 및 생태적 반응 분석"}
+{"id": "W7250397046", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "공기 중 먼지", "problem": "먼지 배출 모니터링 개선"}
+{"id": "W4416581154", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Salda Lake", "problem": "물 수위 감소 이해 및 예측"}
+{"id": "W4408436888", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "죽은 나무 지역", "problem": "정확한 탐지 및 모니터링"}
+{"id": "W4408440068", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "담수 생태계 서비스", "problem": "수질 모니터링 및 생태계 서비스 보호"}

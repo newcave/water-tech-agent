@@ -1416,3 +1416,4 @@
 {"id": "W7252689323", "object": "환경 모니터링 및 지속 가능성", "problem": "기술적 한계를 넘어 신뢰할 수 있는 솔루션 제공", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7225864906", "object": "Butler Cave의 카르스트 특징", "problem": "기계 학습 모델 훈련을 위한 데이터셋 구축", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7225879228", "object": "옐로우스톤 국립공원 내 산불 취약성", "problem": "산불 취약성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248098952", "object": "토양 수분", "problem": "지표 변형과의 관계 이해하기", "relevant": true, "model": "gpt-4o-mini"}
