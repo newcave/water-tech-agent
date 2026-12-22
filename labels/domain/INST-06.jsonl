@@ -6531,3 +6531,5 @@
 {"id": "W4416581154", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Salda Lake", "problem": "물 수위 감소 이해 및 예측"}
 {"id": "W4408436888", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "죽은 나무 지역", "problem": "정확한 탐지 및 모니터링"}
 {"id": "W4408440068", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "담수 생태계 서비스", "problem": "수질 모니터링 및 생태계 서비스 보호"}
+{"id": "W7253185436", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중국 본토의 산불 발생 예측", "problem": "정확한 산불 예측을 위한 데이터 통합"}
+{"id": "W4402674653", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Zoige grassland wetland", "problem": "생태 복원 효과 평가"}

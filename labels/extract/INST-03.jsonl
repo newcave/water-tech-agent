@@ -7337,3 +7337,9 @@
 {"id": "W7253021045", "object": "우담푸르 지역의 봄물 수질", "problem": "수질 개선을 위한 전처리 과정 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250713954", "object": "방사선과의 환경 발자국", "problem": "에너지 소비 및 폐기물 감소", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250360006", "object": "수면수, 강 및 호수 퇴적물, 음용수", "problem": "TiO2 섬유의 농도 추정 및 분포 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253314423", "object": "PFAS와 미세/나노플라스틱", "problem": "동시 존재 및 처리 관련 상호작용 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253383860", "object": "음용수에서의 다수 PFAS 제거", "problem": "PFAS 제거 성능 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253470822", "object": "코코넛 물 기반 전해질 음료", "problem": "전해질 균형 개선 및 수분 회복 지원", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253729367", "object": "PERUMDA Air Minum Amerta Dayan Gunung의 환경 관리 시스템", "problem": "ISO 14001:2015 적용 준비 상태 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7120786202", "object": "말의 건강 문제", "problem": "치아 치료 후 섭취 행동 및 혈청 매개변수 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251529787", "object": "수돗물 처리 시스템", "problem": "회복력 구축 및 NOM과 DBP 감소", "relevant": true, "model": "gpt-4o-mini"}

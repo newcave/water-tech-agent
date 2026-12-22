@@ -3911,3 +3911,8 @@
 {"id": "W7253071890", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농촌 모스크의 자산 관리", "problem": "물 사용 및 전력 소비 감소"}
 {"id": "W7253045455", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "직원 생산성", "problem": "직무 만족도와 직무 스트레스의 관계 개선"}
 {"id": "W7252590327", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "청정수 서비스의 조직적 커뮤니케이션 프로세스", "problem": "정보의 모호성을 관리하는 방법"}
+{"id": "W7253706593", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "그린 호텔 성과", "problem": "자원 사용 및 환경 영향 감소"}
+{"id": "W7253729367", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "PERUMDA Air Minum Amerta Dayan Gunung의 환경 관리 시스템", "problem": "ISO 14001:2015 적용 준비 상태 평가"}
+{"id": "W7253482278", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Tirta Jam Gadang Regional Water Utility", "problem": "고객 불만 처리의 비효율성 개선"}
+{"id": "W7247799084", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시의 물 공급 상태", "problem": "물 소비 예측 및 관리 최적화"}
+{"id": "W7247443737", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Mpoma Village의 비수익성 수자원 관리", "problem": "불법 수돗물 연결 문제 해결"}

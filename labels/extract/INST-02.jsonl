@@ -2230,3 +2230,8 @@
 {"id": "W7252874741", "object": "PFAS 오염", "problem": "모니터링 및 추적 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252689323", "object": "환경 모니터링 및 지속 가능성", "problem": "기술적 한계를 극복하고 신뢰할 수 있는 솔루션 제공", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7169589562", "object": "카라치의 강수량", "problem": "강수량 예측 및 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7083626462", "object": "라호르 지역의 지하수 자원", "problem": "모순기후 강수량이 지하수 수준에 미치는 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7251545199", "object": "폐수 인프라", "problem": "물 소비 인식 제고 및 환경 영향 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4399266558", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7248422419", "object": "Po 강 유역의 질소 및 인 수송", "problem": "질소와 인의 수송 및 변환 과정 이해 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7248287036", "object": "가뭄 예측 및 수자원 관리", "problem": "모델 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}

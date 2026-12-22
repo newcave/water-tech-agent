@@ -1376,3 +1376,4 @@
 {"id": "W7225864906", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Butler Cave의 카르스트 특징", "problem": "기계 학습 모델 훈련을 위한 데이터셋 구축"}
 {"id": "W7225879228", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "옐로우스톤 국립공원 내 산불 취약성", "problem": "산불 취약성 평가"}
 {"id": "W7248098952", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토양 수분", "problem": "지표 변형과의 관계 이해하기"}
+{"id": "W7253169773", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍수 예측", "problem": "정확하고 시기적절한 홍수 예측 개선"}

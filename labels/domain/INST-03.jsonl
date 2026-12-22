@@ -7216,3 +7216,9 @@
 {"id": "W7253021045", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우담푸르 지역의 봄물 수질", "problem": "수질 개선을 위한 전처리 과정 평가"}
 {"id": "W7250713954", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "방사선과의 환경 발자국", "problem": "에너지 소비 및 폐기물 감소"}
 {"id": "W7250360006", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "수면수, 강 및 호수 퇴적물, 음용수", "problem": "TiO2 섬유의 농도 추정 및 분포 분석"}
+{"id": "W7253314423", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "PFAS와 미세/나노플라스틱", "problem": "동시 존재 및 처리 관련 상호작용 이해"}
+{"id": "W7253383860", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수에서의 다수 PFAS 제거", "problem": "PFAS 제거 성능 개선"}
+{"id": "W7253470822", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "코코넛 물 기반 전해질 음료", "problem": "전해질 균형 개선 및 수분 회복 지원"}
+{"id": "W7253729367", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "PERUMDA Air Minum Amerta Dayan Gunung의 환경 관리 시스템", "problem": "ISO 14001:2015 적용 준비 상태 평가"}
+{"id": "W7120786202", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "말의 건강 문제", "problem": "치아 치료 후 섭취 행동 및 혈청 매개변수 개선"}
+{"id": "W7251529787", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 처리 시스템", "problem": "회복력 구축 및 NOM과 DBP 감소"}

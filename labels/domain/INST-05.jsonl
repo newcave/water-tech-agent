@@ -3687,3 +3687,4 @@
 {"id": "W7115924187", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전 교육 도구", "problem": "기초 수력 발전 개념 교육"}
 {"id": "W7083312709", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "파키스탄의 미소 수력 발전(MHP) 시스템", "problem": "MHP 용량의 저조한 활용"}
 {"id": "W7253050880", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Tulungagung 수력 발전소의 운영 비용", "problem": "운영 비용 절감"}
+{"id": "W7253799586", "domain_primary": "W3", "domain_secondary": ["W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "담수 생물 다양성", "problem": "수력 발전에 따른 수위 조절의 생태적 영향 이해"}
