@@ -6533,3 +6533,11 @@
 {"id": "W4408440068", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "담수 생태계 서비스", "problem": "수질 모니터링 및 생태계 서비스 보호"}
 {"id": "W7253185436", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중국 본토의 산불 발생 예측", "problem": "정확한 산불 예측을 위한 데이터 통합"}
 {"id": "W4402674653", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Zoige grassland wetland", "problem": "생태 복원 효과 평가"}
+{"id": "W7253810565", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "해안의 서핑 존 형태", "problem": "정확한 해안 형태 매핑"}
+{"id": "W7253844195", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "동부 카자흐스탄 지역의 레크리에이션 토지 이용", "problem": "레크리에이션 토지 이용 조건 개선 및 개발 방향 식별"}
+{"id": "W7253873440", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해안 수리역학 모델", "problem": "모델의 오류 원인 진단"}
+{"id": "W7253887221", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "네팔 Bhotekoshi–Trishuli 회랑의 지질재해 및 손실과 피해", "problem": "복합적 영향 평가"}
+{"id": "W7253854176", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수면 수역 범위", "problem": "수면 수역 추출 정확도 향상"}
+{"id": "W7253908910", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Qinzhou Bay의 수질 투명도", "problem": "수질 투명도 시공간 분포 조사"}
+{"id": "W7249999040", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "위성 유도 수심 측정", "problem": "고품질 수심 모델 생성"}
+{"id": "W7252961655", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "GNSS 신호의 반사 및 분산", "problem": "스펙클 노이즈 제거 및 신호 세분화 개선"}

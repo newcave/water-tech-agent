@@ -2235,3 +2235,4 @@
 {"id": "W4399266558", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7248422419", "object": "Po 강 유역의 질소 및 인 수송", "problem": "질소와 인의 수송 및 변환 과정 이해 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7248287036", "object": "가뭄 예측 및 수자원 관리", "problem": "모델 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253837515", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

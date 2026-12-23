@@ -3688,3 +3688,9 @@
 {"id": "W7083312709", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "파키스탄의 미소 수력 발전(MHP) 시스템", "problem": "MHP 용량의 저조한 활용"}
 {"id": "W7253050880", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Tulungagung 수력 발전소의 운영 비용", "problem": "운영 비용 절감"}
 {"id": "W7253799586", "domain_primary": "W3", "domain_secondary": ["W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "담수 생물 다양성", "problem": "수력 발전에 따른 수위 조절의 생태적 영향 이해"}
+{"id": "W7253829796", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중앙아시아의 전력 시스템", "problem": "재생 가능 전력 전환 경로 조사"}
+{"id": "W7253835371", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아프리카의 수력 발전", "problem": "지속 가능한 에너지 미래 보장"}
+{"id": "W7253919028", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "11-kV 도시 배전 네트워크의 전압", "problem": "전압 조정 문제 해결"}
+{"id": "W7253921041", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전의 탄소 완화 효율성", "problem": "탄소 완화 효율성을 향상시키기 위한 요인 분석"}
+{"id": "W7253823308", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "산업 부문의 탄소 발자국", "problem": "재생 가능 에너지 통합의 장애물 극복"}
+{"id": "W7253860090", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "기계 공학과 재생 가능 에너지 기술", "problem": "지속 가능한 산업 발전을 위한 기술 혁신"}

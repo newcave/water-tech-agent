@@ -6611,3 +6611,12 @@
 {"id": "W4402898916", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4402898934", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4402898940", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7253810565", "object": "해안의 서핑 존 형태", "problem": "정확한 해안 형태 매핑", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253844195", "object": "동부 카자흐스탄 지역의 레크리에이션 토지 이용", "problem": "레크리에이션 토지 이용 조건 개선 및 개발 방향 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253873440", "object": "해안 수리역학 모델", "problem": "모델의 오류 원인 진단", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253887221", "object": "네팔 Bhotekoshi–Trishuli 회랑의 지질재해 및 손실과 피해", "problem": "복합적 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253899978", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7253854176", "object": "수면 수역 범위", "problem": "수면 수역 추출 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253908910", "object": "Qinzhou Bay의 수질 투명도", "problem": "수질 투명도 시공간 분포 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7249999040", "object": "위성 유도 수심 측정", "problem": "고품질 수심 모델 생성", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252961655", "object": "GNSS 신호의 반사 및 분산", "problem": "스펙클 노이즈 제거 및 신호 세분화 개선", "relevant": true, "model": "gpt-4o-mini"}

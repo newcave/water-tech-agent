@@ -7222,3 +7222,13 @@
 {"id": "W7253729367", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "PERUMDA Air Minum Amerta Dayan Gunung의 환경 관리 시스템", "problem": "ISO 14001:2015 적용 준비 상태 평가"}
 {"id": "W7120786202", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "말의 건강 문제", "problem": "치아 치료 후 섭취 행동 및 혈청 매개변수 개선"}
 {"id": "W7251529787", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 처리 시스템", "problem": "회복력 구축 및 NOM과 DBP 감소"}
+{"id": "W7253840209", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Burda 산사태 이주지의 가정용 식수", "problem": "식수 처리 비율 개선"}
+{"id": "W7253849692", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐 활성탄의 오염 제거", "problem": "항생제 오염물질 제거를 위한 활성화"}
+{"id": "W7253857179", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "일본 메추리의 생산성과 혈액 생화학 지표", "problem": "비타민 보충의 효과 평가"}
+{"id": "W7253858961", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "간 기능", "problem": "수은 염화물 유도 간 독성 완화"}
+{"id": "W7253887016", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 처리 및 담수화 시스템의 생애 주기 평가", "problem": "불확실성 및 민감도 분석 관행 이해"}
+{"id": "W7253888257", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Taluka Chachro 주민의 깨끗한 식수, 위생 및 위생 시설", "problem": "WASH 조건 개선"}
+{"id": "W7253892180", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "병입 음료수의 미량 금속", "problem": "미량 금속의 발생 및 건강 위험 평가"}
+{"id": "W7253936125", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Kirkuk 지역의 수질 및 잉어 조직", "problem": "중금속 오염 수준 평가"}
+{"id": "W7253722979", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Quinta dos Lázaros Cemetery Complex", "problem": "환경 오염 문제 해결"}
+{"id": "W7253831886", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Cryptosporidium 감염", "problem": "효과적인 치료 옵션 부족 해결"}

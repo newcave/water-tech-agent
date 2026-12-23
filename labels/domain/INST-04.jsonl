@@ -1226,3 +1226,4 @@
 {"id": "W7252887804", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Wistar 쥐의 출산 안전성 및 생식 독성 프로필", "problem": "출산 안전성 및 생식 독성 이해하기"}
 {"id": "W7252897918", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산사태 댐", "problem": "구조적 안전성 평가의 불확실성 해결"}
 {"id": "W7247697824", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐광댐의 안전성", "problem": "댐 실패 위험을 정확히 평가하기"}
+{"id": "W7253524430", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 안전 관리", "problem": "포렌식 원칙을 예방 및 의사결정 과정에 통합하지 못함"}
