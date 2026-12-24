@@ -1227,3 +1227,9 @@
 {"id": "W7252897918", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산사태 댐", "problem": "구조적 안전성 평가의 불확실성 해결"}
 {"id": "W7247697824", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "폐광댐의 안전성", "problem": "댐 실패 위험을 정확히 평가하기"}
 {"id": "W7253524430", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 안전 관리", "problem": "포렌식 원칙을 예방 및 의사결정 과정에 통합하지 못함"}
+{"id": "W7253977397", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Bastoora Earth Dam의 슬로프 안정성", "problem": "슬로프 안정성을 개선하기 위한 수압 분포 분석"}
+{"id": "W7253951284", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 부지 경사면의 변형 예측 신뢰성", "problem": "정확하고 일관된 다중 지점 변형 예측을 위한 문제 해결"}
+{"id": "W7253979317", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "불모지의 생태계와 생산성", "problem": "불모지를 생산 가능한 플랫폼으로 전환하기"}
+{"id": "W7253991471", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 구조물의 내진 안전성", "problem": "내진 안전성 평가"}
+{"id": "W4310524077", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "광산 공학 지질 재해", "problem": "예측, 모니터링 및 예방 연구"}
+{"id": "W4303981445", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강과 유역의 복원 및 보존", "problem": "환경 재해에 대한 효과적인 대책 부족"}

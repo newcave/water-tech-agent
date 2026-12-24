@@ -6541,3 +6541,17 @@
 {"id": "W7253908910", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Qinzhou Bay의 수질 투명도", "problem": "수질 투명도 시공간 분포 조사"}
 {"id": "W7249999040", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "위성 유도 수심 측정", "problem": "고품질 수심 모델 생성"}
 {"id": "W7252961655", "domain_primary": "W9", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "GNSS 신호의 반사 및 분산", "problem": "스펙클 노이즈 제거 및 신호 세분화 개선"}
+{"id": "W7254012655", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Hoa Binh Lake and Suoi Hai Lake의 수질", "problem": "수질 모니터링 및 관리"}
+{"id": "W7165555529", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "중국의 호수 수질 투명도 데이터셋", "problem": "호수 수질 모니터링의 공백 해소"}
+{"id": "W7253958035", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "오아시스 생태계", "problem": "생태계 변화의 원인 분석 및 관리 대응 방안 도출"}
+{"id": "W7253963530", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "Lake Van의 수위", "problem": "기후 강제 요인만으로 최근 감소를 설명할 수 있는지 평가하기"}
+{"id": "W7253969469", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질 및 전 세계의 산불과 핫스팟", "problem": "산불 및 핫스팟 연구의 경향과 격차 이해하기"}
+{"id": "W7253995182", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍수 평야 습지", "problem": "자연 기반 홍수 관리(NFM)에서의 기능적 역할 평가"}
+{"id": "W7252950254", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "고산 아시아의 빙하와 하류 수자원", "problem": "빙하의 질량 손실과 수자원 공급 간의 관계 이해하기"}
+{"id": "W7253990939", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사라토프 지역의 기능적 구역", "problem": "기능적 구역 분류 자동화"}
+{"id": "W4312117477", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "숲과 식물의 디지털 트윈", "problem": "도시 확장과 식생 커버 간의 관계 연구"}
+{"id": "W4309534698", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대기 중 미세먼지", "problem": "대기 중 미세먼지의 순환 및 기후 상호작용 개선"}
+{"id": "W4306164068", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지구의 기후", "problem": "기후 변화에 대한 지구의 반응 이해하기"}
+{"id": "W4293199655", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 수질", "problem": "해안 수질 문제를 평가하고 개선하기"}
+{"id": "W4281622526", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해양의 물리적 및 생지구화학적 상태", "problem": "과거 변화 재구성"}
+{"id": "W4205448398", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 쓰레기 집합체", "problem": "해양 쓰레기와의 상호작용 이해하기"}

@@ -3694,3 +3694,10 @@
 {"id": "W7253921041", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전의 탄소 완화 효율성", "problem": "탄소 완화 효율성을 향상시키기 위한 요인 분석"}
 {"id": "W7253823308", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "산업 부문의 탄소 발자국", "problem": "재생 가능 에너지 통합의 장애물 극복"}
 {"id": "W7253860090", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "기계 공학과 재생 가능 에너지 기술", "problem": "지속 가능한 산업 발전을 위한 기술 혁신"}
+{"id": "W7253977513", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "태양광 발전소와 소수력 발전소의 통합 운영", "problem": "전력 생산의 안정성 및 효율성 향상"}
+{"id": "W7254005656", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소형 수력 발전소의 전기 생산 모델", "problem": "매개변수 민감도 분석 수행"}
+{"id": "W7254013743", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "하천의 권리와 생태계", "problem": "녹색 희생 구역의 invisibility 문제 해결"}
+{"id": "W4296741803", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Debris-covered glaciers (DCGs)", "problem": "DCGs의 반응 및 진화를 이해하고 관리 전략을 개발하는 것"}
+{"id": "W4283274809", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "청정 에너지 기업의 마케팅 믹스", "problem": "지속 가능한 에너지 경제 발전에 대한 기여 부족"}
+{"id": "W4225154054", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "태양광 발전 시스템의 최대 전력 점 추적 기술", "problem": "효율적인 MPPT 기술 탐색"}
+{"id": "W4211027384", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "우즈베키스탄의 전력 산업", "problem": "전력 산업의 발전 이해하기"}

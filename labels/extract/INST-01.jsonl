@@ -4068,3 +4068,18 @@
 {"id": "W7253855370", "object": "Lake Maumelle 및 Lake Winona 유역의 수질 구성 요소", "problem": "수질 상태 평가 및 관리 결정 지원", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253847120", "object": "코타모바구 시의 음용수 거버넌스", "problem": "거버넌스 최적화 전략 수립", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7250370026", "object": "탱헤르와 테투안의 월별 식수 수요 예측", "problem": "식수 수요 예측의 정확성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253960516", "object": "자카르타의 공공 수자원 관리", "problem": "서비스 실패에 대한 책임 재분배", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253977010", "object": "Goregaon Tehsil의 지하수 품질", "problem": "지하수의 화학적 조성을 평가하고 농업용수로서의 유용성을 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253983712", "object": "과달라하라 대도시 지역의 수자원 관리", "problem": "공공 정책에서 아름다움 회복하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253987536", "object": "유역 홍수 위험 관리", "problem": "부서 간 데이터 공유 및 조정 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253856960", "object": "중앙 텍사스의 하류 수질", "problem": "태양광 발전소 개발로 인한 탁도 증가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253979101", "object": "해안 도시의 복합 홍수 회복력", "problem": "복합 홍수로 인한 위험 평가 및 회복력 모델링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253982271", "object": "다세대 주택의 배관 시스템", "problem": "적절한 배관 재료 선택", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253972255", "object": "나이지리아의 호텔 산업", "problem": "자체 인프라 생산이 기업에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4312186495", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4312138108", "object": "중앙-남미 및 카리브해 지역의 재해 위험 감소 이니셔티브", "problem": "재해에 대한 취약성 증가 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4310518903", "object": "유산 화석 연료 커뮤니티", "problem": "고용 기회 및 경제적 생계 상실", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254054743", "object": "Garissa Water and Sewerage Company의 재무 성과", "problem": "내부 통제 시스템이 재무 성과에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4221049411", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4210977457", "object": "농장 동물 복지", "problem": "복지 평가 방법의 한계 극복", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4205110312", "object": "파키스탄의 XDR-티푸스 사례", "problem": "약물 내성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

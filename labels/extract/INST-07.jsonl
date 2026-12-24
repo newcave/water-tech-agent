@@ -1418,3 +1418,7 @@
 {"id": "W7225879228", "object": "옐로우스톤 국립공원 내 산불 취약성", "problem": "산불 취약성 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7248098952", "object": "토양 수분", "problem": "지표 변형과의 관계 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253169773", "object": "홍수 예측", "problem": "정확하고 시기적절한 홍수 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253994999", "object": "러시아 영구 동토대의 기상 관측 데이터", "problem": "기상 데이터의 단절과 파편화 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254023065", "object": "지속 가능한 물 관리", "problem": "지속 가능한 물 관리의 지능적 의사결정 지원 및 자원 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4312117477", "object": "숲과 식물의 디지털 트윈", "problem": "도시 확장과 식생 커버 간의 관계 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4308939293", "object": "담수 생태계", "problem": "환경 흐름 프로그램의 효과적인 구현", "relevant": true, "model": "gpt-4o-mini"}

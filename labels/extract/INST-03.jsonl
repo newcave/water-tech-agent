@@ -7353,3 +7353,14 @@
 {"id": "W7253936125", "object": "Kirkuk 지역의 수질 및 잉어 조직", "problem": "중금속 오염 수준 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253722979", "object": "Quinta dos Lázaros Cemetery Complex", "problem": "환경 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253831886", "object": "Cryptosporidium 감염", "problem": "효과적인 치료 옵션 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253954536", "object": "베트남 메콩 델타의 지하수 품질", "problem": "지하수 품질 저하 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253963878", "object": "Gomti 강의 수질", "problem": "중금속 오염 및 수질 악화 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253979317", "object": "불모지의 생물학적 활성화 및 생산성 개선", "problem": "불모지에서 유용한 생태계로 전환하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254012127", "object": "물 안전성", "problem": "물 자원 확보를 위한 기술적 도전 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253941836", "object": "가정용 수돗물 처리 기술", "problem": "안전한 음용수 접근성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253949755", "object": "가정에서의 탁한 물", "problem": "탁한 물의 품질 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253996859", "object": "물속 미세플라스틱 오염", "problem": "미세플라스틱의 발생 및 생태독성 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252584889", "object": "라호르와 라비 홍수평원의 식수 안전", "problem": "식수에서의 비소 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4286494018", "object": "뇌 건강", "problem": "(poly)phenols의 건강 효과 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4281650890", "object": "브라질의 식품 및 수자원 오염", "problem": "농약의 존재 모니터링 및 건강 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4205455740", "object": "자기면역성 제1형 당뇨병", "problem": "Garcinia kola의 항당뇨 효과 검증", "relevant": true, "model": "gpt-4o-mini"}

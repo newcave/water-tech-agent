@@ -2236,3 +2236,10 @@
 {"id": "W7248422419", "object": "Po 강 유역의 질소 및 인 수송", "problem": "질소와 인의 수송 및 변환 과정 이해 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7248287036", "object": "가뭄 예측 및 수자원 관리", "problem": "모델 정확도 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253837515", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7254000850", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7253984441", "object": "도시 환경에서의 침입 외래 식물", "problem": "도시 침입 생태학에 적합한 관리 도구 부족", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4312117477", "object": "숲과 식물의 디지털 트윈", "problem": "도시 확장과 식생 커버 간의 관계 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4310222852", "object": "토양 기능", "problem": "토양 기능의 개선 및 유지 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4308939293", "object": "담수 생태계", "problem": "환경 흐름 프로그램의 효과적인 구현을 위한 불확실성 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4308722682", "object": "수자원 교육", "problem": "교육 혁신을 통한 수자원 교육의 질 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254031951", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
