@@ -2243,3 +2243,7 @@
 {"id": "W4308939293", "object": "담수 생태계", "problem": "환경 흐름 프로그램의 효과적인 구현을 위한 불확실성 관리", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4308722682", "object": "수자원 교육", "problem": "교육 혁신을 통한 수자원 교육의 질 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254031951", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7254202721", "object": "Situ Garukgak과 Situ Cilongok", "problem": "보존 관리 전략 수립", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254215876", "object": "기후 변화", "problem": "기후 변화의 상호작용 이해 및 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254172458", "object": "Mauri 강 유역", "problem": "수자원 분쟁 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254117236", "object": "계절적 눈덮개 특성", "problem": "정확한 눈 표면 및 부피 특성 추정", "relevant": true, "model": "gpt-4o-mini"}

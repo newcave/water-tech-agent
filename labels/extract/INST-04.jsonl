@@ -1248,3 +1248,6 @@
 {"id": "W7253991471", "object": "수력 구조물의 내진 안전성", "problem": "내진 안전성 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4310524077", "object": "광산 공학 지질 재해", "problem": "예측, 모니터링 및 예방 연구", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4303981445", "object": "강과 유역의 복원 및 보존", "problem": "환경 재해에 대한 효과적인 대책 부족", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254175427", "object": "댐 저수지의 퇴적물 운반", "problem": "퇴적물 유입 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7171631999", "object": "댐의 균열 감지 시스템", "problem": "효율적인 균열 탐지 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7171671767", "object": "Karkheh Dam의 기초 및 측면 구조", "problem": "구조 안정성 및 침투 위험 완화", "relevant": true, "model": "gpt-4o-mini"}

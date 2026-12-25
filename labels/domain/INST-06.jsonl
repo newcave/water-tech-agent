@@ -6555,3 +6555,13 @@
 {"id": "W4293199655", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 수질", "problem": "해안 수질 문제를 평가하고 개선하기"}
 {"id": "W4281622526", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "해양의 물리적 및 생지구화학적 상태", "problem": "과거 변화 재구성"}
 {"id": "W4205448398", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 쓰레기 집합체", "problem": "해양 쓰레기와의 상호작용 이해하기"}
+{"id": "W7254143992", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "달 호수의 토지 피복 분류 및 계절적 동역학", "problem": "계절 및 연도 간 변동성을 해결하려는 문제"}
+{"id": "W7254165899", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 호수", "problem": "정확한 수면 추출 방법 비교"}
+{"id": "W7254178079", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Hingoli 지역의 식물 생태계", "problem": "가뭄으로 인한 식물 스트레스 이해 및 개선"}
+{"id": "W7254209738", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해양 생태계 역학", "problem": "위성 관측을 통한 생물학적 변화 증거 제공"}
+{"id": "W7254214193", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "말레이시아 동부의 홍수 위험", "problem": "신뢰할 수 있는 홍수 매핑 및 모델링 개선"}
+{"id": "W7254168461", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습지의 지상 생물량", "problem": "기후 변화에 따른 생물량 변화 평가"}
+{"id": "W7254196395", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 및 유역", "problem": "기후 변화가 수자원에 미치는 영향 평가"}
+{"id": "W7254211033", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 회복력 있는 농업 생산", "problem": "디지털 전환을 통한 기후 위험에 대한 농업 생산의 회복력 향상"}
+{"id": "W7254165082", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 변화", "problem": "기후 변화의 영향 분석 및 개선 방안 모색"}
+{"id": "W7253663128", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "쌀 농업", "problem": "정확한 관리로 쌀 생산성 향상"}

@@ -1233,3 +1233,6 @@
 {"id": "W7253991471", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 구조물의 내진 안전성", "problem": "내진 안전성 평가"}
 {"id": "W4310524077", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "광산 공학 지질 재해", "problem": "예측, 모니터링 및 예방 연구"}
 {"id": "W4303981445", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강과 유역의 복원 및 보존", "problem": "환경 재해에 대한 효과적인 대책 부족"}
+{"id": "W7254175427", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 저수지의 퇴적물 운반", "problem": "퇴적물 유입 감소"}
+{"id": "W7171631999", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐의 균열 감지 시스템", "problem": "효율적인 균열 탐지 개선"}
+{"id": "W7171671767", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Karkheh Dam의 기초 및 측면 구조", "problem": "구조 안정성 및 침투 위험 완화"}

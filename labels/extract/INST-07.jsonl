@@ -1422,3 +1422,6 @@
 {"id": "W7254023065", "object": "지속 가능한 물 관리", "problem": "지속 가능한 물 관리의 지능적 의사결정 지원 및 자원 최적화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4312117477", "object": "숲과 식물의 디지털 트윈", "problem": "도시 확장과 식생 커버 간의 관계 연구", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4308939293", "object": "담수 생태계", "problem": "환경 흐름 프로그램의 효과적인 구현", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7171814925", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7253066427", "object": "미국 중서부의 타일 배수 농업 시스템", "problem": "타일 배수가 농작물 생산과 수질 악화에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7225881359", "object": "표면 지질 및 지형 특성", "problem": "대규모 지역에 대한 고해상도 지도 생성", "relevant": true, "model": "gpt-4o-mini"}

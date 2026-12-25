@@ -7243,3 +7243,19 @@
 {"id": "W4286494018", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "뇌 건강", "problem": "(poly)phenols의 건강 효과 연구"}
 {"id": "W4281650890", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질의 식품 및 수자원 오염", "problem": "농약의 존재 모니터링 및 건강 위험 평가"}
 {"id": "W4205455740", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "자기면역성 제1형 당뇨병", "problem": "Garcinia kola의 항당뇨 효과 검증"}
+{"id": "W7254144502", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "마이애미 거주자의 체중 관리", "problem": "체중 관리에 적합한 치료법 이해하기"}
+{"id": "W7254160503", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사하라 이남 아프리카의 분산형 음용수 처리 시스템", "problem": "실제 성능 및 비용 분석"}
+{"id": "W7254163850", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "남성 생식선의 스테로이드 생성 및 단백질 발현", "problem": "식이 노출이 미치는 영향 조사"}
+{"id": "W7254171983", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "비만 관련 심부전", "problem": "약물 치료로 비만 관련 합병증 개선"}
+{"id": "W7254173964", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Egor Local Government Area의 보링수원", "problem": "음용수 안전 기준 미달 문제 해결"}
+{"id": "W7254173992", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "가정용 음용수의 생물학적 안전성", "problem": "음용수의 생물학적 영향 평가"}
+{"id": "W7254175841", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Ekosodin 강의 수질", "problem": "탁도 감소를 위한 응집제 비교"}
+{"id": "W7254186119", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "말라위의 peri-urban 지역 사회의 건강 상태", "problem": "환경적 취약성으로 인한 감염병 취약성 해결"}
+{"id": "W7254187444", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "동북 알제리의 수자원", "problem": "수질 악화 문제 해결"}
+{"id": "W7254189412", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상업용 RO 플랜트", "problem": "상업용 물의 품질 개선"}
+{"id": "W7254152723", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Cryptosporidium spp. 감염", "problem": "기후 변화가 감염에 미치는 영향 이해하기"}
+{"id": "W7252593166", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "모델 연료유에서 dibenzothiophene sulfone (DBTO)", "problem": "DBTO 제거를 위한 흡착제 성능 비교"}
+{"id": "W7254205368", "domain_primary": "W5", "domain_secondary": ["W4"], "confidence": 0.8, "domain_ver": "v0.1", "object": "음용수 공급 시스템의 생물막", "problem": "생물막의 위생적 위험 분석 및 관리 방법 개선"}
+{"id": "W7254165226", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "синдром раздраженного кишечника с запорами", "problem": "оценка клинической эффективности лечения"}
+{"id": "W7254185607", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소화 시스템", "problem": "소화 장애 개선"}
+{"id": "W7254095130", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "약물 오염물질", "problem": "제거 효율 개선"}

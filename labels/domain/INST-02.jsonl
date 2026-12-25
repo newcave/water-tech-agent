@@ -2136,3 +2136,7 @@
 {"id": "W4310222852", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "토양 기능", "problem": "토양 기능의 개선 및 유지 관리"}
 {"id": "W4308939293", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "담수 생태계", "problem": "환경 흐름 프로그램의 효과적인 구현을 위한 불확실성 관리"}
 {"id": "W4308722682", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 교육", "problem": "교육 혁신을 통한 수자원 교육의 질 향상"}
+{"id": "W7254202721", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Situ Garukgak과 Situ Cilongok", "problem": "보존 관리 전략 수립"}
+{"id": "W7254215876", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 변화", "problem": "기후 변화의 상호작용 이해 및 예측 개선"}
+{"id": "W7254172458", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Mauri 강 유역", "problem": "수자원 분쟁 해결"}
+{"id": "W7254117236", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "계절적 눈덮개 특성", "problem": "정확한 눈 표면 및 부피 특성 추정"}

@@ -3792,3 +3792,7 @@
 {"id": "W4283274809", "object": "청정 에너지 기업의 마케팅 믹스", "problem": "지속 가능한 에너지 경제 발전에 대한 기여 부족", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4225154054", "object": "태양광 발전 시스템의 최대 전력 점 추적 기술", "problem": "효율적인 MPPT 기술 탐색", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4211027384", "object": "우즈베키스탄의 전력 산업", "problem": "전력 산업의 발전 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254142856", "object": "네팔의 전력 시스템", "problem": "전력 시스템의 유연성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254151045", "object": "기후 회복력 관리", "problem": "엔지니어링 정보 해석 및 회복력 정보 관리 지원", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254160703", "object": "메인랜드 동남아시아의 수력 발전 용량", "problem": "용량 확장을 위한 벤치마크 생성", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254197343", "object": "나이지리아의 전력망 무결성", "problem": "전력망 붕괴 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

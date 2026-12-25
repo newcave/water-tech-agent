@@ -4083,3 +4083,11 @@
 {"id": "W4221049411", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4210977457", "object": "농장 동물 복지", "problem": "복지 평가 방법의 한계 극복", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4205110312", "object": "파키스탄의 XDR-티푸스 사례", "problem": "약물 내성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254158794", "object": "수자원 관리", "problem": "물 부족 및 품질 저하 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254189412", "object": "상업용 RO 플랜트", "problem": "상업용 물의 품질 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254192600", "object": "인도 도시 인프라", "problem": "지속 가능한 발전을 위한 인프라 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254196365", "object": "도시 물 공급 시스템", "problem": "물 수요 예측, 누수 탐지 및 수질 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254214669", "object": "고등 교육 기관의 지속 가능한 인프라 관리", "problem": "에너지, 물, 폐기물 비효율성 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254146309", "object": "도시 하수", "problem": "자원 회수 및 기후 회복력 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254164405", "object": "도시 물 관리", "problem": "데이터 기반 적응 결정의 결여", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254147268", "object": "음용수 자원에서의 미세플라스틱 오염", "problem": "모니터링 및 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
