@@ -1,19 +1,15 @@
 {
  "agent": "openalex_collector",
  "state": "idle",
- "summary": "OpenAlex 실측 감시 [Korea Water Resources Corporation (South Korea)] — 논문 613건(2020~) · 7개 소 키워드 트렌드 추적 · 수자원 12개 저널 코퍼스 117,009건",
+ "summary": "OpenAlex 실측 감시 [Korea Water Resources Corporation (South Korea)] — 논문 614건(2020~) · 7개 소 키워드 트렌드 추적 · 수자원 12개 저널 코퍼스 117,014건",
  "counts": {
-  "K-water 논문(실측)": 613,
-  "관련논문(최근1년)": 5661,
-  "12개 저널 코퍼스": 117009
+  "K-water 논문(실측)": 614,
+  "관련논문(최근1년)": 10736,
+  "12개 저널 코퍼스": 117014
  },
- "last_run": 1798179114,
+ "last_run": 1798206966,
  "next_run": "6시간 주기 (GitHub Actions)",
  "events": [
-  {
-   "ts": 1797598396,
-   "msg": "☁️ 정기 실측 — K-water 609건 · 관련(최근1년) 19,633건 · 저널 코퍼스 116,924건(12개)"
-  },
   {
    "ts": 1797631441,
    "msg": "☁️ 정기 실측 — K-water 609건 · 관련(최근1년) 19,633건 · 저널 코퍼스 116,924건(12개)"
@@ -89,15 +85,19 @@
   {
    "ts": 1798179114,
    "msg": "☁️ 정기 실측 — K-water 613건 · 관련(최근1년) 5,661건 · 저널 코퍼스 117,009건(12개) · 일부 오류 7"
+  },
+  {
+   "ts": 1798206966,
+   "msg": "☁️ 정기 실측 — K-water 614건 · 관련(최근1년) 10,736건 · 저널 코퍼스 117,014건(12개) · 일부 오류 7"
   }
  ],
  "last_errors": [
   "INST-01: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Awater+utility+management%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=",
   "INST-02: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Awater+resources+hydrology%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto",
-  "INST-03: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Adrinking+water+treatment%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=",
-  "INST-04: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Adam+safety+monitoring%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=new",
-  "INST-05: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Ahydropower+generation%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=new",
-  "INST-06 키워드 전체: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Awater+body+detection+satellite%2Cfrom_publication_date%3A2022-01-01%2Cto_",
-  "INST-07: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Amachine+learning+hydrology%2Cfrom_publication_date%3A2022-01-01%2Cto_publication"
+  "INST-03 키워드 전체: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Awater+distribution+network%2Cfrom_publication_date%3A2022-01-01%2Cto_publ",
+  "INST-04: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Adam+safety+monitoring%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date",
+  "INST-05: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Ahydropower+generation%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date",
+  "INST-06: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Asatellite+remote+sensing+water%2Cfrom_publication_date%3A2025-07-01&per-page=1&m",
+  "INST-07: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Amachine+learning+hydrology%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailt"
  ]
 }
