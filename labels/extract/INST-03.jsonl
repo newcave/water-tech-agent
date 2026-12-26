@@ -7380,3 +7380,16 @@
 {"id": "W7254165226", "object": "синдром раздраженного кишечника с запорами", "problem": "оценка клинической эффективности лечения", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254185607", "object": "소화 시스템", "problem": "소화 장애 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254095130", "object": "약물 오염물질", "problem": "제거 효율 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254278056", "object": "빗물 수확 및 지하수 재충전 시스템", "problem": "수집된 빗물의 오염물질 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254340953", "object": "비상 음용수 공급", "problem": "홍수 후 음용수 처리 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254262502", "object": "구강 청결과 신선한 호흡", "problem": "불쾌한 입 냄새 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254300645", "object": "모로코의 지하수", "problem": "칼슘 스케일링 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254363512", "object": "알츠하이머병의 뇌 단백질 패턴", "problem": "루비듐이 포함된 다이온 음료수에 대한 반응 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254250246", "object": "5세 이하 아동의 설사 감염", "problem": "설사 발생 원인 이해 및 예방", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254259194", "object": "음용수 관련 시스템에서의 PFAS", "problem": "모델의 신뢰성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254302426", "object": "포트하르코트에서 판매되는 포장된 사셋 물의 화학적 및 미생물적 품질", "problem": "포장된 사셋 물의 품질 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254337971", "object": "어린이 납 노출", "problem": "노출 원인 제거 및 예방", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254298558", "object": "오염된 토양과 지하수", "problem": "환경과 공공 건강을 위한 심각한 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254299407", "object": "물의 안전한 공급과 수질 개선", "problem": "물 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7252866513", "object": "음용수의 품질", "problem": "예측 및 분석 모델 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7127776390", "object": "재산 피해와 관련된 범죄", "problem": "재산 피해를 증가시키는 범죄 형태 규명", "relevant": true, "model": "gpt-4o-mini"}

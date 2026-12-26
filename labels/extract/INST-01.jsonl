@@ -4091,3 +4091,10 @@
 {"id": "W7254146309", "object": "도시 하수", "problem": "자원 회수 및 기후 회복력 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254164405", "object": "도시 물 관리", "problem": "데이터 기반 적응 결정의 결여", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254147268", "object": "음용수 자원에서의 미세플라스틱 오염", "problem": "모니터링 및 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254274115", "object": "역사적 도시 수자원 인프라", "problem": "디지털 유산과 스마트 수자원 관리의 통합", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254313171", "object": "심라시의 물 공급 및 수요", "problem": "물 수요와 공급의 불균형 해소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254362461", "object": "수도 유틸리티의 누수 탐지 및 위치 파악", "problem": "신뢰할 수 있는 누수 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254293443", "object": "하수도 시스템의 차단", "problem": "조기 탐지 및 관리", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7219209893", "object": "수자원 수요", "problem": "정확한 예측 모델 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7127822187", "object": "가나의 농촌 물 공급 관리", "problem": "지속 가능한 물 공급 보장", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4411902730", "object": "땅콩 껍질 기반 생물흡착제", "problem": "폐수 처리에서 오염물질 제거", "relevant": true, "model": "gpt-4o-mini"}

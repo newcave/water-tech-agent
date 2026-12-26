@@ -2247,3 +2247,6 @@
 {"id": "W7254215876", "object": "기후 변화", "problem": "기후 변화의 상호작용 이해 및 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254172458", "object": "Mauri 강 유역", "problem": "수자원 분쟁 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254117236", "object": "계절적 눈덮개 특성", "problem": "정확한 눈 표면 및 부피 특성 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254291259", "object": "유역 환경 조건", "problem": "환경 평가 통합", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7238987164", "object": "유럽 장기 생태계 연구 인프라(eLTER RI)", "problem": "eLTER 데이터 제품의 구현을 위한 기술적 개념 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254063018", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

@@ -1425,3 +1425,4 @@
 {"id": "W7171814925", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7253066427", "object": "미국 중서부의 타일 배수 농업 시스템", "problem": "타일 배수가 농작물 생산과 수질 악화에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7225881359", "object": "표면 지질 및 지형 특성", "problem": "대규모 지역에 대한 고해상도 지도 생성", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254215876", "object": "기후 변화", "problem": "기후 변화의 상호작용 이해 및 예측 개선", "relevant": true, "model": "gpt-4o-mini"}

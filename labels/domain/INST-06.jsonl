@@ -6565,3 +6565,12 @@
 {"id": "W7254211033", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 회복력 있는 농업 생산", "problem": "디지털 전환을 통한 기후 위험에 대한 농업 생산의 회복력 향상"}
 {"id": "W7254165082", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 변화", "problem": "기후 변화의 영향 분석 및 개선 방안 모색"}
 {"id": "W7253663128", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "쌀 농업", "problem": "정확한 관리로 쌀 생산성 향상"}
+{"id": "W7254251513", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "농업", "problem": "정밀 농업 지원을 위한 NTN 기반 IoT 연구의 격차 해소"}
+{"id": "W7254278744", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "내륙 호수의 클로로필-a 모니터링", "problem": "영향 요인과 데이터 품질 개선"}
+{"id": "W7254346456", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "아르메니아의 토지 피복 분류", "problem": "정확한 토지 피복 분류 개선"}
+{"id": "W7254255789", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "나이지리아 니제르 델타의 환경", "problem": "석유 오염의 원인과 영향 분석"}
+{"id": "W7254300706", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "영구동토 지역의 주거 지역", "problem": "영구동토 지역의 열카르스트 동태 이해"}
+{"id": "W7254361070", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Qiantang River estuary의 염도", "problem": "염도 간접 추출"}
+{"id": "W4405951047", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "에스토니아 연안 수역의 부영양화 상태", "problem": "부영양화 모니터링 개선"}
+{"id": "W7254188171", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 부족 문제 해결을 위한 농업용수 관리", "problem": "관개 관리 최적화"}
+{"id": "W7127783842", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Burdur Gölü의 수면 면적", "problem": "수면 면적 감소 문제 분석"}

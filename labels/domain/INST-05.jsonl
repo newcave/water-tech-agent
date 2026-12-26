@@ -3705,3 +3705,7 @@
 {"id": "W7254151045", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.7, "domain_ver": "v0.1", "object": "기후 회복력 관리", "problem": "엔지니어링 정보 해석 및 회복력 정보 관리 지원"}
 {"id": "W7254160703", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "메인랜드 동남아시아의 수력 발전 용량", "problem": "용량 확장을 위한 벤치마크 생성"}
 {"id": "W7254197343", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "나이지리아의 전력망 무결성", "problem": "전력망 붕괴 문제 해결"}
+{"id": "W7254252877", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "비수력 댐의 리트로핏 결정", "problem": "불확실한 미래 유입과 긴 투자 기간으로 인한 복잡한 결정 과정 해결"}
+{"id": "W7254360533", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수력 발전기 폴 코일의 제조 품질", "problem": "경화된 에폭시 잔여물 제거"}
+{"id": "W7252852613", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 안전 관리", "problem": "안전 관리 문제 해결"}
+{"id": "W7254352620", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질의 전력 생성 인프라", "problem": "화석 연료 인프라의 지속성에 따른 에너지 전환 평가"}
