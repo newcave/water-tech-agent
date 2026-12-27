@@ -1251,3 +1251,4 @@
 {"id": "W7254175427", "object": "댐 저수지의 퇴적물 운반", "problem": "퇴적물 유입 감소", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7171631999", "object": "댐의 균열 감지 시스템", "problem": "효율적인 균열 탐지 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7171671767", "object": "Karkheh Dam의 기초 및 측면 구조", "problem": "구조 안정성 및 침투 위험 완화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254760093", "object": "음용수 저장소의 위생 및 위생 관행", "problem": "위생 및 위생 지식과 관행 개선", "relevant": true, "model": "gpt-4o-mini"}

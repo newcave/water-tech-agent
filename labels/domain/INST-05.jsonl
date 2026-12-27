@@ -3709,3 +3709,7 @@
 {"id": "W7254360533", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수력 발전기 폴 코일의 제조 품질", "problem": "경화된 에폭시 잔여물 제거"}
 {"id": "W7252852613", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 안전 관리", "problem": "안전 관리 문제 해결"}
 {"id": "W7254352620", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질의 전력 생성 인프라", "problem": "화석 연료 인프라의 지속성에 따른 에너지 전환 평가"}
+{"id": "W7254439718", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 중립성", "problem": "에너지 시스템 성능과 기후 중립성 간의 관계 분석"}
+{"id": "W7254486228", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "전통적인 전력 생성 시스템", "problem": "재생 가능 에너지로 완전 대체 가능성 평가"}
+{"id": "W7254554402", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "에콰도르의 재생 가능 에너지 시스템", "problem": "재생 가능 에너지 생산을 위한 전략 개발"}
+{"id": "W7254182342", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알프스의 수자원", "problem": "눈 가뭄의 빈도와 범위 증가"}

@@ -2250,3 +2250,5 @@
 {"id": "W7254291259", "object": "유역 환경 조건", "problem": "환경 평가 통합", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7238987164", "object": "유럽 장기 생태계 연구 인프라(eLTER RI)", "problem": "eLTER 데이터 제품의 구현을 위한 기술적 개념 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254063018", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7254713321", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7254084433", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

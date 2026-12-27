@@ -7393,3 +7393,20 @@
 {"id": "W7254299407", "object": "물의 안전한 공급과 수질 개선", "problem": "물 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7252866513", "object": "음용수의 품질", "problem": "예측 및 분석 모델 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7127776390", "object": "재산 피해와 관련된 범죄", "problem": "재산 피해를 증가시키는 범죄 형태 규명", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254504599", "object": "산란계의 생산 성능과 계란 품질", "problem": "식물 추출물 혼합물의 효과 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254520183", "object": "카스피해의 담수화", "problem": "음용수 공급을 위한 실용적 원천으로 활용하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254524603", "object": "가금류의 만성 호흡기 질환 (CRD)", "problem": "진단 및 치료 접근법 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254676988", "object": "양극성 장애 및 알코올 사용 장애 환자", "problem": "리튬의 약리학적 영향과 부작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254683350", "object": "여성의 생식 건강과 태아 뇌 발달", "problem": "갑상선 기능 장애와 내분비 교란의 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254760093", "object": "음용수 공급 시설의 위생 및 위생 관리", "problem": "위생 및 위생 관리 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254566429", "object": "급성 대장염", "problem": "cornuside의 보호 효과 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253034714", "object": "루이체체 치매(LBD)", "problem": "환경적 및 생식적 위험 요인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253035036", "object": "경도 인지 장애가 있는 노인", "problem": "CAW의 안전성 및 내약성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253039000", "object": "노화된 수컷 C57BL6 생쥐의 공간 기억", "problem": "기억력 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253051074", "object": "알츠하이머병 치료", "problem": "인지 개선 및 신경영양 효과를 위한 α5-GABAAR의 벤조디아제핀 결합 부위 필요성", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4400399704", "object": "음용수 안전성", "problem": "미생물 오염으로 인한 수인성 질병 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4395052070", "object": "병원성 자유생활 아메바", "problem": "클로로인산가스의 아메바 사멸 효과 검토", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392133354", "object": "후기 산란기 메추리", "problem": "사료 섭취 및 생산 성능 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392059734", "object": "소프트 드링크 산업 폐수", "problem": "폐수의 항균성과 투명도 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4391226729", "object": "물의 품질", "problem": "물의 안전성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4391112117", "object": "수돗물 품질 규제", "problem": "규제 준수의 중요성 이해하기", "relevant": true, "model": "gpt-4o-mini"}

@@ -1236,3 +1236,4 @@
 {"id": "W7254175427", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐 저수지의 퇴적물 운반", "problem": "퇴적물 유입 감소"}
 {"id": "W7171631999", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "댐의 균열 감지 시스템", "problem": "효율적인 균열 탐지 개선"}
 {"id": "W7171671767", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Karkheh Dam의 기초 및 측면 구조", "problem": "구조 안정성 및 침투 위험 완화"}
+{"id": "W7254760093", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 저장소의 위생 및 위생 관행", "problem": "위생 및 위생 지식과 관행 개선"}

@@ -4098,3 +4098,8 @@
 {"id": "W7219209893", "object": "수자원 수요", "problem": "정확한 예측 모델 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7127822187", "object": "가나의 농촌 물 공급 관리", "problem": "지속 가능한 물 공급 보장", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4411902730", "object": "땅콩 껍질 기반 생물흡착제", "problem": "폐수 처리에서 오염물질 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254560483", "object": "도시 통합 물 관리", "problem": "협력적 관리 촉진", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392085798", "object": "수술 후 인후통", "problem": "수술 후 인후통 예방 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4391438996", "object": "COVID-19 환자", "problem": "다제내성균의 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4391778338", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W4409287065", "object": "South East Water의 바이오슬러지 관리", "problem": "처리 방법 개선", "relevant": true, "model": "gpt-4o-mini"}

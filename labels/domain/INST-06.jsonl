@@ -6574,3 +6574,17 @@
 {"id": "W4405951047", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "에스토니아 연안 수역의 부영양화 상태", "problem": "부영양화 모니터링 개선"}
 {"id": "W7254188171", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 부족 문제 해결을 위한 농업용수 관리", "problem": "관개 관리 최적화"}
 {"id": "W7127783842", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Burdur Gölü의 수면 면적", "problem": "수면 면적 감소 문제 분석"}
+{"id": "W7254465916", "domain_primary": "W1", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Segara Anakan Lagoon", "problem": "토지 이용 변화 분석 및 홍수와 침하 위험 평가"}
+{"id": "W7254517109", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Molochna River basin", "problem": "전쟁으로 인한 수자원 및 생태 상태 변화 평가"}
+{"id": "W7254545119", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Іле Алатауының мореналық көлдері", "problem": "모니터링 시스템 개선"}
+{"id": "W7254620949", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "남부 펀자브의 농작물 생태계", "problem": "기후 변화에 따른 해충 발생 예측 및 관리"}
+{"id": "W7254645382", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "무자파르가르 지구의 기후 변동성", "problem": "강수량, 식생 변화 및 지표 온도 변동성 탐색"}
+{"id": "W7253953522", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "양쯔강의 수온 및 부유물 농도", "problem": "온도와 부유물의 동역학 이해"}
+{"id": "W7254661187", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "저지대 산악 및 구릉 평야 경관", "problem": "복원 및 지속 가능한 사용 방향 모색"}
+{"id": "W7252716158", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "러시아 아시아 지역의 토양 침식 요인", "problem": "현재 토양 손실 비율 추정"}
+{"id": "W7205665622", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "노거수 및 성숙한 숲의 수분 상태와 생물 다양성", "problem": "노거수의 모니터링 개선 및 기후 변화에 대한 회복력 연구"}
+{"id": "W4398238183", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북대서양 및 북태평양 지역의 대기 강수 및 수증기 데이터", "problem": "대기 강수와 수증기 간의 연관성 평가"}
+{"id": "W4398224277", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지중해 농업 지역의 수자원", "problem": "관개가 수문학적 흐름과 상태 변수에 미치는 영향 분석"}
+{"id": "W4398231735", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "유량 데이터의 불확실성", "problem": "불확실성 원천에 대한 정보 공유"}
+{"id": "W4392888895", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산악 지역의 눈 적설량", "problem": "정확한 눈 적설량 추정 개선"}
+{"id": "W4392112088", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "캘리포니아 저수지의 유해 남조류 발생 모니터링", "problem": "모니터링 한계 극복 및 공공 건강 경고 개선"}
