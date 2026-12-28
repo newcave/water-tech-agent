@@ -1,19 +1,15 @@
 {
  "agent": "openalex_collector",
  "state": "idle",
- "summary": "OpenAlex 실측 감시 [Korea Water Resources Corporation (South Korea)] — 논문 614건(2020~) · 7개 소 키워드 트렌드 추적 · 수자원 0개 저널 코퍼스 0건",
+ "summary": "OpenAlex 실측 감시 [Korea Water Resources Corporation (South Korea)] — 논문 614건(2020~) · 7개 소 키워드 트렌드 추적 · 수자원 12개 저널 코퍼스 117,035건",
  "counts": {
   "K-water 논문(실측)": 614,
-  "관련논문(최근1년)": 0,
-  "12개 저널 코퍼스": 0
+  "관련논문(최근1년)": 19859,
+  "12개 저널 코퍼스": 117035
  },
- "last_run": 1798410086,
+ "last_run": 1798440360,
  "next_run": "6시간 주기 (GitHub Actions)",
  "events": [
-  {
-   "ts": 1797832022,
-   "msg": "☁️ 정기 실측 — K-water 609건 · 관련(최근1년) 19,711건 · 저널 코퍼스 116,952건(12개)"
-  },
   {
    "ts": 1797867220,
    "msg": "☁️ 정기 실측 — K-water 609건 · 관련(최근1년) 19,727건 · 저널 코퍼스 116,955건(12개)"
@@ -89,23 +85,11 @@
   {
    "ts": 1798410086,
    "msg": "☁️ 정기 실측 — K-water 614건 · 관련(최근1년) 0건 · 저널 코퍼스 0건(0개) · 일부 오류 21"
+  },
+  {
+   "ts": 1798440360,
+   "msg": "☁️ 정기 실측 — K-water 614건 · 관련(최근1년) 19,859건 · 저널 코퍼스 117,035건(12개)"
   }
  ],
- "last_errors": [
-  "INST-01: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Awater+utility+management%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=",
-  "INST-02: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Awater+resources+hydrology%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto",
-  "INST-03: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Adrinking+water+treatment%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=",
-  "INST-04: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Adam+safety+monitoring%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=new",
-  "INST-05: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Ahydropower+generation%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailto=new",
-  "INST-06: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Asatellite+remote+sensing+water%2Cfrom_publication_date%3A2025-07-01&per-page=1&m",
-  "INST-07: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Amachine+learning+hydrology%2Cfrom_publication_date%3A2025-07-01&per-page=1&mailt",
-  "전체 기준선: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=from_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-31&group_by=publication_year&mailto=newcav",
-  "K-water 피인용: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=authorships.institutions.lineage%3AI4405260881%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_dat",
-  "J01: 429 Client Error: Too Many Requests for url: https://api.openalex.org/sources?filter=issn%3A0043-1397%7C1944-7973&select=id%2Cdisplay_name%2Cissn_l&mailto=newcave.kwater%40gmail.com",
-  "J02: 429 Client Error: Too Many Requests for url: https://api.openalex.org/sources?filter=issn%3A0022-1694&select=id%2Cdisplay_name%2Cissn_l&mailto=newcave.kwater%40gmail.com",
-  "J03: 429 Client Error: Too Many Requests for url: https://api.openalex.org/sources?filter=issn%3A0309-1708%7C1872-9657&select=id%2Cdisplay_name%2Cissn_l&mailto=newcave.kwater%40gmail.com",
-  "J04: 429 Client Error: Too Many Requests for url: https://api.openalex.org/sources?filter=issn%3A0920-4741%7C1573-1650&select=id%2Cdisplay_name%2Cissn_l&mailto=newcave.kwater%40gmail.com",
-  "J05: 429 Client Error: Too Many Requests for url: https://api.openalex.org/sources?filter=issn%3A0733-9496%7C1943-5452&select=id%2Cdisplay_name%2Cissn_l&mailto=newcave.kwater%40gmail.com",
-  "J06: 429 Client Error: Too Many Requests for url: https://api.openalex.org/sources?filter=issn%3A1027-5606%7C1607-7938&select=id%2Cdisplay_name%2Cissn_l&mailto=newcave.kwater%40gmail.com"
- ]
+ "last_errors": []
 }
