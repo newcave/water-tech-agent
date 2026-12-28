@@ -4103,3 +4103,9 @@
 {"id": "W4391438996", "object": "COVID-19 환자", "problem": "다제내성균의 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4391778338", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W4409287065", "object": "South East Water의 바이오슬러지 관리", "problem": "처리 방법 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254783442", "object": "비수익수(nonrevenue water)", "problem": "비수익수 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7124140522", "object": "음용수 시스템 내 Legionella 및 Mycobacterium", "problem": "공공 건강 위험을 초래하는 기회감염병원체의 변동 이해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254777360", "object": "원격 모니터링 시스템", "problem": "장비 및 자산 모니터링 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254779443", "object": "당뇨병", "problem": "항당뇨 효과 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254000123", "object": "도시의 수자원 및 토양 상태", "problem": "홍수 및 토양 침식 예측 및 알림", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4320894478", "object": "공공기관의 성과 평가 시스템", "problem": "공공 자원의 효율적 활용 여부 평가", "relevant": true, "model": "gpt-4o-mini"}

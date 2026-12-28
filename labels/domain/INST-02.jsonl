@@ -2142,3 +2142,6 @@
 {"id": "W7254117236", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "계절적 눈덮개 특성", "problem": "정확한 눈 표면 및 부피 특성 추정"}
 {"id": "W7254291259", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유역 환경 조건", "problem": "환경 평가 통합"}
 {"id": "W7238987164", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "유럽 장기 생태계 연구 인프라(eLTER RI)", "problem": "eLTER 데이터 제품의 구현을 위한 기술적 개념 개발"}
+{"id": "W7253822848", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상류 레드 리버 유역의 저수지", "problem": "저수지 매개변수의 불완전한 수집 해결"}
+{"id": "W7254788390", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지구의 행성적 시스템", "problem": "행성 규모 에너지 및 물질 역학 이해하기"}
+{"id": "W7254791939", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "몽골의 초지", "problem": "물 자원 제약으로 인한 초지의 과도한 방목 문제 해결"}

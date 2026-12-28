@@ -2252,3 +2252,7 @@
 {"id": "W7254063018", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7254713321", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7254084433", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7253822848", "object": "상류 레드 리버 유역의 저수지", "problem": "저수지 매개변수의 불완전한 수집 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254788390", "object": "지구의 행성적 시스템", "problem": "행성 규모 에너지 및 물질 역학 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254791939", "object": "몽골의 초지", "problem": "물 자원 제약으로 인한 초지의 과도한 방목 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254120813", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}

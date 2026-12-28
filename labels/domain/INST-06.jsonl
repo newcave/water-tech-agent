@@ -6588,3 +6588,7 @@
 {"id": "W4398231735", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "유량 데이터의 불확실성", "problem": "불확실성 원천에 대한 정보 공유"}
 {"id": "W4392888895", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산악 지역의 눈 적설량", "problem": "정확한 눈 적설량 추정 개선"}
 {"id": "W4392112088", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "캘리포니아 저수지의 유해 남조류 발생 모니터링", "problem": "모니터링 한계 극복 및 공공 건강 경고 개선"}
+{"id": "W7253822848", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상류 레드 리버 유역의 저수지", "problem": "저수지 매개변수의 불완전한 수집 해결"}
+{"id": "W7254786391", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "염알칼리 토양의 표면 수분 및 염도", "problem": "동시 측정 및 이해"}
+{"id": "W4360867613", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 침식", "problem": "폭풍 침식을 예측하는 방법 개선"}
+{"id": "W4321482599", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "무측정 유역의 저수지 운영", "problem": "저수지 운영 데이터 부족으로 인한 정확도 문제 해결"}

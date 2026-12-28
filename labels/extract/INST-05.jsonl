@@ -3805,3 +3805,7 @@
 {"id": "W7254572367", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7254554402", "object": "에콰도르의 재생 가능 에너지 시스템", "problem": "재생 가능 에너지 생산을 위한 전략 개발", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254182342", "object": "알프스의 수자원", "problem": "눈 가뭄의 빈도와 범위 증가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254784111", "object": "카자흐스탄의 전력 생산에서 석탄의 비율", "problem": "석탄 비율이 절반 이하로 떨어지는 시점 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254785844", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7254809161", "object": "상류 티그리스 강의 수력 발전소에서의 시간당 발전량", "problem": "시간당 발전량 예측", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254793917", "object": "나이지리아의 에너지 시스템", "problem": "전력 생성 제약과 불균형 접근 해결", "relevant": true, "model": "gpt-4o-mini"}

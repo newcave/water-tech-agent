@@ -7289,3 +7289,11 @@
 {"id": "W4392059734", "domain_primary": "W6", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소프트 드링크 산업 폐수", "problem": "폐수의 항균성과 투명도 개선"}
 {"id": "W4391226729", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물의 품질", "problem": "물의 안전성 문제 해결"}
 {"id": "W4391112117", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 품질 규제", "problem": "규제 준수의 중요성 이해하기"}
+{"id": "W7254804009", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "전 세계 20개 강 유역의 물 부족 상태", "problem": "복합적인 양-질 물 부족 문제 모델링"}
+{"id": "W7254779443", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "당뇨병", "problem": "혈당 수치 및 효소 활동 개선"}
+{"id": "W7254781356", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Van Yüzüncü Yıl University 캠퍼스의 수돗물", "problem": "수돗물의 물리화학적 및 미생물학적 품질 평가"}
+{"id": "W7254798205", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "염소 이산화물 투입 시스템", "problem": "사이버 공격과 장비 결함 구분"}
+{"id": "W7254805841", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "표면수 처리에서의 자연 유기물 및 오염물질", "problem": "자연 유기물 및 탁도 제거"}
+{"id": "W7254792135", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물속 라돈 농도", "problem": "라돈 농도 감소 방법 비교"}
+{"id": "W4366831156", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "심부전 및 보존된 박출률", "problem": "치료 효과 개선"}
+{"id": "W4322505267", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "심장burn 증상", "problem": "완화하려는 심장burn 증상"}
