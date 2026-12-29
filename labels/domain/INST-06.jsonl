@@ -6592,3 +6592,7 @@
 {"id": "W7254786391", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "염알칼리 토양의 표면 수분 및 염도", "problem": "동시 측정 및 이해"}
 {"id": "W4360867613", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "해안 침식", "problem": "폭풍 침식을 예측하는 방법 개선"}
 {"id": "W4321482599", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "무측정 유역의 저수지 운영", "problem": "저수지 운영 데이터 부족으로 인한 정확도 문제 해결"}
+{"id": "W7254841349", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "심각하게 퇴화된 토양", "problem": "정확한 분류를 통한 토양 상태 개선"}
+{"id": "W7254836172", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "서부 히말라야의 환경", "problem": "환경 데이터 통합 및 분석"}
+{"id": "W7254840846", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Mapasingue stream micro-watershed", "problem": "토양 침식으로 인한 토양 손실 추정"}
+{"id": "W4210257878", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "내륙 석호의 수생태계", "problem": "수생태계의 침수 범위 변화 이해하기"}

@@ -7418,3 +7418,6 @@
 {"id": "W7254792135", "object": "물속 라돈 농도", "problem": "라돈 농도 감소 방법 비교", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4366831156", "object": "심부전 및 보존된 박출률", "problem": "치료 효과 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4322505267", "object": "심장burn 증상", "problem": "완화하려는 심장burn 증상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7197261579", "object": "태국 해산물 산업", "problem": "해산물 품질 및 안전성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7208276604", "object": "제브라 핀치의 생리와 행동", "problem": "중금속 독성의 상호작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4205518017", "object": "뉴어크시의 음용수", "problem": "수돗물에서 납 제거", "relevant": true, "model": "gpt-4o-mini"}

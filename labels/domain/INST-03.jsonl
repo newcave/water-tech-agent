@@ -7297,3 +7297,6 @@
 {"id": "W7254792135", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물속 라돈 농도", "problem": "라돈 농도 감소 방법 비교"}
 {"id": "W4366831156", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "심부전 및 보존된 박출률", "problem": "치료 효과 개선"}
 {"id": "W4322505267", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "심장burn 증상", "problem": "완화하려는 심장burn 증상"}
+{"id": "W7197261579", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "태국 해산물 산업", "problem": "해산물 품질 및 안전성 개선"}
+{"id": "W7208276604", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "제브라 핀치의 생리와 행동", "problem": "중금속 독성의 상호작용 이해하기"}
+{"id": "W4205518017", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "뉴어크시의 음용수", "problem": "수돗물에서 납 제거"}

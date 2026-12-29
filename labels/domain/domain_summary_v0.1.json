@@ -3,12 +3,12 @@
   "status": "v0.1 confirmed",
   "source": "OpenAlex, 7개 연구소 관련문헌 (전진 45일 스윕 + 역사 연도별 수집)",
   "method": "abstract→object/problem(mini)→domain assign(mini, primary)",
-  "generated_at": "2026-12-28 23:02 UTC",
-  "total": 26346,
+  "generated_at": "2026-12-29 07:51 UTC",
+  "total": 26353,
   "domains": {
     "W1": {
       "name": "유역·수문",
-      "count": 5136,
+      "count": 5137,
       "pct": 19.5
     },
     "W2": {
@@ -18,12 +18,12 @@
     },
     "W3": {
       "name": "수질·수생태",
-      "count": 5435,
+      "count": 5438,
       "pct": 20.6
     },
     "W4": {
       "name": "취·정수 공정",
-      "count": 1066,
+      "count": 1067,
       "pct": 4.0
     },
     "W5": {
@@ -58,7 +58,7 @@
     },
     "W0_UNCLASSIFIED": {
       "name": "위 어디에도 명확히 속하지 않음",
-      "count": 6369,
+      "count": 6371,
       "pct": 24.2
     }
   },
@@ -103,14 +103,14 @@
     },
     "INST-03": {
       "name": "상하수도연구소",
-      "total": 7299,
+      "total": 7302,
       "unclassified": 2304,
       "unclassified_pct": 31.6,
       "by_domain": {
         "W1": 40,
         "W2": 33,
-        "W3": 2853,
-        "W4": 1017,
+        "W3": 2855,
+        "W4": 1018,
         "W5": 296,
         "W6": 358,
         "W7": 18,
@@ -160,13 +160,13 @@
     },
     "INST-06": {
       "name": "수자원위성연구소",
-      "total": 6594,
-      "unclassified": 2110,
+      "total": 6598,
+      "unclassified": 2112,
       "unclassified_pct": 32.0,
       "by_domain": {
-        "W1": 2164,
+        "W1": 2165,
         "W2": 158,
-        "W3": 1551,
+        "W3": 1552,
         "W4": 0,
         "W5": 83,
         "W6": 14,
@@ -174,7 +174,7 @@
         "W8": 23,
         "W9": 236,
         "W0": 214,
-        "W0_UNCLASSIFIED": 2110
+        "W0_UNCLASSIFIED": 2112
       }
     },
     "INST-07": {
@@ -214,11 +214,11 @@
     "2022": {
       "W0": 179,
       "W0_UNCLASSIFIED": 374,
-      "W3": 384,
+      "W3": 387,
       "W1": 450,
       "W5": 50,
       "W2": 62,
-      "W4": 38,
+      "W4": 39,
       "W6": 31,
       "W7": 55,
       "W8": 208,
@@ -267,10 +267,10 @@
       "W5": 393,
       "W3": 2476,
       "W0": 1003,
-      "W0_UNCLASSIFIED": 2884,
+      "W0_UNCLASSIFIED": 2885,
       "W7": 455,
       "W8": 865,
-      "W1": 1988,
+      "W1": 1989,
       "W6": 250,
       "W4": 579,
       "W2": 322,
@@ -278,7 +278,7 @@
     },
     "2027": {
       "W8": 2,
-      "W0_UNCLASSIFIED": 3,
+      "W0_UNCLASSIFIED": 4,
       "W3": 2,
       "W0": 1
     }
