@@ -6596,3 +6596,20 @@
 {"id": "W7254836172", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "서부 히말라야의 환경", "problem": "환경 데이터 통합 및 분석"}
 {"id": "W7254840846", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Mapasingue stream micro-watershed", "problem": "토양 침식으로 인한 토양 손실 추정"}
 {"id": "W4210257878", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "내륙 석호의 수생태계", "problem": "수생태계의 침수 범위 변화 이해하기"}
+{"id": "W7254868382", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "부탄의 식생 변화", "problem": "기후 변화에 따른 수문 기후 변화와 식생 동역학의 상관관계 분석"}
+{"id": "W7254876489", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "아몬드 재배", "problem": "스마트 기술을 통한 생물적 및 비생물적 스트레스 요인 탐지"}
+{"id": "W7254891946", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수중 광학 조건에서의 수역", "problem": "수중 광학 조건에 따른 수역의 알베도 추정"}
+{"id": "W7254895450", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 사용량", "problem": "침입 식물 제거로 인한 물 절약 정량화"}
+{"id": "W7254912575", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "블루 카본 생태계", "problem": "신뢰할 수 있는 탄소 크레딧 등록 및 검증 시스템 구축"}
+{"id": "W7254919330", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대규모 저수지의 식물플랑크톤 번식", "problem": "식물플랑크톤 생물량 추정 정확도 향상"}
+{"id": "W7254910625", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질의 농업 가뭄", "problem": "농업 가뭄 모니터링 및 경고"}
+{"id": "W7253847951", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "농업용 토지 내 잠재적 수분 과잉 지역", "problem": "잠재적 수분 과잉 지역 식별 및 분석"}
+{"id": "W7253851478", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "우크라이나의 농업 토지에서 온실가스 배출 및 제거", "problem": "지속 가능한 모니터링 및 검증 체계 구축"}
+{"id": "W7254156293", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 잠재력", "problem": "지하수 잠재력 평가 및 맵핑"}
+{"id": "W7254209711", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "생태계", "problem": "환경 변화에 대한 생태계 반응 식별"}
+{"id": "W7240940009", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수역의 해안선 상태", "problem": "해안 침식 모니터링 및 방지 대책 제안"}
+{"id": "W7237267556", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "내수면의 탁도", "problem": "위성 원격 감지를 통한 탁도 추정"}
+{"id": "W7253938759", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "농업 분야의 공간적 패턴", "problem": "농업 분야의 변화 식별"}
+{"id": "W7253945628", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지형 통과 가능성", "problem": "지형 분류 및 위험 지도 작성"}
+{"id": "W7253969227", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강의 수문학적 특성", "problem": "위성 데이터를 활용한 수문학적 특성 모니터링"}
+{"id": "W7254117236", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.85, "domain_ver": "v0.1", "object": "계절적 눈덮개 특성", "problem": "정확한 눈 표면 및 부피 특성 추정"}

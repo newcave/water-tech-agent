@@ -7421,3 +7421,22 @@
 {"id": "W7197261579", "object": "태국 해산물 산업", "problem": "해산물 품질 및 안전성 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7208276604", "object": "제브라 핀치의 생리와 행동", "problem": "중금속 독성의 상호작용 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4205518017", "object": "뉴어크시의 음용수", "problem": "수돗물에서 납 제거", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254861488", "object": "Embung Bolong 서비스 지역의 음용수 공급", "problem": "건조 시즌 동안의 원수 가용성 감소 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254874472", "object": "호흡기 건강", "problem": "호흡기 편안함 유지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254895049", "object": "상업용 육계의 성장 성능 및 면역 상태", "problem": "백신 프로그램의 효과 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254835185", "object": "계절성 질병", "problem": "예방 효과를 평가하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254844467", "object": "음용수에서의 미세플라스틱과 중금속", "problem": "동시 제거 가능성 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254925106", "object": "젖소 관리 관행", "problem": "관리 개선 필요", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254833948", "object": "Kutoarjo 수돗물 공급 시스템의 물 안전 계획(WSP)", "problem": "WSP의 실행 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254836640", "object": "Al-Dujaila 강의 수돗물 품질", "problem": "물리화학적 수질 매개변수 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254886012", "object": "급성 위장염", "problem": "임상적 특징 및 위험 요인 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254886276", "object": "아스타나의 음용수 품질", "problem": "음용수의 미네랄 조성 변화 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254910864", "object": "SDB 슬러지", "problem": "퇴비 원료로서의 잠재력 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254915154", "object": "인공 침투", "problem": "나노여과의 효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254782039", "object": "골절 치유", "problem": "셀레늄 결핍 상태에서의 골절 치유 특성 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254816322", "object": "골절 치유", "problem": "셀레늄 결핍 상태에서 골절 치유의 특징 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7239371160", "object": "Santipur–Phulia 지역의 담수 시스템", "problem": "소규모 섬유 단위의 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7223555635", "object": "심부전과 보존된 박출률", "problem": "심부전의 기전 이해 및 치료법 개발", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7223668663", "object": "임산부와 신생아의 저나트륨혈증", "problem": "과도한 수분 섭취로 인한 저나트륨혈증 발생", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7223703311", "object": "동맥 내피 손상 및 동맥경화증", "problem": "B 세포 유래 항-β2GPI 항체의 역할 규명", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7150156589", "object": "산업 폐수", "problem": "오염물질 정화", "relevant": true, "model": "gpt-4o-mini"}

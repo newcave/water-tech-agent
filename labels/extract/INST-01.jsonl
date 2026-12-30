@@ -4109,3 +4109,13 @@
 {"id": "W7254779443", "object": "당뇨병", "problem": "항당뇨 효과 개선", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254000123", "object": "도시의 수자원 및 토양 상태", "problem": "홍수 및 토양 침식 예측 및 알림", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4320894478", "object": "공공기관의 성과 평가 시스템", "problem": "공공 자원의 효율적 활용 여부 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254885746", "object": "이스라마바드 근처의 농장 주택", "problem": "구매를 위한 적합한 농장 주택 선택하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254283422", "object": "Nechit 수도원의 다기능 센터", "problem": "지속 가능한 건축 통합 및 다중 이해관계자 파트너십 구축", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254863399", "object": "유틸리티 터널의 화재 감지 시스템", "problem": "가스 센서 설치 간격 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254398533", "object": "폐수 관리", "problem": "폐수 재사용 및 처리 전략 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253833696", "object": "전력 케이블 시스템", "problem": "케이블의 노후화 및 결함 탐지", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253877227", "object": "수도관 인프라", "problem": "누수 탐지 시스템 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253930705", "object": "광산 영향을 받은 지역 사회의 주거 및 사회적 지속 가능성", "problem": "주거 조건 및 사회적 불평등 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7253071354", "object": "토양 건강", "problem": "토양 건강 지표의 민감도를 평가하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254324022", "object": "비수익 수자원 관리", "problem": "비정상적인 수자원 손실 식별", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7125689663", "object": "수자원 시스템", "problem": "정보를 효과적인 행동으로 전환하는 문제 해결", "relevant": true, "model": "gpt-4o-mini"}

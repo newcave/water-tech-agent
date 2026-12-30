@@ -2145,3 +2145,11 @@
 {"id": "W7253822848", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상류 레드 리버 유역의 저수지", "problem": "저수지 매개변수의 불완전한 수집 해결"}
 {"id": "W7254788390", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지구의 행성적 시스템", "problem": "행성 규모 에너지 및 물질 역학 이해하기"}
 {"id": "W7254791939", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "몽골의 초지", "problem": "물 자원 제약으로 인한 초지의 과도한 방목 문제 해결"}
+{"id": "W7254862398", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "PT Freeport Indonesia의 수자원 프로젝트", "problem": "위험 완화, 규제 준수 및 지속 가능성을 통합하여 우선순위 결정"}
+{"id": "W7254893920", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "사우스다코타의 수자원 질문", "problem": "수자원 관련 정보의 단편화 문제 해결"}
+{"id": "W7254169566", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 자원", "problem": "지하수 지속 가능성 평가"}
+{"id": "W7150829857", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "스페인의 수자원 관리", "problem": "관개 수요 증가와 물 공급 감소 해결"}
+{"id": "W7225850821", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지중해 산악 지역의 토양 침식 동역학", "problem": "토양 침식 속도 이해 및 개선"}
+{"id": "W7225875308", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "록 빙하", "problem": "기후 변화에 대한 록 빙하의 반응 이해하기"}
+{"id": "W7225882393", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Cannonball River Watershed (CRW)", "problem": "기후 변화에 따른 수문학적 변동성 이해"}
+{"id": "W7225883370", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "안데스 고산지대의 수자원", "problem": "대기에서의 수분 기원 파악"}

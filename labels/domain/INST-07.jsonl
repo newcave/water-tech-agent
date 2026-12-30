@@ -1385,3 +1385,7 @@
 {"id": "W7225881359", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "표면 지질 및 지형 특성", "problem": "대규모 지역에 대한 고해상도 지도 생성"}
 {"id": "W7254215876", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기후 변화", "problem": "기후 변화의 상호작용 이해 및 예측 개선"}
 {"id": "W7254338862", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수문학적 모델링", "problem": "전통적 모델의 한계 극복"}
+{"id": "W7254832996", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "시간 시계열 데이터", "problem": "모델 훈련 및 평가 자동화"}
+{"id": "W7254904758", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기상 관측 데이터", "problem": "시간 간격 단축 및 변동성 재구성"}
+{"id": "W7254905307", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습기 있는 생태계에서의 영양소 순환", "problem": "브라이오파이트가 매개하는 영양소 흐름 이해하기"}
+{"id": "W7254865983", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "학생 안전과 학습 연속성", "problem": "극한 기상 이벤트에 대한 학술 계획 개선"}

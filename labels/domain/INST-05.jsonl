@@ -3716,3 +3716,16 @@
 {"id": "W7254784111", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "카자흐스탄의 전력 생산에서 석탄의 비율", "problem": "석탄 비율이 절반 이하로 떨어지는 시점 예측"}
 {"id": "W7254809161", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상류 티그리스 강의 수력 발전소에서의 시간당 발전량", "problem": "시간당 발전량 예측"}
 {"id": "W7254793917", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "나이지리아의 에너지 시스템", "problem": "전력 생성 제약과 불균형 접근 해결"}
+{"id": "W7254853323", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Haditha Reservoir의 수자원 공급 및 수력 발전", "problem": "수자원 부족 및 수요 증가 해결"}
+{"id": "W7254894225", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수력 발전소의 비정상 운영 시간", "problem": "비정상 운영 시간 탐지"}
+{"id": "W7254896663", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수력 발전기 수익 위험", "problem": "계약 및 수소 생산의 영향 분석"}
+{"id": "W7254900981", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브라질의 국가 통합 전력 시스템(SIN)", "problem": "재생 가능 에너지의 과도한 제한 문제 해결"}
+{"id": "W7254903953", "domain_primary": "W8", "domain_secondary": ["W1"], "confidence": 0.8, "domain_ver": "v0.1", "object": "수력 발전의 가뭄", "problem": "수력 발전의 가뭄이 전력 시스템에 미치는 영향을 이해하고 개선하기"}
+{"id": "W7254921315", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Omo 강 유역의 수력 발전 저수지", "problem": "기후 변화가 저수지 운영에 미치는 영향 평가"}
+{"id": "W7254861843", "domain_primary": "W1", "domain_secondary": ["W8"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Dnipro 강의 수력 발전 시설", "problem": "극단적인 홍수 시나리오의 재현 및 공동 발생 개선"}
+{"id": "W7254905181", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "서부 자바의 수력 발전소", "problem": "식민지 전기화 시스템 내에서의 역할 분석"}
+{"id": "W7254863107", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "유럽의 수력 발전 부문", "problem": "전력망의 균형과 유연성을 유지하기 위한 에너지 저장 용량 필요"}
+{"id": "W7254850958", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "우즈베키스탄의 전력 생산 구조", "problem": "재생 가능 에너지 비율 증가"}
+{"id": "W7252921338", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "국제 수자원 관리", "problem": "법적 틀 개발"}
+{"id": "W7253858985", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "미니 수력 발전소 투자 우선순위", "problem": "투자 우선순위 결정"}
+{"id": "W7254100151", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "물-에너지-식량-생태계(WEFE) 시스템", "problem": "자원 관리 및 기후 변동성에 대한 적응 최적화"}
