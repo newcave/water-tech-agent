@@ -4119,3 +4119,12 @@
 {"id": "W7253071354", "object": "토양 건강", "problem": "토양 건강 지표의 민감도를 평가하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254324022", "object": "비수익 수자원 관리", "problem": "비정상적인 수자원 손실 식별", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7125689663", "object": "수자원 시스템", "problem": "정보를 효과적인 행동으로 전환하는 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255068774", "object": "가정의 유틸리티 관리", "problem": "행정 전환에서의 서비스 연속성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255077959", "object": "물 품질 모니터링 및 사고 보고 시스템", "problem": "소비자 불만 처리의 비효율성 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255080043", "object": "사우디 아라비아의 데이터 센터 운영 효율성 및 지속 가능성", "problem": "기존 건물 관리 시스템의 한계를 극복하고 에너지 및 물 소비를 최적화하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255075629", "object": "주택 및 공공 서비스 부문", "problem": "예산 지출 절감 및 서비스 품질 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7223686385", "object": "지하 유틸리티 네트워크", "problem": "자율 검사 및 유지보수 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7223695732", "object": "스마트 기업의 시설 관리", "problem": "IoT 통합을 통한 운영 생산성 향상 및 비용 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4416278846", "object": "폐수 처리 인프라의 지속 가능성 및 회복력", "problem": "폐수 처리 시설의 회복력 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4411734257", "object": "유산균 염소의 기생충 감염 상태", "problem": "기생충 감염을 효과적으로 탐지하고 관리하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4406539438", "object": "Adhesive Small Bowel Obstructions (ASBO)", "problem": "gastrografin의 진단 및 치료 효용 탐색", "relevant": true, "model": "gpt-4o-mini"}

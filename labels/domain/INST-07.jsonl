@@ -1389,3 +1389,5 @@
 {"id": "W7254904758", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "기상 관측 데이터", "problem": "시간 간격 단축 및 변동성 재구성"}
 {"id": "W7254905307", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "습기 있는 생태계에서의 영양소 순환", "problem": "브라이오파이트가 매개하는 영양소 흐름 이해하기"}
 {"id": "W7254865983", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "학생 안전과 학습 연속성", "problem": "극한 기상 이벤트에 대한 학술 계획 개선"}
+{"id": "W7254987055", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 관리 및 환경 모니터링", "problem": "수문 모델 성능 개선"}
+{"id": "W7252968868", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "홍콩 섬의 산사태 취약성", "problem": "산사태 예측 모델 구축"}

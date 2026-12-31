@@ -2153,3 +2153,5 @@
 {"id": "W7225875308", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "록 빙하", "problem": "기후 변화에 대한 록 빙하의 반응 이해하기"}
 {"id": "W7225882393", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Cannonball River Watershed (CRW)", "problem": "기후 변화에 따른 수문학적 변동성 이해"}
 {"id": "W7225883370", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "안데스 고산지대의 수자원", "problem": "대기에서의 수분 기원 파악"}
+{"id": "W7255074635", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "중요 인프라", "problem": "산업, 에너지, 물 및 식량 공급망의 구조적 취약성 해결"}
+{"id": "W7255089558", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 자원 변화", "problem": "기후 변화에 따른 수자원 반응과 그 원인 규명"}

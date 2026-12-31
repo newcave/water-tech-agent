@@ -6693,3 +6693,29 @@
 {"id": "W7253945628", "object": "지형 통과 가능성", "problem": "지형 분류 및 위험 지도 작성", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253969227", "object": "강의 수문학적 특성", "problem": "위성 데이터를 활용한 수문학적 특성 모니터링", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254117236", "object": "계절적 눈덮개 특성", "problem": "정확한 눈 표면 및 부피 특성 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255041677", "object": "도시 열섬 문제와 환경 개선", "problem": "지속 가능한 개입 방법 제안", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255042550", "object": "아프리카 대호수 지역 및 남부 아프리카의 강 하구 역학", "problem": "강 하구 및 경관 변화 모니터링", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255065438", "object": "Padma River charlands의 건기 토지 피복 변화", "problem": "건기 토지 피복 변화의 요인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255075080", "object": "위치에 따른 원거리 감지 반사율", "problem": "변환 방법의 적합성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255075518", "object": "농작물 생산성과 물 스트레스", "problem": "기후 변화에 따른 농작물 생산성과 물 스트레스 평가 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255077833", "object": "펀자브의 쌀 논에서의 메탄 배출량", "problem": "메탄 배출량의 신속한 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255078385", "object": "북부 카스피해의 수면 면적", "problem": "수면 면적 감소 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255085437", "object": "환경 모니터링", "problem": "실시간 데이터 통합 및 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255091134", "object": "위치에 따른 원거리 감지 반사율", "problem": "변환 방법의 적합성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255114354", "object": "해양 기름 오염", "problem": "계절별 기름 유출 동역학 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255060909", "object": "우란 지역의 수분 토양 침식 위험", "problem": "수분 토양 침식 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254945550", "object": "환경 모니터링", "problem": "환경 변화의 효과적인 감시 및 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4412377569", "object": "코랄 리프 건강", "problem": "코랄 리프 건강 지수 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4409834241", "object": "레나강 삼각주에서의 부유 침전물 농도", "problem": "부유 침전물 농도 증가 요인 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4409371195", "object": "전 세계 해양 순 생산성(NPP)", "problem": "위성 NPP 추정의 정확성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408937242", "object": "담수 담치 개체군", "problem": "담수 담치의 서식지에 영향을 미치는 요인 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408764276", "object": "강의 매크로플라스틱 오염", "problem": "모니터링 방법 표준화 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408552453", "object": "북서 중국의 생태계", "problem": "기후 변화가 생태계의 식물 생리학과 물 사용 효율에 미치는 영향 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408062520", "object": "유럽 러시아의 토양 침식", "problem": "강우 및 눈 녹은 물에 의한 토양 침식 요인 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4407798577", "object": "서아프리카의 얕은 호수", "problem": "호수의 부피 변화 모니터링 방법 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4407624141", "object": "눈 물의 양(SWE)", "problem": "운영 수자원 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4407515575", "object": "지하수와 지표면 과정의 상호작용", "problem": "기후 변화와 인간 관리의 영향을 평가하기 위한 수문학적 시스템 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4407000997", "object": "상대 습도 추정", "problem": "정확한 수분량 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4406847560", "object": "고산 유역의 수문학적 과정 이해", "problem": "장기 강 유량 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4405996868", "object": "지속 가능한 개발 목표(SDGs)", "problem": "지속 가능한 개발 목표 달성을 위한 데이터 활용 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4406767965", "object": "Pampean 지역의 얕은 호수", "problem": "탁도 변화 분석", "relevant": true, "model": "gpt-4o-mini"}

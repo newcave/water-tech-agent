@@ -3823,3 +3823,13 @@
 {"id": "W7253858985", "object": "미니 수력 발전소 투자 우선순위", "problem": "투자 우선순위 결정", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7253030886", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
 {"id": "W7254100151", "object": "물-에너지-식량-생태계(WEFE) 시스템", "problem": "자원 관리 및 기후 변동성에 대한 적응 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254886969", "object": "담수 생태계", "problem": "FPV의 생태적 영향 이해 및 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7254919626", "object": "부유식 태양광 발전소(FPV)", "problem": "설치 및 유지 관리 최적화", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255039056", "object": "Badakhshan 산악 자치 지역의 에너지 독립성", "problem": "에너지 전환 과정 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255054942", "object": "", "problem": "", "relevant": false, "model": "gpt-4o-mini"}
+{"id": "W7255062913", "object": "짐바브웨의 전력 부문", "problem": "전력 생산의 환경적 결과를 줄이기 위한 대응 방안 모색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255085410", "object": "다중 프로젝트 건설 일정", "problem": "일정 변경 없이 초기 현금 요구량 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7250772116", "object": "블루 나일 강의 수자원 관리", "problem": "댐 운영 시나리오에 따른 수자원 부족 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408930721", "object": "월간 수력 발전량", "problem": "모델링 및 교육 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408748637", "object": "다중 지역 다원 전력 시스템의 자동 발전 제어", "problem": "제어 성능 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4408764207", "object": "물 자원 관리", "problem": "위험 인식을 통한 의사결정 개선", "relevant": true, "model": "gpt-4o-mini"}

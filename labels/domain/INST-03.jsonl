@@ -7319,3 +7319,26 @@
 {"id": "W7223668663", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "임산부와 신생아의 저나트륨혈증", "problem": "과도한 수분 섭취로 인한 저나트륨혈증 발생"}
 {"id": "W7223703311", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "동맥 내피 손상 및 동맥경화증", "problem": "B 세포 유래 항-β2GPI 항체의 역할 규명"}
 {"id": "W7150156589", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "산업 폐수", "problem": "오염물질 정화"}
+{"id": "W7255161875", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Gostani Velpuru Canal (GVC)", "problem": "수질 변화 이해 및 개선"}
+{"id": "W7255063481", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "염증성 장 질환(IBD)", "problem": "항염증 및 항산화 효과 평가"}
+{"id": "W7255059877", "domain_primary": "W6", "domain_secondary": ["W3"], "confidence": 0.9, "domain_ver": "v0.1", "object": "인도의 하수 처리 인프라 및 음용수 품질 감시", "problem": "하수 유입 사건 보고 개선"}
+{"id": "W7255072049", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Dramaga Village의 수질", "problem": "수질 개선"}
+{"id": "W7255101492", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "포트 로코 지역의 가정용 식수", "problem": "환경 건강 위험을 해결하기 위해"}
+{"id": "W7255152993", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Candrasa Complex의 음용수 공급 시스템", "problem": "안전한 음용수 공급 개선"}
+{"id": "W7255040711", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지하수 품질", "problem": "오염된 지하수 상태 개선"}
+{"id": "W7254155034", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "브로일러 육종가의 행동", "problem": "식이 섬유가 포함된 사료가 배고픔 관련 행동을 줄이는지 검토"}
+{"id": "W7254832802", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "식수 정화 시스템", "problem": "자연 응집제의 효율성 개선"}
+{"id": "W7255047354", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "성인에서의 저삼투성 다뇨증", "problem": "저삼투성 다뇨증 진단 및 나트륨 이상 예방"}
+{"id": "W4410026165", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "브로일러 치킨의 성장 성능과 생리적 반응", "problem": "열 스트레스의 영향을 완화하려는 연구"}
+{"id": "W4409820546", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알츠하이머병(AD)", "problem": "인지 기능 저하 개선"}
+{"id": "W4408981703", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "신장 결석", "problem": "신장 결석의 발생 비율 및 재발 위험 요인 조사"}
+{"id": "W4408884457", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "신장 손상", "problem": "카드뮴 축적 감소"}
+{"id": "W4408914679", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "트렌턴 지역의 납 수도관", "problem": "주민의 자가 점검 참여를 유도하는 문제"}
+{"id": "W4408128287", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "콜itis", "problem": "콜itis 중증도 감소"}
+{"id": "W4407828920", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대사 증후군 쥐의 심장 건강", "problem": "고혈압 및 심장 미토콘드리아 이상 개선"}
+{"id": "W4406920640", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "간세포암(HCC)", "problem": "방사선 치료 효과 증대"}
+{"id": "W4406773428", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "옥상에서 수집된 빗물의 품질", "problem": "빗물의 오염 문제 해결"}
+{"id": "W4406705794", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "신장 기능", "problem": "산화 스트레스 예방"}
+{"id": "W4406703789", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대장염", "problem": "치료 효과 조사"}
+{"id": "W4406687797", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "장내 섬유증", "problem": "HIF-2 억제를 통한 신호 전달 타겟팅"}
+{"id": "W4406705801", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "염증성 장 질환(IBD)", "problem": "CXCR7의 역할 이해 및 치료 효과 개선"}
