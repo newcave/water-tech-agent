@@ -7342,3 +7342,21 @@
 {"id": "W4406703789", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대장염", "problem": "치료 효과 조사"}
 {"id": "W4406687797", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "장내 섬유증", "problem": "HIF-2 억제를 통한 신호 전달 타겟팅"}
 {"id": "W4406705801", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "염증성 장 질환(IBD)", "problem": "CXCR7의 역할 이해 및 치료 효과 개선"}
+{"id": "W7255264938", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "붉은머리뻐꾸기 (Emberiza bruniceps)", "problem": "인공 야간 조명이 행동 및 수면에 미치는 영향 이해하기"}
+{"id": "W7255206032", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Baghdad City의 수돗물 품질", "problem": "수돗물의 안전성 평가"}
+{"id": "W7255206634", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Mapocho 강의 수질", "problem": "망간 제거 문제"}
+{"id": "W7255207097", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물의 산화환원전위", "problem": "물의 산화환원전위 변화 평가"}
+{"id": "W7255209498", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "상파울루 주의 수면 및 지하수", "problem": "PFAS의 오염 및 건강 위험 평가"}
+{"id": "W7255217224", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "필수 서비스의 사이버 보안", "problem": "사이버 공격에 대한 방어 능력의 불균형"}
+{"id": "W7255226667", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 탁도 예측", "problem": "기계 학습 성능에 대한 검증 전략의 영향 조사"}
+{"id": "W7255252187", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 및 자연수에서의 비소 화합물", "problem": "비소 화합물 제거"}
+{"id": "W7255266407", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "316L 스테인리스강", "problem": "부식 거동 개선"}
+{"id": "W7255279257", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "브로일러 치킨의 생산 성능 및 장내 미생물 군집", "problem": "물 위생이 생산 성능에 미치는 영향 비교"}
+{"id": "W7255045620", "domain_primary": "W5", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "Sunamganj Sadar 및 Bishwamvarpur 지역의 지하수", "problem": "음용 및 관개 적합성 평가"}
+{"id": "W7255193680", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "물 관련 질병", "problem": "상수도 오염 문제 해결"}
+{"id": "W7255221676", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수의 미생물 오염 상태", "problem": "빠른 수질 검사 방법 개발"}
+{"id": "W7255258472", "domain_primary": "W5", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "마카사르시의 음용수 공급 시스템", "problem": "기후 변화에 대한 도시 회복력 지원을 위한 공급 불확실성 해결"}
+{"id": "W7255364351", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "일본 메추라기의 생산 성능과 알 품질", "problem": "베타인 하이드로클로라이드 보충의 효과 연구"}
+{"id": "W7197040598", "domain_primary": "W4", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "음용수 처리 잔여물", "problem": "수리 흐름 제한 문제 해결"}
+{"id": "W7255226828", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "도시 수원에서의 내분비 교란 화학물질", "problem": "내분비 결과와의 연관성 평가"}
+{"id": "W7254949622", "domain_primary": "W5", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수돗물 공급 시스템", "problem": "최적화되지 않은 물 분배 시스템 개선"}

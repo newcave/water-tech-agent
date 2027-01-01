@@ -6719,3 +6719,14 @@
 {"id": "W4406847560", "object": "고산 유역의 수문학적 과정 이해", "problem": "장기 강 유량 추정", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4405996868", "object": "지속 가능한 개발 목표(SDGs)", "problem": "지속 가능한 개발 목표 달성을 위한 데이터 활용 최적화", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4406767965", "object": "Pampean 지역의 얕은 호수", "problem": "탁도 변화 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255187958", "object": "인더스 분지의 빙하 변화 및 GLOF 위험", "problem": "기후 시나리오에 따른 빙하 변화와 관련된 관측 격차 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255210562", "object": "코블리브 지역 사회의 토양 수분 침식", "problem": "토양 침식 위험 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255219193", "object": "Wasit 주의 토지 이용 및 토지 피복 변화", "problem": "변화 탐지 및 정확도 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255221923", "object": "Haditha 지역의 토양 퇴화", "problem": "토양 퇴화를 모니터링하고 개선하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255222469", "object": "습지 재고", "problem": "정확한 습지 매핑 방법 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255226117", "object": "Gola Forest National Park의 식생 상태", "problem": "식생 교란 및 보존 우선순위 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255273969", "object": "지속 가능한 야자수 농장 관리", "problem": "비정상 신호 분석을 통한 농업 데이터의 시간-주파수 추론 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255277496", "object": "스위스 농업 생태계의 온실가스 및 수분 플럭스 변동성", "problem": "정확한 모델링을 위한 관리 기록 부족 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255274978", "object": "세네갈의 맹그로브 숲", "problem": "해수면 상승에 따른 맹그로브 숲의 유지 가능성 추정", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255216077", "object": "대지 유형의 공간적 분포", "problem": "국경 간 토지 이용 구조의 차이 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255011980", "object": "aapa mire의 flark coverage", "problem": "flark coverage 예측하기", "relevant": true, "model": "gpt-4o-mini"}

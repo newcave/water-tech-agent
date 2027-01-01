@@ -3738,3 +3738,14 @@
 {"id": "W4408930721", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "월간 수력 발전량", "problem": "모델링 및 교육 개선"}
 {"id": "W4408748637", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "다중 지역 다원 전력 시스템의 자동 발전 제어", "problem": "제어 성능 개선"}
 {"id": "W4408764207", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "물 자원 관리", "problem": "위험 인식을 통한 의사결정 개선"}
+{"id": "W7255233037", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "우크라이나의 에너지 부문", "problem": "변화 관리 모델 적용의 어려움 해결"}
+{"id": "W7255206998", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알바니아의 전력 공급 다각화", "problem": "재생 가능 에너지와 수력 발전 간의 균형을 맞추기"}
+{"id": "W7255231521", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "지구의 글로벌 에너지 시스템", "problem": "오염되고 위험한 에너지 시스템을 단계적으로 대체하기"}
+{"id": "W7255274235", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Jatiluhur 저수지의 방류량 및 수력 발전 예측", "problem": "기존 예측 방법과의 비교 및 성능 평가"}
+{"id": "W7254919578", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "모로코의 재생 가능 에너지 전환", "problem": "화석 연료 의존도 감소 및 온실가스 배출량 감소"}
+{"id": "W7255188929", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "소규모 수력 발전 시스템", "problem": "전력 공급의 분산화 및 저탄소화"}
+{"id": "W7255222183", "domain_primary": "W8", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "터키의 전력 시스템", "problem": "전력 생성 믹스의 변화 이해하기"}
+{"id": "W7255082746", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "네팔의 농촌 전기화와 교육에서의 성 불균형", "problem": "전기 접근성과 교육 기회의 불균형 해소"}
+{"id": "W7255253182", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Upper Grande River Basin의 수자원", "problem": "기후 변화로 인한 수자원 가용성 감소"}
+{"id": "W7255233927", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "네팔의 보호구역 내 인프라 개발", "problem": "환경 보호와 경제 발전 간의 갈등 해결"}
+{"id": "W7255024958", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Iijoki 강 유역의 수생태계", "problem": "수력 발전 규제로 인한 환경 비용 평가"}

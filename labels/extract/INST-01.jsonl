@@ -4128,3 +4128,12 @@
 {"id": "W4416278846", "object": "폐수 처리 인프라의 지속 가능성 및 회복력", "problem": "폐수 처리 시설의 회복력 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4411734257", "object": "유산균 염소의 기생충 감염 상태", "problem": "기생충 감염을 효과적으로 탐지하고 관리하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4406539438", "object": "Adhesive Small Bowel Obstructions (ASBO)", "problem": "gastrografin의 진단 및 치료 효용 탐색", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255245439", "object": "산업 공생", "problem": "운영 우수성 기여 방안 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255209005", "object": "영국 비주거 건물의 레지오넬라 검사 결과", "problem": "레지오넬라 양성률 변화 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255222265", "object": "스마트 물 관리 시스템", "problem": "전통적인 수자원 관리 방식의 전환", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255251607", "object": "해양 대형 조류 샘플", "problem": "유전적 다양성 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255267086", "object": "도시 물 분배 네트워크의 누수 관리", "problem": "누수로 인한 물 손실 및 서비스 연속성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255196134", "object": "상수도관 파손 예측", "problem": "알고리즘 복잡성이 인프라 위험 결정에 미치는 영향 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255255084", "object": "크라스노야르스크의 도시 공공 서비스 부서", "problem": "부서의 역사와 운영 이해하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255243054", "object": "펌프 스테이션의 전기 장비", "problem": "효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4392824559", "object": "프랑스의 물 공급 및 위생 서비스", "problem": "물 안전성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
