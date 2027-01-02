@@ -6650,3 +6650,16 @@
 {"id": "W7255274978", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "세네갈의 맹그로브 숲", "problem": "해수면 상승에 따른 맹그로브 숲의 유지 가능성 추정"}
 {"id": "W7255216077", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "대지 유형의 공간적 분포", "problem": "국경 간 토지 이용 구조의 차이 분석"}
 {"id": "W7255011980", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.5, "domain_ver": "v0.1", "object": "aapa mire의 flark coverage", "problem": "flark coverage 예측하기"}
+{"id": "W7255372964", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "강의 수질", "problem": "수질 평가를 위한 통합 접근법 개발"}
+{"id": "W7255373348", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북부 카자흐스탄의 호수 생태계", "problem": "생태적 상태와 관광 잠재력 이해하기"}
+{"id": "W7255377696", "domain_primary": "W2", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "블루 나일의 저수지 수위 및 식생 변화", "problem": "저수지 수위 및 식생 동태 분석"}
+{"id": "W7255400143", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "수자원 개발", "problem": "GIS 기반 수문 모델링 활용 개선"}
+{"id": "W7255401399", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "퇴화된 이탄지의 수위 동역학", "problem": "다양한 센서를 활용한 수위 모니터링"}
+{"id": "W7255412780", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Vadodara District의 수자원 변화", "problem": "홍수 관련 수자원 변화를 평가하기"}
+{"id": "W7255420278", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Bayburt 지역의 식생", "problem": "기후 변화가 식생에 미치는 영향 이해하기"}
+{"id": "W7255377165", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "극지 과학 탐사", "problem": "극지의 변화 관찰 필요성"}
+{"id": "W7255390477", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Patimban Port basin의 수심", "problem": "수심 추정 정확도 향상"}
+{"id": "W7255519972", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "Bijnor 지역의 농업 지속 가능성", "problem": "토지 이용 변화에 따른 농업 지속 가능성 문제 해결"}
+{"id": "W7255406767", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "동물 보존 유전학", "problem": "서식지 경관이 유전적 패턴을 형성하는 방식 이해하기"}
+{"id": "W7255005878", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "얕은 수역", "problem": "얕은 수역의 깊이 정확하게 매핑하기"}
+{"id": "W4319078506", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "Nilona Dam과 그 유역", "problem": "물리적 환경의 시간적 변화 분석"}

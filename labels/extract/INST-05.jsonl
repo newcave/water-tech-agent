@@ -3844,3 +3844,8 @@
 {"id": "W7255253182", "object": "Upper Grande River Basin의 수자원", "problem": "기후 변화로 인한 수자원 가용성 감소", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7255233927", "object": "네팔의 보호구역 내 인프라 개발", "problem": "환경 보호와 경제 발전 간의 갈등 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7255024958", "object": "Iijoki 강 유역의 수생태계", "problem": "수력 발전 규제로 인한 환경 비용 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255367985", "object": "재생 가능 에너지 생산의 계절적 안정성", "problem": "생산 변동성을 줄이기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255393916", "object": "에너지 커뮤니티의 전력 수요 및 생산 예측", "problem": "에너지 사용 계획 및 시장 참여를 위한 예측 제공", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255424765", "object": "이비인의 에너지 전환과 생태 및 경제 발전", "problem": "에너지 전환과 경제 발전 간의 조화로운 관계 구축", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255434126", "object": "녹색 수소 생산", "problem": "다양한 예측 기법을 통한 생산 예측 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255434275", "object": "Karakoram의 빙하", "problem": "빙하의 질량 균형 및 수자원 변화 이해하기", "relevant": true, "model": "gpt-4o-mini"}

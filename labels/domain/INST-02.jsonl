@@ -2159,3 +2159,6 @@
 {"id": "W7255364112", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "메콩강 수위 상태", "problem": "수위 상태 평가"}
 {"id": "W7255247953", "domain_primary": "W8", "domain_secondary": ["W0"], "confidence": 0.8, "domain_ver": "v0.1", "object": "중앙아시아의 수자원 및 수력 발전", "problem": "수자원과 경제적 필요 간의 불균형 해결"}
 {"id": "W7255223158", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "수자원 관리", "problem": "모델 신뢰성 평가"}
+{"id": "W7255425526", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "남아시아의 지역 안정성과 인간 안전", "problem": "기후 변화가 갈등의 직접적인 원인으로 설명되는 문제"}
+{"id": "W7254992580", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "북부의 황폐화 및 복원된 이탄지", "problem": "이탄지의 상태와 복원 성공 모니터링"}
+{"id": "W7255322444", "domain_primary": "W3", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "알프스 생태계의 식물 및 동물 종 분포", "problem": "기후 변화의 영향 이해하기"}

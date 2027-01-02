@@ -4137,3 +4137,5 @@
 {"id": "W7255255084", "object": "크라스노야르스크의 도시 공공 서비스 부서", "problem": "부서의 역사와 운영 이해하기", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7255243054", "object": "펌프 스테이션의 전기 장비", "problem": "효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W4392824559", "object": "프랑스의 물 공급 및 위생 서비스", "problem": "물 안전성 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255259655", "object": "노후 전력 배급 인프라", "problem": "재해로 인한 고장 위험과 환경 영향을 평가하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255034474", "object": "지하수 저장", "problem": "미래 지하수 저장량 예측", "relevant": true, "model": "gpt-4o-mini"}

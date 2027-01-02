@@ -7482,3 +7482,26 @@
 {"id": "W7197040598", "object": "음용수 처리 잔여물", "problem": "수리 흐름 제한 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7255226828", "object": "도시 수원에서의 내분비 교란 화학물질", "problem": "내분비 결과와의 연관성 평가", "relevant": true, "model": "gpt-4o-mini"}
 {"id": "W7254949622", "object": "수돗물 공급 시스템", "problem": "최적화되지 않은 물 분배 시스템 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255382728", "object": "재활용 음용수의 미세플라스틱 오염", "problem": "미세플라스틱의 분포 및 풍부함 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255428233", "object": "비알콜성 지방간 질환(NAFLD)", "problem": "장내 미생물군에 미치는 3-FL의 효과 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255366472", "object": "토끼의 혈액 매개변수", "problem": "토끼의 혈액 프로필 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255372971", "object": "브로일러 치킨의 성장 성능", "problem": "물의 산성화가 성장 성능에 미치는 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255373415", "object": "육계의 성장", "problem": "양파의 효과 조사", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255381762", "object": "인도네시아 마을 닭", "problem": "성장 성능 및 사료 효율성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255395877", "object": "병에 담긴 음용수의 미세플라스틱 오염", "problem": "저장 기간과 온도의 영향 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255402624", "object": "수생 환경에서의 납 오염", "problem": "납 제거 방법 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255403594", "object": "안전하고 개선된 품질의 식수", "problem": "불순물 및 유해 미생물 감소", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255411812", "object": "3D 멤브레인", "problem": "물과 투석 치료를 위한 흐름 연구", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255418331", "object": "육계의 성장 성능 및 건강 바이오마커", "problem": "영양 이용 효율 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255422177", "object": "Pb 오염수", "problem": "Pb 제거 방법 비교", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255422885", "object": "محطات تحلية مياه الشرب في مناطق وادي عتبة بجنوب ليبيا", "problem": "تقييم الكفاءة الميكروبيولوجية قبل وبعد المعالجة", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255427090", "object": "예술적 염색 섬유 폐수", "problem": "유해한 다환 방향족 탄화수소(PAH) 분해", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255429019", "object": "Sungai Baru Village의 수질", "problem": "깨끗한 물 접근성 향상", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255430244", "object": "Escherichia coli 제거", "problem": "비상 상황에서의 수질 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255434633", "object": "농촌 지역의 토양 오염 상태", "problem": "토양의 대변 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255391450", "object": "신장 기능 바이오마커 및 신장 조직 구조", "problem": "신장 손상 유발 요인 평가", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255411869", "object": "재활용 음용수의 미생물 함량", "problem": "저장 기간에 따른 미생물 수준 변화 분석", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255055099", "object": "사우디 아라비아의 건조한 수원", "problem": "중금속과 염도, 수위 간의 관계를 이해하고 건강 위험을 평가하기", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7255142331", "object": "음용수", "problem": "자연수 정화 효율성 개선", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W4387784873", "object": "몰도바 공화국의 지하수 품질", "problem": "지하수 오염 문제 해결", "relevant": true, "model": "gpt-4o-mini"}
+{"id": "W7202049056", "object": "물의 품질", "problem": "TDS 및 탁도 제거", "relevant": true, "model": "gpt-4o-mini"}

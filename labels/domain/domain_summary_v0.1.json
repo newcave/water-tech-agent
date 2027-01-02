@@ -3,27 +3,27 @@
   "status": "v0.1 confirmed",
   "source": "OpenAlex, 7개 연구소 관련문헌 (전진 45일 스윕 + 역사 연도별 수집)",
   "method": "abstract→object/problem(mini)→domain assign(mini, primary)",
-  "generated_at": "2027-01-01 20:34 UTC",
-  "total": 26554,
+  "generated_at": "2027-01-02 07:19 UTC",
+  "total": 26602,
   "domains": {
     "W1": {
       "name": "유역·수문",
-      "count": 5172,
+      "count": 5183,
       "pct": 19.5
     },
     "W2": {
       "name": "댐·저수지 운영",
-      "count": 720,
+      "count": 721,
       "pct": 2.7
     },
     "W3": {
       "name": "수질·수생태",
-      "count": 5479,
-      "pct": 20.6
+      "count": 5496,
+      "pct": 20.7
     },
     "W4": {
       "name": "취·정수 공정",
-      "count": 1071,
+      "count": 1075,
       "pct": 4.0
     },
     "W5": {
@@ -33,18 +33,18 @@
     },
     "W6": {
       "name": "하수·재이용",
-      "count": 660,
+      "count": 661,
       "pct": 2.5
     },
     "W7": {
       "name": "물인프라 안전·자산",
-      "count": 1174,
+      "count": 1175,
       "pct": 4.4
     },
     "W8": {
       "name": "물에너지",
-      "count": 2272,
-      "pct": 8.6
+      "count": 2274,
+      "pct": 8.5
     },
     "W9": {
       "name": "관측 인프라",
@@ -58,24 +58,24 @@
     },
     "W0_UNCLASSIFIED": {
       "name": "위 어디에도 명확히 속하지 않음",
-      "count": 6420,
+      "count": 6431,
       "pct": 24.2
     }
   },
   "institutes": {
     "INST-01": {
       "name": "경영연구소",
-      "total": 3990,
+      "total": 3992,
       "unclassified": 840,
-      "unclassified_pct": 21.1,
+      "unclassified_pct": 21.0,
       "by_domain": {
-        "W1": 409,
+        "W1": 410,
         "W2": 67,
         "W3": 504,
         "W4": 44,
         "W5": 470,
         "W6": 265,
-        "W7": 135,
+        "W7": 136,
         "W8": 88,
         "W9": 10,
         "W0": 1158,
@@ -84,13 +84,13 @@
     },
     "INST-02": {
       "name": "수자원환경연구소",
-      "total": 2161,
-      "unclassified": 224,
+      "total": 2164,
+      "unclassified": 225,
       "unclassified_pct": 10.4,
       "by_domain": {
         "W1": 1246,
         "W2": 62,
-        "W3": 266,
+        "W3": 268,
         "W4": 0,
         "W5": 14,
         "W6": 8,
@@ -98,26 +98,26 @@
         "W8": 20,
         "W9": 7,
         "W0": 306,
-        "W0_UNCLASSIFIED": 224
+        "W0_UNCLASSIFIED": 225
       }
     },
     "INST-03": {
       "name": "상하수도연구소",
-      "total": 7362,
-      "unclassified": 2329,
+      "total": 7385,
+      "unclassified": 2335,
       "unclassified_pct": 31.6,
       "by_domain": {
         "W1": 40,
         "W2": 33,
-        "W3": 2874,
-        "W4": 1022,
+        "W3": 2886,
+        "W4": 1026,
         "W5": 304,
-        "W6": 361,
+        "W6": 362,
         "W7": 19,
         "W8": 23,
         "W9": 0,
         "W0": 357,
-        "W0_UNCLASSIFIED": 2329
+        "W0_UNCLASSIFIED": 2335
       }
     },
     "INST-04": {
@@ -141,32 +141,32 @@
     },
     "INST-05": {
       "name": "물에너지연구소",
-      "total": 3751,
-      "unclassified": 523,
-      "unclassified_pct": 13.9,
+      "total": 3756,
+      "unclassified": 525,
+      "unclassified_pct": 14.0,
       "by_domain": {
-        "W1": 339,
+        "W1": 340,
         "W2": 292,
         "W3": 90,
         "W4": 1,
         "W5": 20,
         "W6": 8,
         "W7": 70,
-        "W8": 2094,
+        "W8": 2096,
         "W9": 1,
         "W0": 313,
-        "W0_UNCLASSIFIED": 523
+        "W0_UNCLASSIFIED": 525
       }
     },
     "INST-06": {
       "name": "수자원위성연구소",
-      "total": 6652,
-      "unclassified": 2127,
-      "unclassified_pct": 32.0,
+      "total": 6665,
+      "unclassified": 2129,
+      "unclassified_pct": 31.9,
       "by_domain": {
-        "W1": 2187,
-        "W2": 158,
-        "W3": 1567,
+        "W1": 2194,
+        "W2": 159,
+        "W3": 1570,
         "W4": 0,
         "W5": 83,
         "W6": 14,
@@ -174,16 +174,16 @@
         "W8": 23,
         "W9": 236,
         "W0": 216,
-        "W0_UNCLASSIFIED": 2127
+        "W0_UNCLASSIFIED": 2129
       }
     },
     "INST-07": {
       "name": "AI연구소",
-      "total": 1394,
+      "total": 1396,
       "unclassified": 258,
       "unclassified_pct": 18.5,
       "by_domain": {
-        "W1": 901,
+        "W1": 903,
         "W2": 18,
         "W3": 123,
         "W4": 0,
@@ -227,11 +227,11 @@
     "2023": {
       "W0": 210,
       "W6": 40,
-      "W1": 543,
+      "W1": 545,
       "W8": 209,
       "W5": 68,
       "W0_UNCLASSIFIED": 451,
-      "W3": 413,
+      "W3": 417,
       "W7": 84,
       "W2": 55,
       "W4": 53,
@@ -265,22 +265,22 @@
     },
     "2026": {
       "W5": 402,
-      "W3": 2505,
+      "W3": 2517,
       "W0": 1022,
-      "W0_UNCLASSIFIED": 2920,
-      "W7": 461,
-      "W8": 883,
-      "W1": 2016,
-      "W6": 254,
-      "W4": 582,
-      "W2": 325,
+      "W0_UNCLASSIFIED": 2930,
+      "W7": 462,
+      "W8": 885,
+      "W1": 2025,
+      "W6": 255,
+      "W4": 586,
+      "W2": 326,
       "W9": 99
     },
     "2027": {
       "W8": 2,
       "W0": 2,
-      "W0_UNCLASSIFIED": 4,
-      "W3": 3,
+      "W0_UNCLASSIFIED": 5,
+      "W3": 4,
       "W2": 1
     }
   },

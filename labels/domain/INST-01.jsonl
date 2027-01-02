@@ -3988,3 +3988,5 @@
 {"id": "W7255255084", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "크라스노야르스크의 도시 공공 서비스 부서", "problem": "부서의 역사와 운영 이해하기"}
 {"id": "W7255243054", "domain_primary": "W0_UNCLASSIFIED", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "펌프 스테이션의 전기 장비", "problem": "효율성 향상"}
 {"id": "W4392824559", "domain_primary": "W0", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "프랑스의 물 공급 및 위생 서비스", "problem": "물 안전성 문제 해결"}
+{"id": "W7255259655", "domain_primary": "W7", "domain_secondary": [], "confidence": 0.9, "domain_ver": "v0.1", "object": "노후 전력 배급 인프라", "problem": "재해로 인한 고장 위험과 환경 영향을 평가하기"}
+{"id": "W7255034474", "domain_primary": "W1", "domain_secondary": [], "confidence": 0.8, "domain_ver": "v0.1", "object": "지하수 저장", "problem": "미래 지하수 저장량 예측"}
